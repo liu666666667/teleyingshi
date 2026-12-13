@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-13T08:59:16",
- "deps_files": 8550,
- "deps_bytes": 1292787516,
- "duplicate_groups": 1928,
- "duplicate_savable_bytes": 488988025,
- "unreferenced_count": 3955,
- "unreferenced_bytes": 605294745,
- "refs_product": 2209,
- "refs_manifest": 4030,
- "refs_consumer": 643,
- "refs_total": 5298,
+ "generated_at": "2026-12-13T13:42:15",
+ "deps_files": 9825,
+ "deps_bytes": 1466634421,
+ "duplicate_groups": 1969,
+ "duplicate_savable_bytes": 649681503,
+ "unreferenced_count": 3909,
+ "unreferenced_bytes": 580146870,
+ "refs_product": 2183,
+ "refs_manifest": 5316,
+ "refs_consumer": 1034,
+ "refs_total": 6618,
  "jar_suffix_mismatch": [
   {
    "path": "deps/external/c4f552b6fe-%E5%B0%8F%E8%8B%B9%E6%9E%9C.txt",
@@ -137,7 +137,7 @@
    "content": "jar"
   }
  ],
- "jar_suffix_mismatch_count": 130,
+ "jar_suffix_mismatch_count": 149,
  "jar_suffix_rewrite_suggestions": [
   {
    "from": "deps/zhouj/box/raw.githubusercontent.com/zhoujck/config/main/jar/wuao.txt",
@@ -182,11 +182,6 @@
   {
    "from": "deps/localized/9ebc36e214-46da6-aa33493f-1c1d-4f35-9990-0be4bdbf0c64.png",
    "to": "deps/localized/9ebc36e214-46da6-aa33493f-1c1d-4f35-9990-0be4bdbf0c64.jar",
-   "referenced": true
-  },
-  {
-   "from": "deps/localized/feb157b982-d4ef68f275be721a92f218de955a8328.jpg",
-   "to": "deps/localized/feb157b982-d4ef68f275be721a92f218de955a8328.jar",
    "referenced": true
   },
   {
@@ -420,7 +415,9 @@
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/a71a173ea7-c66a4b5356141c49fd45ec51568017b4.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/txt/a71a173ea7-c66a4b5356141c49fd45ec51568017b4.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/24-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/8-551s/tv/jx/gaozhong.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/8-539s/tv/jx/gaozhong.txt",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/33-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/8-691s/tv/jx/gaozhong.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/25-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
    ]
@@ -470,6 +467,7 @@
    "files": [
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/9b90563219-ng_open.js",
     "/home/runner/work/teleyingshi/teleyingshi/deps/js/ng_open.js",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/29-243s/lib/猫南瓜.js",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/22-243s/lib/猫南瓜.js",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/21-243s/lib/猫南瓜.js"
    ]
@@ -548,7 +546,6 @@
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/56ca2edec8-api.php",
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/0decbd749a-api.php",
     "/home/runner/work/teleyingshi/teleyingshi/deps/php/api_bff0e837.php",
-    "/home/runner/work/teleyingshi/teleyingshi/deps/hajimi/kstore/api.php",
     "/home/runner/work/teleyingshi/teleyingshi/deps/hajimi/kstore/duanju.php",
     "/home/runner/work/teleyingshi/teleyingshi/deps/xiaohuban/hb/duanju.php",
     "/home/runner/work/teleyingshi/teleyingshi/deps/feishu-sync/api~16a353.php",
@@ -578,7 +575,9 @@
    "files": [
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/6ac52bae08-eded33cf.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/39-154s/py/py_201.py",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/222-216s/py/py_200.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/253-216s/py/py_200.py",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/47-154s/py/py_201.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/7-698s/heads/main/yingshi/py8/酷狗音乐.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/44-154s/py/py_201.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/212-216s/py/py_200.py",
@@ -616,151 +615,151 @@
   {
    "path": "deps/external/5fedb118b0-yy.txt",
    "bytes": 23269315,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pro_d1fa8c95.jar",
    "bytes": 8388608,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/950055803_4_1788301315144.jar",
    "bytes": 8388608,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_aaa902d2.jar",
    "bytes": 8388608,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/so.jar",
    "bytes": 8388608,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/yt_a4a15fb7.jar",
    "bytes": 8388608,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/189-37s/jar/pro.jar",
    "bytes": 8388608,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/feishu-sync/raw.githubusercontent.com/ediart/tvbox/refs/heads/main/TVBoxOSC/tvbox/madou.m3u",
    "bytes": 8388608,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/manifest.json.pre_gc",
    "bytes": 8056299,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/manifest.json",
-   "bytes": 7892806,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/custom_spider_5263a3ed.jar",
    "bytes": 5641964,
-   "age_days": 0.1,
+   "age_days": 0.3,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/manifest.json",
+   "bytes": 5398542,
+   "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
    "bytes": 4884290,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_562b836d.jar",
    "bytes": 4455794,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/localized/661db40b55-151152556_4_1791646713268.jar",
    "bytes": 4383198,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/localized/7882b1db85-350167968_3_1790963314413.jar",
    "bytes": 4370910,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_05ea0c7f.jar",
    "bytes": 4288482,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/123-77s/fish2035/pg/-/git/raw/main/pg.jar",
    "bytes": 4156519,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/sv/quanying/upload/5695330/2026-09-18/leave/466454997_2_1789736334293.jar",
    "bytes": 4104670,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/81-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar",
    "bytes": 4047326,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_bfb02655.jar",
    "bytes": 3814000,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/46-152s/pg.jar",
    "bytes": 3811113,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/186-41s/HTB/PG/pg.jar",
    "bytes": 3810634,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/29-198s/t02/spiders/ja909ed2ce040.jar.png",
    "bytes": 3776990,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/auto/163-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png",
    "bytes": 3765323,
-   "age_days": 0.0,
+   "age_days": 0.2,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_2a1b01e8.jar",
    "bytes": 3763438,
-   "age_days": 0.1,
+   "age_days": 0.3,
    "gc_candidate": false
   }
  ]

@@ -11,7 +11,7 @@
    "group": "综合-采集站"
   },
   {
-   "key": "live075",
+   "key": "木吉资源",
    "name": "木吉资源",
    "type": 1,
    "api": "https://mujiziyuan00.com/api.php/provide/vod",
@@ -21,7 +21,7 @@
    "group": "综合-采集站"
   },
   {
-   "key": "大众-2",
+   "key": "cdn_dzzyapi_com_provide_vod",
    "name": "大众",
    "type": 1,
    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
@@ -31,13 +31,16 @@
    "group": "综合-采集站"
   },
   {
-   "key": "api_43",
+   "key": "TV金鹰资源",
    "name": "金鹰",
    "type": 1,
    "api": "https://jyzyapi.com/api.php/provide/vod",
+   "ext": "",
+   "jar": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "categories": [],
    "group": "综合-采集站"
   }
  ],

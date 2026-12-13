@@ -1,24 +1,24 @@
 {
- "checked_at": "2026-12-13 16:32:36",
+ "checked_at": "2026-12-13 21:15:06",
  "sampled": 3,
  "healthy": 0,
  "verdict": "dead",
  "sites": {
-  "Douban": {
-   "name": "🐮【免费分享】🐮",
-   "api": "csp_NewDouBanGuard",
+  "PanMarket": {
+   "name": "🐼┃网盘┃应用",
+   "api": "csp_PanMarket",
    "ok": null,
    "reason": "non-http-api"
   },
-  "Wexconfig": {
-   "name": "🐮配置┃中心🐮",
-   "api": "csp_PanConfigGuard",
+  "laoliubei_玩偶": {
+   "name": "👽玩偶哥哥┃4K弹幕",
+   "api": "csp_WoGG",
    "ok": null,
    "reason": "non-http-api"
   },
-  "MyPan": {
-   "name": "🐮我的┃网盘🐮",
-   "api": "csp_MyPanGuard",
+  "laoliubei_alllive": {
+   "name": "📽️┃一直播┃LIVE",
+   "api": "csp_Alllive",
    "ok": null,
    "reason": "non-http-api"
   }
