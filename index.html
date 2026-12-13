@@ -79,13 +79,22 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
   
   
   
+  
   <section class="live-sec">
     <h2>直播源</h2>
-    <p>分类直播频道（央视/卫视/港台分组，测速优选）。影视仓 / TVBox：设置 → 直播源 → 复制下方链接导入（txt 频道列表）。跟随上方通道切换。</p>
+    <p>分类直播频道列表（央视/卫视/港台/组播/精准/全量/聚合）。影视仓 / TVBox：设置 → 直播源 → 复制链接导入。跟随上方通道切换。</p>
     <div class="cards">
-      <div class="card"><span class="tag">分类直播</span><h3>央视 / 卫视 / 港台分组</h3><code id="live-url"></code><div class="row"><button class="copy" data-copy-target="live-url">复制链接</button><a class="open" id="live-open" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">央视</span><h3>央视直播</h3><code data-livepath="lives/live_cctv.txt"></code><div class="row"><button class="copy" data-copy-target="cctv">复制链接</button><a class="open" id="open-cctv" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">卫视</span><h3>卫视直播</h3><code data-livepath="lives/live_weishi.txt"></code><div class="row"><button class="copy" data-copy-target="weishi">复制链接</button><a class="open" id="open-weishi" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">港台</span><h3>港台直播</h3><code data-livepath="lives/live_gangtai.txt"></code><div class="row"><button class="copy" data-copy-target="gangtai">复制链接</button><a class="open" id="open-gangtai" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">组播</span><h3>组播直播</h3><code data-livepath="lives/live_multicast.txt"></code><div class="row"><button class="copy" data-copy-target="multicast">复制链接</button><a class="open" id="open-multicast" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">精准</span><h3>精准直播</h3><code data-livepath="lives/live_precise.txt"></code><div class="row"><button class="copy" data-copy-target="precise">复制链接</button><a class="open" id="open-precise" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">其他</span><h3>其他频道</h3><code data-livepath="lives/live_other.txt"></code><div class="row"><button class="copy" data-copy-target="other">复制链接</button><a class="open" id="open-other" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">全量</span><h3>全量直播</h3><code data-livepath="lives/live_all.txt"></code><div class="row"><button class="copy" data-copy-target="all">复制链接</button><a class="open" id="open-all" href="#" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">聚合</span><h3>聚合·分类直播</h3><code data-livepath="lives/live.txt"></code><div class="row"><button class="copy" data-copy-target="agg">复制链接</button><a class="open" id="open-agg" href="#" target="_blank" rel="noopener">打开</a></div></div>
     </div>
   </section>
+
 
 
 
@@ -194,44 +203,27 @@ fetch(SITE+"state/mirror_ranking.json").then(r=>r.ok?r.json():null).then(d=>{
 }).catch(()=>{});
 
 
-// ===== 直播 + 旧版订阅：跟随通道切换 =====
 
 // ===== 直播：跟随通道切换 =====
-function liveUrl(){
-  if(route==="pages")return SITE+"lives/live.txt";
-  if(route==="jsdelivr")return "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/lives/live.txt";
-  if(route==="ghproxy")return mirror+"https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live.txt";
-  return "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live.txt";
+function liveBase(){
+  if(route==="pages")return SITE;
+  if(route==="jsdelivr")return "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/";
+  if(route==="ghproxy")return mirror+"https://raw.githubusercontent.com/liu666666667/teleyingshi/main/";
+  return "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/";
 }
 function updateLive(){
-  var lu=document.getElementById("live-url");
-  if(lu){
-    var u=liveUrl();
-    lu.textContent=u;lu.dataset.copy=u;
-    var op=document.getElementById("live-open");
+  document.querySelectorAll("[data-livepath]").forEach(function(el){
+    var u=liveBase()+el.dataset.livepath;
+    el.textContent=u;el.dataset.copy=u;
+    var id="open-"+el.dataset.copyTarget;
+    var op=document.getElementById(id);
     if(op)op.href=u;
-  }
+  });
 }
 document.querySelectorAll("#routes button").forEach(function(b){
   b.addEventListener("click",updateLive);
 });
 updateLive();
-document.querySelectorAll(".copybtn,[data-copy-target]").forEach(function(btn){
-  btn.addEventListener("click",function(){
-    var code=document.getElementById(btn.dataset.copyTarget);
-    var t=code?code.dataset.copy:btn.dataset.copy;
-    if(!t)return;
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(t).then(function(){var o=btn.textContent;btn.textContent="已复制";setTimeout(function(){btn.textContent=o},1200);});
-    }else{
-      var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();
-      try{document.execCommand("copy");var o=btn.textContent;btn.textContent="已复制";setTimeout(function(){btn.textContent=o},1200);}catch(e){}
-      document.body.removeChild(ta);
-    }
-  });
-});
-
-
 </script>
 </body>
 </html>
