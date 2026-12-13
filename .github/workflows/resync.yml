@@ -1,0 +1,29 @@
+name: resync-upstreams
+
+on:
+  schedule:
+    # 每周一 09:00（北京时间）重落地三个上游源
+    - cron: "0 1 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resync-upstreams
+  cancel-in-progress: false
+
+jobs:
+  resync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 重落地上游源（sha256 变化检测）
+        run: python scripts/resync_upstreams.py
