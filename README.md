@@ -1,3 +1,81 @@
+
+# teleyingshi · 视频源订阅站（精简 fork）
+
+> `hebijunge/tvbox-config` 的精简 fork（GitHub Import 导入）。采集 → 实测 → 画质池 → 分客户端发布，全套流水线保留；仓库做了瘦身。
+
+## 精简说明
+
+- 导入后删除冗余目录：`deps/auto/`（整仓收藏 3.1GB）、`raw/`、`snapshot/`、`raw-vod/`——40,581 → 5,745 文件（约 861MB）；
+- 保留流水线依赖：`deps/external/`（上游快照兜底）、`state/`（画质池/存活校验事实源）、`probe/`（实测证据）、`dist/`（产物）、`scripts/`、`rules/`、`config/`；
+- adult 隔离通路（`adult*.json`、`adult_live_channels/` 等）原样保留，不进主产物。
+
+## 流水线逻辑
+
+```
+config/upstreams.json（上游清单，现为本地快照兜底）
+   ↓ 采集 scripts/fetch_merge.py
+   质量门槛（字节+sha256）→ 合并去重（key 仲裁 + api/ext 指纹）→ 站点验活（连续失败才剔除，自动回捞）
+   ↓ 实测 scripts/probe_sites.py（L1 接口 / L2 搜索 / L3 出片；js/csp 静态降级）
+   ↓ 门禁 scripts/config_validate.py + rules/gate_criteria.json（字段/引用/名称清洗；成人零泄漏一票否决）
+   ↓ 排序 scripts/rank_sites.py（分类块 → 实测可搜 → 延迟升序）
+   ↓ 分版 scripts/build_dist_versions.py（离线：推荐/画质池按存活校验，全量按 probe 证据换血）
+dist/ecosystems/<客户端>/*.json（7 客户端 × 推荐/全量/1080P/720P/SD）
+   ↓ Pages 发布（GitHub Pages 托管 dist/）
+订阅站 https://liu666666667.github.io/teleyingshi/
+```
+
+## 发现系统（自动找新源）
+
+```
+scripts/discover_upstreams.py（GitHub 搜索新配置仓库）
+→ radar/discovered.json → scripts/evaluate_candidates.py（独有度评估，防重复灌水）
+→ candidate_upstreams.json 候选池（每周 radar.yml 自动跑）
+→ 人工确认后收编进 config/upstreams.json（绝不自动收编）
+```
+
+## 直播源（lives/）
+
+8 个分类直播频道列表（txt，影视仓直播栏直接吃）：
+
+| 源 | 文件 |
+|---|---|
+| 央视 | `lives/live_cctv.txt` |
+| 卫视 | `lives/live_weishi.txt` |
+| 港台 | `lives/live_gangtai.txt` |
+| 组播 | `lives/live_multicast.txt` |
+| 精准 | `lives/live_precise.txt` |
+| 其他 | `lives/live_other.txt` |
+| 全量 | `lives/live_all.txt` |
+| 聚合 | `lives/live.txt` |
+
+## 导航页结构（index.html）
+
+```
+通道切换（默认 GitHub Pages；ghproxy / raw / jsDelivr 随时切换，全页地址跟随）
+点播区（客户端页签：TVBox / 影视仓 / FongMi / OK影视 / PickTV / ZyPlayer / MarcoMovie / 猫影视
+        × 推荐 / 全量 / 1080P / 720P / SD 卡片，跟随通道）
+直播区（8 张直播源卡片，跟随通道；「复制链接」复制当前通道地址）
+口径说明
+```
+
+- 通道机制：所有卡片地址由顶部按钮动态生成（`route` 变量 + `url()` 拼接），切通道即全页换地址；
+- 直播卡片「打开」链接初始为 Pages 真实地址（JS 不跑也能点开），切通道时 JS 更新；
+- 含本地 deps 的版本（DRPY/Spider/CatVod）走 raw/jsDelivr/ghproxy；CMS-only 可用 Pages。
+
+## 数据流
+
+```
+upstreams.json ──fetch_merge──> tvbox.json ──probe──> probe/*.json
+      │                            └─config_validate──> exports/config_quality.json
+      └─discover──> radar/discovered.json ──evaluate──> candidate_eval.json
+                       └─(人工确认)─> 收编进 upstreams.json
+      probe + state/quality_pools ──build_dist──> dist/ecosystems/<客户端>/*.json ──Pages──> 订阅站
+```
+
+---
+
+以下为导入仓库的原始文档（自引用已改为 teleyingshi 自身）：
+
 # tvbox-config · 视频源订阅与分客户端版本
 
 把全网视频源做成**可验证、可订阅、按客户端分版**的仓库：采集 → 实测 → 目录 → 按软件出配置 → Pages 订阅站。
