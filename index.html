@@ -56,10 +56,10 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
     <h1>选好客户端，<br>一键拿<span class="mark">视频源订阅</span>。</h1>
     <p class="sub">同一批实测源，按客户端软件分版输出：TVBox、影视仓、FongMi/蜂蜜、OK影视、PickTV、ZyPlayer、MarcoMovie，以及 spider-only 的猫影视 CatVod。</p>
     <div class="routes" id="routes">
-      <button data-route="ghproxy" class="active">ghproxy</button>
+      <button data-route="ghproxy" class="">ghproxy</button>
       <button data-route="raw">raw</button>
       <button data-route="jsdelivr">jsDelivr</button>
-      <button data-route="pages">GitHub Pages</button>
+      <button data-route="pages" class="active">GitHub Pages</button>
       <span class="hint">含本地 deps 的版本请优先 raw/jsDelivr/ghproxy；Pages 通道未携带 deps。</span>
       <span class="hint" id="mirrorhint">国内快线：gh-proxy.com（每日测速择优）</span>
     </div>
@@ -133,7 +133,7 @@ const BASE = {
   jsdelivr:"https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/dist/ecosystems/",
   ghproxy:mirror+RAW
 };
-let route="ghproxy", active="tvbox";
+let route="pages", active="tvbox";
 function url(path){return BASE[route]+path}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function files(c){
