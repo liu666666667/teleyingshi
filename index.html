@@ -214,6 +214,23 @@ document.querySelectorAll("#routes button").forEach(function(b){
 updateLive();
 
 
+
+// ===== 直播卡片复制按钮绑定 =====
+document.querySelectorAll("[data-copy-target]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var code=btn.closest(".card").querySelector("code");
+    if(!code)return;
+    var t=code.textContent;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(function(){var o=btn.textContent;btn.textContent="已复制";setTimeout(function(){btn.textContent=o},1200);});
+    }else{
+      var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();
+      try{document.execCommand("copy");var o=btn.textContent;btn.textContent="已复制";setTimeout(function(){btn.textContent=o},1200);}catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+});
+
 </script>
 </body>
 </html>
