@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-13T08:16:57",
- "deps_files": 7267,
- "deps_bytes": 1091994265,
- "duplicate_groups": 1290,
- "duplicate_savable_bytes": 299869429,
- "unreferenced_count": 3002,
- "unreferenced_bytes": 448635533,
- "refs_product": 2272,
- "refs_manifest": 3700,
- "refs_consumer": 554,
- "refs_total": 4968,
+ "generated_at": "2026-12-13T08:59:16",
+ "deps_files": 8550,
+ "deps_bytes": 1292787516,
+ "duplicate_groups": 1928,
+ "duplicate_savable_bytes": 488988025,
+ "unreferenced_count": 3955,
+ "unreferenced_bytes": 605294745,
+ "refs_product": 2209,
+ "refs_manifest": 4030,
+ "refs_consumer": 643,
+ "refs_total": 5298,
  "jar_suffix_mismatch": [
   {
    "path": "deps/external/c4f552b6fe-%E5%B0%8F%E8%8B%B9%E6%9E%9C.txt",
@@ -137,7 +137,7 @@
    "content": "jar"
   }
  ],
- "jar_suffix_mismatch_count": 105,
+ "jar_suffix_mismatch_count": 130,
  "jar_suffix_rewrite_suggestions": [
   {
    "from": "deps/zhouj/box/raw.githubusercontent.com/zhoujck/config/main/jar/wuao.txt",
@@ -262,6 +262,11 @@
   {
    "from": "deps/sv/iqinu/342/790/68790342/175492501342882a47a74800c50acc8fee173f0038fe31754925012.jpg",
    "to": "deps/sv/iqinu/342/790/68790342/175492501342882a47a74800c50acc8fee173f0038fe31754925012.jar",
+   "referenced": true
+  },
+  {
+   "from": "deps/sv/iqinu/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png",
+   "to": "deps/sv/iqinu/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.jar",
    "referenced": true
   }
  ],
@@ -414,6 +419,8 @@
    "files": [
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/a71a173ea7-c66a4b5356141c49fd45ec51568017b4.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/txt/a71a173ea7-c66a4b5356141c49fd45ec51568017b4.txt",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/24-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/8-539s/tv/jx/gaozhong.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/8-691s/tv/jx/gaozhong.txt",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/25-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
    ]
@@ -463,7 +470,8 @@
    "files": [
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/9b90563219-ng_open.js",
     "/home/runner/work/teleyingshi/teleyingshi/deps/js/ng_open.js",
-    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/22-243s/lib/猫南瓜.js"
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/22-243s/lib/猫南瓜.js",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/21-243s/lib/猫南瓜.js"
    ]
   },
   {
@@ -569,9 +577,11 @@
    "md5": "f9f11e089ea36cc3f658e9fbd6e2fc35",
    "files": [
     "/home/runner/work/teleyingshi/teleyingshi/deps/external/6ac52bae08-eded33cf.py",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/39-154s/py/py_201.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/253-216s/py/py_200.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/7-698s/heads/main/yingshi/py8/酷狗音乐.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/auto/44-154s/py/py_201.py",
+    "/home/runner/work/teleyingshi/teleyingshi/deps/auto/212-216s/py/py_200.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/feishu-sync/PY/酷我音乐.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/feishu-sync/PY/酷我音乐~5da278.py",
     "/home/runner/work/teleyingshi/teleyingshi/deps/feishu-sync/f/eded33cf.py"
@@ -606,35 +616,41 @@
   {
    "path": "deps/external/5fedb118b0-yy.txt",
    "bytes": 23269315,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pro_d1fa8c95.jar",
    "bytes": 8388608,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/950055803_4_1788301315144.jar",
    "bytes": 8388608,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_aaa902d2.jar",
    "bytes": 8388608,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/so.jar",
    "bytes": 8388608,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/yt_a4a15fb7.jar",
+   "bytes": 8388608,
+   "age_days": 0.1,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/189-37s/jar/pro.jar",
    "bytes": 8388608,
    "age_days": 0.0,
    "gc_candidate": false
@@ -642,115 +658,109 @@
   {
    "path": "deps/feishu-sync/raw.githubusercontent.com/ediart/tvbox/refs/heads/main/TVBoxOSC/tvbox/madou.m3u",
    "bytes": 8388608,
+   "age_days": 0.1,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/manifest.json.pre_gc",
+   "bytes": 8056299,
    "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/manifest.json",
-   "bytes": 8056204,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/manifest.json.pre_gc",
-   "bytes": 7493543,
+   "bytes": 7892806,
    "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/custom_spider_5263a3ed.jar",
    "bytes": 5641964,
+   "age_days": 0.1,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
+   "bytes": 4884290,
    "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_562b836d.jar",
    "bytes": 4455794,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/localized/661db40b55-151152556_4_1791646713268.jar",
    "bytes": 4383198,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/localized/7882b1db85-350167968_3_1790963314413.jar",
    "bytes": 4370910,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_05ea0c7f.jar",
    "bytes": 4288482,
+   "age_days": 0.1,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/123-77s/fish2035/pg/-/git/raw/main/pg.jar",
+   "bytes": 4156519,
    "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/sv/quanying/upload/5695330/2026-09-18/leave/466454997_2_1789736334293.jar",
    "bytes": 4104670,
+   "age_days": 0.1,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/81-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar",
+   "bytes": 4047326,
    "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_bfb02655.jar",
    "bytes": 3814000,
+   "age_days": 0.1,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/46-152s/pg.jar",
+   "bytes": 3811113,
+   "age_days": 0.0,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/186-41s/HTB/PG/pg.jar",
+   "bytes": 3810634,
+   "age_days": 0.0,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/29-198s/t02/spiders/ja909ed2ce040.jar.png",
+   "bytes": 3776990,
+   "age_days": 0.0,
+   "gc_candidate": false
+  },
+  {
+   "path": "deps/auto/163-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png",
+   "bytes": 3765323,
    "age_days": 0.0,
    "gc_candidate": false
   },
   {
    "path": "deps/jar/pg_2a1b01e8.jar",
    "bytes": 3763438,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/feishu-sync/f/1r3Whq/live6.m3u",
-   "bytes": 3713397,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/localized/240b28a7e4-Yoursmile.jar",
-   "bytes": 3438008,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/jar/yt_2860a1c2.jar",
-   "bytes": 3387728,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/jar/spider_5373bfbb.jar",
-   "bytes": 3170703,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/localized/b3822368a5-936060006_2_1791715004566.jar",
-   "bytes": 3162590,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/jar/aidaox-gongju-20260923-104417.jar",
-   "bytes": 3160065,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/jar/aidaox-gongju-20260921-101405.jar",
-   "bytes": 3160060,
-   "age_days": 0.0,
-   "gc_candidate": false
-  },
-  {
-   "path": "deps/jar/aidaox-gongju-20260924-191100.jar",
-   "bytes": 3147272,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "gc_candidate": false
   }
  ]
