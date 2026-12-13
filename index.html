@@ -224,6 +224,25 @@ document.querySelectorAll("#routes button").forEach(function(b){
   b.addEventListener("click",updateLive);
 });
 updateLive();
+
+// ===== 旧版订阅：跟随通道切换 =====
+function rootUrl(p){
+  if(route==="pages")return SITE+p;
+  if(route==="jsdelivr")return "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/"+p;
+  if(route==="ghproxy")return mirror+"https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+p;
+  return "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+p;
+}
+function updateOld(){
+  document.querySelectorAll("[data-oldpath]").forEach(function(el){
+    var u=rootUrl(el.dataset.oldpath);
+    el.textContent=u;el.dataset.copy=u;
+  });
+}
+document.querySelectorAll("#routes button").forEach(function(b){
+  b.addEventListener("click",updateOld);
+});
+updateOld();
+
 </script>
 </body>
 </html>
