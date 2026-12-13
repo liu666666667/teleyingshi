@@ -39,8 +39,7 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
   .live-label { font-size: 11px; color: #999; width: 64px; flex: none; }
   .live-row code { flex: 1; font-size: 11px; background: #f6f6f6; padding: 8px 10px; border-radius: 6px; word-break: break-all; font-family: Consolas, Menlo, monospace; }
   .copybtn { border: 0; background: #222; color: #fff; border-radius: 6px; padding: 7px 14px; font-size: 12px; cursor: pointer; flex: none; }
-  .oldsub { margin: 26px 0; }
-  .oldsub h2 { font-size: 17px; margin-bottom: 6px; }
+    .oldsub h2 { font-size: 17px; margin-bottom: 6px; }
   .oldsub p { font-size: 12px; color: #888; margin-bottom: 12px; }
   .oldsub .note { margin-top: 12px; font-size: 12px; }
   .oldsub .note a { color: #2a6; }
@@ -100,20 +99,7 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
 
 
   
-  <section class="oldsub">
-    <h2>旧版订阅（兼容保留）</h2>
-    <p>旧版全量聚合配置与分层导出。跟随上方通道切换，点「复制链接」导入。</p>
-    <div class="cards">
-      <div class="card"><h3>推荐版</h3><code data-oldpath="tvbox_recommended.json"></code><div class="row"><button class="copy" data-copy-target="old-1">复制链接</button></div></div>
-      <div class="card"><h3>全量版</h3><code data-oldpath="tvbox.json"></code><div class="row"><button class="copy" data-copy-target="old-2">复制链接</button></div></div>
-      <div class="card"><h3>点播全集</h3><code data-oldpath="vod.json"></code><div class="row"><button class="copy" data-copy-target="old-3">复制链接</button></div></div>
-      <div class="card"><h3>短剧</h3><code data-oldpath="short.json"></code><div class="row"><button class="copy" data-copy-target="old-4">复制链接</button></div></div>
-      <div class="card"><h3>健康分层 · 完全可用</h3><code data-oldpath="exports/healthy.json"></code><div class="row"><button class="copy" data-copy-target="old-5">复制链接</button></div></div>
-      <div class="card"><h3>健康分层 · 可用</h3><code data-oldpath="exports/usable.json"></code><div class="row"><button class="copy" data-copy-target="old-6">复制链接</button></div></div>
-      <div class="card"><h3>健康分层 · 全部</h3><code data-oldpath="exports/all.json"></code><div class="row"><button class="copy" data-copy-target="old-7">复制链接</button></div></div>
-    </div>
-    <p class="note"><a href="https://liu666666667.github.io/teleyingshi/tvbox.html" target="_blank" rel="noopener">旧版聚合订阅页 tvbox.html →</a></p>
-  </section>
+  
 
   <section class="note">
     <strong>口径：</strong>推荐版只放通过「分类 + 搜索」实测的 CMS 站；按画质分档见下方备选池（1080P/720P/SD，池内按码率+起播排序，站点名改为「档位+序号」如 1080P①）。未测画质的源只在全量版；全量版包含 DRPY/Spider/短剧等，type 语义与能力因客户端而异。4K 池暂缺：4K 命名源实测最高 1080P（或无播放地址），不收。
@@ -225,23 +211,6 @@ document.querySelectorAll("#routes button").forEach(function(b){
 });
 updateLive();
 
-// ===== 旧版订阅：跟随通道切换 =====
-function rootUrl(p){
-  if(route==="pages")return SITE+p;
-  if(route==="jsdelivr")return "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/"+p;
-  if(route==="ghproxy")return mirror+"https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+p;
-  return "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+p;
-}
-function updateOld(){
-  document.querySelectorAll("[data-oldpath]").forEach(function(el){
-    var u=rootUrl(el.dataset.oldpath);
-    el.textContent=u;el.dataset.copy=u;
-  });
-}
-document.querySelectorAll("#routes button").forEach(function(b){
-  b.addEventListener("click",updateOld);
-});
-updateOld();
 
 </script>
 </body>
