@@ -45,6 +45,9 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
   .oldsub .note { margin-top: 12px; font-size: 12px; }
   .oldsub .note a { color: #2a6; }
   .copybtn { border: 0; background: #222; color: #fff; border-radius: 6px; padding: 7px 14px; font-size: 12px; cursor: pointer; flex: none; }
+  .live-sec { margin: 26px 0; }
+  .live-sec h2 { font-size: 17px; margin-bottom: 6px; }
+  .live-sec p { font-size: 12px; color: #888; margin-bottom: 12px; line-height: 1.7; }
 </style>
 </head>
 <body>
@@ -74,11 +77,17 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
 
   
   
-  <section class="live-card">
+  
+  
+  <section class="live-sec">
     <h2>直播源</h2>
     <p>分类直播频道（央视/卫视/港台分组，测速优选）。影视仓 / TVBox：设置 → 直播源 → 复制下方链接导入。跟随上方通道切换。</p>
-    <div class="live-row"><code id="live-url"></code><button class="copybtn" data-copy-target="live-url">复制链接</button></div>
+    <div class="cards">
+      <div class="card"><span class="tag">分类直播</span><h3>央视 / 卫视 / 港台分组</h3><code id="live-url"></code><div class="row"><button class="copy" data-copy-target="live-url">复制链接</button><a class="open" id="live-open" href="#" target="_blank" rel="noopener">打开</a></div></div>
+    </div>
   </section>
+
+
 
 
   
@@ -186,30 +195,27 @@ fetch(SITE+"state/mirror_ranking.json").then(r=>r.ok?r.json():null).then(d=>{
 
 
 // ===== 直播 + 旧版订阅：跟随通道切换 =====
+
+// ===== 直播：跟随通道切换 =====
 function liveUrl(){
   if(route==="pages")return SITE+"live.json";
   if(route==="jsdelivr")return "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/live.json";
   if(route==="ghproxy")return mirror+"https://raw.githubusercontent.com/liu666666667/teleyingshi/main/live.json";
   return "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/live.json";
 }
-function rootUrl(p){
-  if(route==="pages")return SITE+p;
-  if(route==="jsdelivr")return "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/"+p;
-  if(route==="ghproxy")return mirror+"https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+p;
-  return "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+p;
-}
-function updateExtra(){
+function updateLive(){
   var lu=document.getElementById("live-url");
-  if(lu){lu.textContent=liveUrl();lu.dataset.copy=liveUrl();}
-  document.querySelectorAll("[data-oldpath]").forEach(function(el){
-    var u=rootUrl(el.dataset.oldpath);
-    el.textContent=u;el.dataset.copy=u;
-  });
+  if(lu){
+    var u=liveUrl();
+    lu.textContent=u;lu.dataset.copy=u;
+    var op=document.getElementById("live-open");
+    if(op)op.href=u;
+  }
 }
 document.querySelectorAll("#routes button").forEach(function(b){
-  b.addEventListener("click",updateExtra);
+  b.addEventListener("click",updateLive);
 });
-updateExtra();
+updateLive();
 document.querySelectorAll(".copybtn,[data-copy-target]").forEach(function(btn){
   btn.addEventListener("click",function(){
     var code=document.getElementById(btn.dataset.copyTarget);
