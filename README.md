@@ -2,8 +2,8 @@
 
 把全网视频源做成**可验证、可订阅、按客户端分版**的仓库：采集 → 实测 → 目录 → 按软件出配置 → Pages 订阅站。
 
-- **订阅站**：https://hebijunge.github.io/tvbox-config/ecosystems/
-- **主站导航**：https://hebijunge.github.io/tvbox-config/
+- **订阅站**：https://liu666666667.github.io/teleyingshi/ecosystems/
+- **主站导航**：https://liu666666667.github.io/teleyingshi/
 - **当前版本基线**：2026-12-09 实测（CMS + Spider/CSP + DRPY；成人线单独维护，不在此仓库发布）
 
 ## 快速订阅
@@ -13,13 +13,13 @@
 推荐版（4 站：巨量 / 木吉 / 大众 / 金鹰，均有分类 + 搜索；2026-12-12 实测替换超时的西瓜）：
 
 ```text
-https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json
+https://ghproxy.net/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/tvbox/video-recommended.json
 ```
 
 全量版（149 站：CMS + DRPY + Spider）：
 
 ```text
-https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-full.json
+https://ghproxy.net/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/tvbox/video-full.json
 ```
 
 按画质备选池（按实测分辨率分档；池内站点名已改为 `1080P①` / `720P①` / `SD①`，按码率+起播排序）：
@@ -47,9 +47,9 @@ https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/mai
 多线路同构，把上面的 ghproxy 前缀替换即可：
 
 ```text
-https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json
-https://cdn.jsdelivr.net/gh/hebijunge/tvbox-config@main/dist/ecosystems/tvbox/video-recommended.json
-https://hebijunge.github.io/tvbox-config/ecosystems/tvbox/video-recommended.json
+https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/tvbox/video-recommended.json
+https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/dist/ecosystems/tvbox/video-recommended.json
+https://liu666666667.github.io/teleyingshi/ecosystems/tvbox/video-recommended.json
 ```
 
 > 含 DRPY / Spider / CatVod 的版本依赖仓内 `deps/`：请优先 ghproxy / raw / jsDelivr。Pages 通道不带 `deps/`，只适合 CMS-only 版本。
@@ -57,8 +57,8 @@ https://hebijunge.github.io/tvbox-config/ecosystems/tvbox/video-recommended.json
 ### 猫影视 CatVod（仅 Spider/CSP）
 
 ```text
-https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/catvod/catvod-global-c5.json
-https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/catvod/catvod-global-c3plus.json
+https://ghproxy.net/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/catvod/catvod-global-c5.json
+https://ghproxy.net/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/catvod/catvod-global-c3plus.json
 ```
 
 - 全局 C5：77 站；全局 C3+：130 站。

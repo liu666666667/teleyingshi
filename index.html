@@ -64,10 +64,10 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
     type 数字在不同客户端版本含义不完全一致，导入后请先用「搜索 + 播放」验证；猫影视不吃 CMS JSON/XML 和 DRPY。
     所有版本非成人；成人线单独维护，不进入此页。
     Pages 通道不带 `deps/`，含 DRPY/Spider/CatVod 的版本请使用 raw / jsDelivr / ghproxy；CMS-only 版本可用 Pages。
-    旧版全量聚合配置（TVBox 1708 / 4331 站）保留在 <a href="https://hebijunge.github.io/tvbox-config/tvbox.html">tvbox.html</a>。
+    旧版全量聚合配置（TVBox 1708 / 4331 站）保留在 <a href="https://liu666666667.github.io/teleyingshi/tvbox.html">tvbox.html</a>。
   </section>
 
-  <footer>视频源订阅站 · 按客户端分版 · <a href="https://github.com/hebijunge/tvbox-config" target="_blank" rel="noopener">GitHub</a> · <a href="https://hebijunge.github.io/tvbox-config/tvbox.html">旧版聚合订阅</a><br><span id="updated"></span></footer>
+  <footer>视频源订阅站 · 按客户端分版 · <a href="https://github.com/liu666666667/teleyingshi" target="_blank" rel="noopener">GitHub</a> · <a href="https://liu666666667.github.io/teleyingshi/tvbox.html">旧版聚合订阅</a><br><span id="updated"></span></footer>
 </div>
 <script>
 const CLIENTS = {
@@ -80,13 +80,13 @@ const CLIENTS = {
   marcomovie:{name:"MarcoMovie",forms:"JSON CMS · CatVod · DRPY",desc:"TVBox 单仓结构可用；Python/CatVod 通道另测。"},
   catvod:{name:"猫影视 CatVod",forms:"仅 Spider JAR/CSP",desc:"不吃 CMS JSON/XML、DRPY；全局版用顶层 spider，单站自带 jar 的走 per-jar 分组。",special:true}
 };
-const SITE="https://hebijunge.github.io/tvbox-config/";
+const SITE="https://liu666666667.github.io/teleyingshi/";
 let mirror="https://gh-proxy.com/";
-const RAW="https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/";
+const RAW="https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/";
 const BASE = {
   pages:SITE+"ecosystems/",
   raw:RAW,
-  jsdelivr:"https://cdn.jsdelivr.net/gh/hebijunge/tvbox-config@main/dist/ecosystems/",
+  jsdelivr:"https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/dist/ecosystems/",
   ghproxy:mirror+RAW
 };
 let route="ghproxy", active="tvbox";

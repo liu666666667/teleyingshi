@@ -31,7 +31,7 @@ GH_MIRRORS_DEFAULT = (
     "https://gh.acmsz.top/"
 )
 
-REPO_RAW = "https://raw.githubusercontent.com/hebijunge/tvbox-config/main"
+REPO_RAW = "https://raw.githubusercontent.com/liu666666667/teleyingshi/main"
 
 SHORT_KEYWORDS = [
     "短剧", "微短剧", "短剧场",   # 中文
