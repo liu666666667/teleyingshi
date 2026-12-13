@@ -32,6 +32,13 @@ h1 .mark{color:var(--accent)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}.step b{display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;background:var(--accent2);color:#fff;font-size:12px;margin-right:6px}
 footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media (max-width:640px){.wrap{padding:18px 14px 70px}.card{padding:15px}}
+  .live-card { margin: 26px 0; padding: 18px 20px; border: 1px solid #eee; border-radius: 10px; background: #fff; }
+  .live-card h2 { font-size: 17px; margin-bottom: 6px; }
+  .live-card p { font-size: 12px; color: #888; margin-bottom: 12px; line-height: 1.7; }
+  .live-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .live-label { font-size: 11px; color: #999; width: 64px; flex: none; }
+  .live-row code { flex: 1; font-size: 11px; background: #f6f6f6; padding: 8px 10px; border-radius: 6px; word-break: break-all; font-family: Consolas, Menlo, monospace; }
+  .copybtn { border: 0; background: #222; color: #fff; border-radius: 6px; padding: 7px 14px; font-size: 12px; cursor: pointer; flex: none; }
 </style>
 </head>
 <body>
@@ -59,15 +66,27 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
     <div class="step"><b>3</b><strong>导入</strong><br>TVBox 系：设置 → 点播/配置地址 → 粘贴。猫影视：只接受 spider 版。</div>
   </section>
 
+  
+  <section class="live-card">
+    <h2>直播源</h2>
+    <p>分类直播频道列表（央视/卫视/港台分组，已测速优选）。影视仓 / TVBox：设置 → 直播源 / 直播地址 → 复制下方链接导入。</p>
+    <div class="live-urls">
+      <div class="live-row"><span class="live-label">raw 直连</span><code id="live-raw"></code><button class="copybtn" data-target="live-raw">复制</button></div>
+      <div class="live-row"><span class="live-label">jsDelivr</span><code id="live-js"></code><button class="copybtn" data-target="live-js">复制</button></div>
+      <div class="live-row"><span class="live-label">gh-proxy</span><code id="live-gh"></code><button class="copybtn" data-target="live-gh">复制</button></div>
+      <div class="live-row"><span class="live-label">Pages</span><code id="live-pages"></code><button class="copybtn" data-target="live-pages">复制</button></div>
+    </div>
+  </section>
+
   <section class="note">
     <strong>口径：</strong>推荐版只放通过「分类 + 搜索」实测的 CMS 站；按画质分档见下方备选池（1080P/720P/SD，池内按码率+起播排序，站点名改为「档位+序号」如 1080P①）。未测画质的源只在全量版；全量版包含 DRPY/Spider/短剧等，type 语义与能力因客户端而异。4K 池暂缺：4K 命名源实测最高 1080P（或无播放地址），不收。
     type 数字在不同客户端版本含义不完全一致，导入后请先用「搜索 + 播放」验证；猫影视不吃 CMS JSON/XML 和 DRPY。
     所有版本非成人；成人线单独维护，不进入此页。
     Pages 通道不带 `deps/`，含 DRPY/Spider/CatVod 的版本请使用 raw / jsDelivr / ghproxy；CMS-only 版本可用 Pages。
-    旧版全量聚合配置（TVBox 1708 / 4331 站）保留在 <a href="https://liu666666667.github.io/teleyingshi/tvbox.html">tvbox.html</a>。
+    旧版全量聚合配置（TVBox 1708 / 4331 站）保留在 <a href="https://hebijunge.github.io/tvbox-config/tvbox.html">tvbox.html</a>。
   </section>
 
-  <footer>视频源订阅站 · 按客户端分版 · <a href="https://github.com/liu666666667/teleyingshi" target="_blank" rel="noopener">GitHub</a> · <a href="https://liu666666667.github.io/teleyingshi/tvbox.html">旧版聚合订阅</a><br><span id="updated"></span></footer>
+  <footer>视频源订阅站 · 按客户端分版 · <a href="https://github.com/hebijunge/tvbox-config" target="_blank" rel="noopener">GitHub</a> · <a href="https://hebijunge.github.io/tvbox-config/tvbox.html">旧版聚合订阅</a><br><span id="updated"></span></footer>
 </div>
 <script>
 const CLIENTS = {
@@ -80,13 +99,13 @@ const CLIENTS = {
   marcomovie:{name:"MarcoMovie",forms:"JSON CMS · CatVod · DRPY",desc:"TVBox 单仓结构可用；Python/CatVod 通道另测。"},
   catvod:{name:"猫影视 CatVod",forms:"仅 Spider JAR/CSP",desc:"不吃 CMS JSON/XML、DRPY；全局版用顶层 spider，单站自带 jar 的走 per-jar 分组。",special:true}
 };
-const SITE="https://liu666666667.github.io/teleyingshi/";
+const SITE="https://hebijunge.github.io/tvbox-config/";
 let mirror="https://gh-proxy.com/";
-const RAW="https://raw.githubusercontent.com/liu666666667/teleyingshi/main/dist/ecosystems/";
+const RAW="https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/";
 const BASE = {
   pages:SITE+"ecosystems/",
   raw:RAW,
-  jsdelivr:"https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/dist/ecosystems/",
+  jsdelivr:"https://cdn.jsdelivr.net/gh/hebijunge/tvbox-config@main/dist/ecosystems/",
   ghproxy:mirror+RAW
 };
 let route="ghproxy", active="tvbox";
@@ -145,6 +164,27 @@ fetch(SITE+"state/mirror_ranking.json").then(r=>r.ok?r.json():null).then(d=>{
   if(h)h.textContent="国内快线："+mirror.replace(/^https:\/\//,"").replace(/\/$/,"")+"（每日测速择优）";
   if(route==="ghproxy")render();
 }).catch(()=>{});
+
+// 直播源地址（四通道）
+document.getElementById("live-raw").textContent = "https://raw.githubusercontent.com/liu666666667/teleyingshi/main/live.json";
+document.getElementById("live-js").textContent = "https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/live.json";
+document.getElementById("live-gh").textContent = "https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/live.json";
+document.getElementById("live-pages").textContent = "https://liu666666667.github.io/teleyingshi/live.json";
+document.querySelectorAll(".copybtn").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var code = document.getElementById(btn.dataset.target);
+    var text = code.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { btn.textContent = "已复制"; setTimeout(function () { btn.textContent = "复制"; }, 1500); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); btn.textContent = "已复制"; setTimeout(function () { btn.textContent = "复制"; }, 1500); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  });
+});
+
 </script>
 </body>
 </html>
