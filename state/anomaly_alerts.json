@@ -1,11 +1,74 @@
 {
  "alerts": [
   {
+   "name": "feishu-sync",
+   "field": "bytes",
+   "prev": 1294552,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "juhe-tvapi",
+   "field": "bytes",
+   "prev": 47345,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "qist/jsm",
    "field": "bytes",
    "prev": 41477,
-   "cur": 17714,
-   "ratio": 0.57
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "qist/jsm",
+   "field": "sites",
+   "prev": 152,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "qist/dianshi",
+   "field": "bytes",
+   "prev": 40780,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "qist/fty",
+   "field": "bytes",
+   "prev": 11796,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "qist/XYQ",
+   "field": "bytes",
+   "prev": 19017,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "qist/9918",
+   "field": "bytes",
+   "prev": 15264,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "qist/99188",
+   "field": "bytes",
+   "prev": 15243,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "gao/XYQ",
+   "field": "bytes",
+   "prev": 19203,
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "gao/XYQ",
@@ -15,16 +78,44 @@
    "ratio": 1.0
   },
   {
+   "name": "gao/0827",
+   "field": "bytes",
+   "prev": 9972,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "cluntop/jsm",
    "field": "bytes",
    "prev": 40249,
-   "cur": 17714,
-   "ratio": 0.56
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "cluntop/jsm",
    "field": "sites",
    "prev": 79,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "cluntop/box",
+   "field": "bytes",
+   "prev": 31314,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "cluntop/fun",
+   "field": "bytes",
+   "prev": 39756,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "cluntop/aa",
+   "field": "bytes",
+   "prev": 16215,
    "cur": 0,
    "ratio": 1.0
   },
@@ -36,9 +127,58 @@
    "ratio": 1.0
   },
   {
+   "name": "cluntop/wv",
+   "field": "bytes",
+   "prev": 3596,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "cluntop/test",
+   "field": "bytes",
+   "prev": 1833,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "nxppru/XYQ",
+   "field": "bytes",
+   "prev": 19197,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "nxppru/XYQ",
    "field": "sites",
    "prev": 49,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "nxppru/0821",
+   "field": "bytes",
+   "prev": 23881,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "nxppru/0825",
+   "field": "bytes",
+   "prev": 27642,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "top98",
+   "field": "bytes",
+   "prev": 16542,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "pg/jsm",
+   "field": "bytes",
+   "prev": 34365,
    "cur": 0,
    "ratio": 1.0
   },
@@ -50,16 +190,44 @@
    "ratio": 1.0
   },
   {
-   "name": "deepseek/8815wmz",
+   "name": "deepseek/gaoops404",
    "field": "bytes",
-   "prev": 23318,
+   "prev": 17495,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "deepseek/8815wmz",
-   "field": "sites",
-   "prev": 98,
+   "name": "deepseek/gao777520",
+   "field": "bytes",
+   "prev": 17495,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "tushen6/tvbox",
+   "field": "bytes",
+   "prev": 6076,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "victor/tvbox",
+   "field": "bytes",
+   "prev": 49829,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "franksun/cks2026",
+   "field": "bytes",
+   "prev": 23987,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "yingm/dm",
+   "field": "bytes",
+   "prev": 8737,
    "cur": 0,
    "ratio": 1.0
   },
@@ -71,6 +239,13 @@
    "ratio": 1.0
   },
   {
+   "name": "bocai/x4",
+   "field": "bytes",
+   "prev": 56438,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "bocai/update",
    "field": "bytes",
    "prev": 84605,
@@ -78,16 +253,23 @@
    "ratio": 1.0
   },
   {
-   "name": "fantaiying/tv",
+   "name": "xingfu/bbm",
    "field": "bytes",
-   "prev": 13126,
+   "prev": 53722,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "fantaiying/tv",
-   "field": "sites",
-   "prev": 48,
+   "name": "aowu/kstore",
+   "field": "bytes",
+   "prev": 14854,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "shaoer/tv",
+   "field": "bytes",
+   "prev": 35203,
    "cur": 0,
    "ratio": 1.0
   },
@@ -95,27 +277,27 @@
    "name": "laozhang/serv00",
    "field": "bytes",
    "prev": 12834,
-   "cur": 27648,
-   "ratio": 1.15
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "laozhang/serv00",
    "field": "sites",
    "prev": 19,
-   "cur": 111,
-   "ratio": 4.84
-  },
-  {
-   "name": "dongli/chigua",
-   "field": "bytes",
-   "prev": 45010,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "dongli/chigua",
-   "field": "sites",
-   "prev": 93,
+   "name": "xiaxia/qk4k",
+   "field": "bytes",
+   "prev": 21864,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "xiaokai/kai",
+   "field": "bytes",
+   "prev": 20842,
    "cur": 0,
    "ratio": 1.0
   },
@@ -123,27 +305,20 @@
    "name": "xiaohuban/hb",
    "field": "bytes",
    "prev": 27496,
-   "cur": 0,
-   "ratio": 1.0
+   "cur": 52869,
+   "ratio": 0.92
   },
   {
    "name": "xiaohuban/hb",
    "field": "sites",
    "prev": 67,
-   "cur": 0,
-   "ratio": 1.0
+   "cur": 147,
+   "ratio": 1.19
   },
   {
-   "name": "tianshen/iy",
+   "name": "sv/tiantian-qiaoji",
    "field": "bytes",
-   "prev": 22562,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "tianshen/iy",
-   "field": "sites",
-   "prev": 100,
+   "prev": 41788,
    "cur": 0,
    "ratio": 1.0
   },
@@ -151,8 +326,8 @@
    "name": "sv/api",
    "field": "bytes",
    "prev": 61595,
-   "cur": 27648,
-   "ratio": 0.55
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "sv/api",
@@ -162,30 +337,93 @@
    "ratio": 1.0
   },
   {
+   "name": "sv/feimao",
+   "field": "bytes",
+   "prev": 23283,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/feimao",
+   "field": "sites",
+   "prev": 50,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/wangxiaoer",
+   "field": "bytes",
+   "prev": 27934,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/xiaobudian",
+   "field": "bytes",
+   "prev": 35955,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/xiaomi",
+   "field": "bytes",
+   "prev": 18269,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/xiaosa",
+   "field": "bytes",
+   "prev": 62428,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "sv/liucn-m",
    "field": "bytes",
    "prev": 57874,
-   "cur": 27343,
-   "ratio": 0.53
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "sv/liucn-m",
    "field": "sites",
    "prev": 234,
-   "cur": 66,
-   "ratio": 0.72
-  },
-  {
-   "name": "sv/iqinu",
-   "field": "bytes",
-   "prev": 33807,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "sv/iqinu",
-   "field": "sites",
-   "prev": 82,
+   "name": "sv/changqing",
+   "field": "bytes",
+   "prev": 24728,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/fenxiangzhe",
+   "field": "bytes",
+   "prev": 82982,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/lege-dj",
+   "field": "bytes",
+   "prev": 40179,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/fongmi-z",
+   "field": "bytes",
+   "prev": 18344,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/tianwei",
+   "field": "bytes",
+   "prev": 51247,
    "cur": 0,
    "ratio": 1.0
   },
@@ -200,13 +438,20 @@
    "name": "sv/tiantiankaixin",
    "field": "bytes",
    "prev": 65314,
-   "cur": 27648,
-   "ratio": 0.58
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "sv/tiantiankaixin",
    "field": "sites",
    "prev": 126,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "sv/xiangyaqing",
+   "field": "bytes",
+   "prev": 33880,
    "cur": 0,
    "ratio": 1.0
   },
@@ -221,8 +466,8 @@
    "name": "sv/baipiao",
    "field": "bytes",
    "prev": 4631,
-   "cur": 27648,
-   "ratio": 4.97
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "sv/baipiao",
@@ -235,13 +480,20 @@
    "name": "sv/xiquyinyue",
    "field": "bytes",
    "prev": 13737,
-   "cur": 27648,
-   "ratio": 1.01
+   "cur": 0,
+   "ratio": 1.0
   },
   {
    "name": "sv/xiquyinyue",
    "field": "sites",
    "prev": 10,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "shiguang/svip",
+   "field": "bytes",
+   "prev": 108346,
    "cur": 0,
    "ratio": 1.0
   },
@@ -260,25 +512,18 @@
    "ratio": 1.0
   },
   {
-   "name": "wex/newwex",
-   "field": "sites",
-   "prev": 97,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "bocai/x4pro",
-   "field": "bytes",
-   "prev": 108405,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
    "name": "bocai/update",
    "field": "bytes",
    "prev": 84605,
    "cur": 0,
    "ratio": 1.0
+  },
+  {
+   "name": "sv/api",
+   "field": "bytes",
+   "prev": 61595,
+   "cur": 27774,
+   "ratio": 0.55
   },
   {
    "name": "sv/quanying",
@@ -302,9 +547,30 @@
    "ratio": 1.0
   },
   {
+   "name": "yoursmile66-tvbox",
+   "field": "bytes",
+   "prev": 114941,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "ibert-fmml",
+   "field": "bytes",
+   "prev": 26772,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "iptv0610-xp",
    "field": "bytes",
    "prev": 158526,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "xisohi-china-iptv",
+   "field": "bytes",
+   "prev": 131447,
    "cur": 0,
    "ratio": 1.0
   },
@@ -323,208 +589,460 @@
    "ratio": 1.0
   },
   {
-   "name": "auto/17-298s",
-   "field": "bytes",
-   "prev": 51619,
-   "cur": 114341,
-   "ratio": 1.22
-  },
-  {
    "name": "auto/18-298s",
    "field": "bytes",
-   "prev": 51619,
-   "cur": 113875,
-   "ratio": 1.21
+   "prev": 113875,
+   "cur": 51619,
+   "ratio": 0.55
   },
   {
    "name": "auto/19-298s",
    "field": "bytes",
-   "prev": 114341,
+   "prev": 52713,
+   "cur": 113875,
+   "ratio": 1.16
+  },
+  {
+   "name": "auto/20-298s",
+   "field": "bytes",
+   "prev": 113875,
    "cur": 52713,
    "ratio": 0.54
   },
   {
-   "name": "auto/25-219s",
+   "name": "auto/53-145s",
    "field": "bytes",
-   "prev": 37179,
-   "cur": 94998,
-   "ratio": 1.56
+   "prev": 46093,
+   "cur": 108934,
+   "ratio": 1.36
   },
   {
-   "name": "auto/62-129s",
+   "name": "auto/118-79s",
    "field": "bytes",
-   "prev": 70327,
-   "cur": 31315,
-   "ratio": 0.55
+   "prev": 14968,
+   "cur": 40214,
+   "ratio": 1.69
   },
   {
-   "name": "auto/73-111s",
-   "field": "sites",
-   "prev": 111,
-   "cur": 0,
-   "ratio": 1.0
+   "name": "auto/120-78s",
+   "field": "bytes",
+   "prev": 23388,
+   "cur": 47731,
+   "ratio": 1.04
   },
   {
-   "name": "auto/106-86s",
+   "name": "auto/121-77s",
    "field": "bytes",
-   "prev": 47799,
-   "cur": 22787,
-   "ratio": 0.52
-  },
-  {
-   "name": "auto/108-82s",
-   "field": "bytes",
-   "prev": 71964,
-   "cur": 26456,
-   "ratio": 0.63
-  },
-  {
-   "name": "auto/114-77s",
-   "field": "bytes",
-   "prev": 58121,
+   "prev": 35408,
    "cur": 48,
    "ratio": 1.0
   },
   {
-   "name": "auto/114-77s",
+   "name": "auto/121-77s",
    "field": "sites",
    "prev": 77,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "auto/124-75s",
-   "field": "bytes",
-   "prev": 62796,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "auto/124-75s",
-   "field": "sites",
-   "prev": 75,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "auto/147-53s",
-   "field": "bytes",
-   "prev": 23456,
-   "cur": 42155,
-   "ratio": 0.8
-  },
-  {
-   "name": "auto/150-52s",
+   "name": "auto/157-52s",
    "field": "sites",
    "prev": 52,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "auto/151-52s",
+   "name": "auto/163-50s",
    "field": "bytes",
-   "prev": 18095,
-   "cur": 56436,
-   "ratio": 2.12
+   "prev": 28310,
+   "cur": 68042,
+   "ratio": 1.4
   },
   {
-   "name": "auto/153-50s",
+   "name": "auto/165-50s",
+   "field": "bytes",
+   "prev": 15913,
+   "cur": 30122,
+   "ratio": 0.89
+  },
+  {
+   "name": "auto/166-50s",
    "field": "bytes",
    "prev": 68042,
-   "cur": 17077,
+   "cur": 16993,
    "ratio": 0.75
   },
   {
-   "name": "auto/154-50s",
+   "name": "auto/167-49s",
    "field": "bytes",
-   "prev": 20630,
-   "cur": 68042,
-   "ratio": 2.3
+   "prev": 42565,
+   "cur": 17934,
+   "ratio": 0.58
   },
   {
-   "name": "auto/174-46s",
-   "field": "sites",
-   "prev": 46,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "auto/185-36s",
+   "name": "auto/177-47s",
    "field": "bytes",
-   "prev": 9519,
-   "cur": 25289,
-   "ratio": 1.66
+   "prev": 15933,
+   "cur": 128212,
+   "ratio": 7.05
   },
   {
-   "name": "auto/187-36s",
+   "name": "auto/192-36s",
+   "field": "bytes",
+   "prev": 10845,
+   "cur": 25291,
+   "ratio": 1.33
+  },
+  {
+   "name": "auto/194-36s",
+   "field": "bytes",
+   "prev": 10845,
+   "cur": 16637,
+   "ratio": 0.53
+  },
+  {
+   "name": "auto/195-36s",
    "field": "bytes",
    "prev": 9562,
    "cur": 17734,
    "ratio": 0.85
   },
   {
-   "name": "auto/196-32s",
+   "name": "auto/196-36s",
    "field": "bytes",
-   "prev": 48258,
-   "cur": 10080,
-   "ratio": 0.79
-  },
-  {
-   "name": "auto/197-32s",
-   "field": "bytes",
-   "prev": 48258,
-   "cur": 20109,
+   "prev": 25289,
+   "cur": 10583,
    "ratio": 0.58
   },
   {
-   "name": "auto/224-15s",
+   "name": "auto/198-36s",
+   "field": "bytes",
+   "prev": 6823,
+   "cur": 10845,
+   "ratio": 0.59
+  },
+  {
+   "name": "auto/206-31s",
+   "field": "bytes",
+   "prev": 16571,
+   "cur": 7758,
+   "ratio": 0.53
+  },
+  {
+   "name": "auto/207-31s",
+   "field": "bytes",
+   "prev": 7899,
+   "cur": 16571,
+   "ratio": 1.1
+  },
+  {
+   "name": "auto/214-24s",
+   "field": "sites",
+   "prev": 24,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "auto/225-18s",
+   "field": "bytes",
+   "prev": 12903,
+   "cur": 4381,
+   "ratio": 0.66
+  },
+  {
+   "name": "auto/226-18s",
+   "field": "bytes",
+   "prev": 4381,
+   "cur": 11656,
+   "ratio": 1.66
+  },
+  {
+   "name": "auto/228-18s",
+   "field": "bytes",
+   "prev": 4323,
+   "cur": 11830,
+   "ratio": 1.74
+  },
+  {
+   "name": "auto/229-18s",
+   "field": "bytes",
+   "prev": 4381,
+   "cur": 12299,
+   "ratio": 1.81
+  },
+  {
+   "name": "auto/230-18s",
+   "field": "bytes",
+   "prev": 4323,
+   "cur": 8951,
+   "ratio": 1.07
+  },
+  {
+   "name": "auto/231-18s",
+   "field": "bytes",
+   "prev": 4381,
+   "cur": 8600,
+   "ratio": 0.96
+  },
+  {
+   "name": "auto/232-17s",
+   "field": "bytes",
+   "prev": 3353,
+   "cur": 11417,
+   "ratio": 2.41
+  },
+  {
+   "name": "auto/235-15s",
+   "field": "bytes",
+   "prev": 11665,
+   "cur": 3393,
+   "ratio": 0.71
+  },
+  {
+   "name": "auto/237-15s",
+   "field": "bytes",
+   "prev": 2896,
+   "cur": 5482,
+   "ratio": 0.89
+  },
+  {
+   "name": "auto/238-15s",
    "field": "bytes",
    "prev": 217656,
    "cur": 18615,
    "ratio": 0.91
   },
   {
-   "name": "auto/266-15s",
-   "field": "bytes",
-   "prev": 14774,
-   "cur": 2896,
-   "ratio": 0.8
-  },
-  {
-   "name": "auto/267-15s",
+   "name": "auto/239-15s",
    "field": "bytes",
    "prev": 5482,
+   "cur": 14176,
+   "ratio": 1.59
+  },
+  {
+   "name": "auto/240-14s",
+   "field": "bytes",
+   "prev": 9848,
+   "cur": 4851,
+   "ratio": 0.51
+  },
+  {
+   "name": "auto/241-14s",
+   "field": "bytes",
+   "prev": 9397,
+   "cur": 21218,
+   "ratio": 1.26
+  },
+  {
+   "name": "auto/242-14s",
+   "field": "bytes",
+   "prev": 3075,
+   "cur": 5143,
+   "ratio": 0.67
+  },
+  {
+   "name": "auto/246-12s",
+   "field": "bytes",
+   "prev": 2188,
+   "cur": 5643,
+   "ratio": 1.58
+  },
+  {
+   "name": "auto/247-12s",
+   "field": "bytes",
+   "prev": 5643,
+   "cur": 11737,
+   "ratio": 1.08
+  },
+  {
+   "name": "auto/248-11s",
+   "field": "bytes",
+   "prev": 12141,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "auto/267-15s",
+   "name": "auto/248-11s",
+   "field": "sites",
+   "prev": 11,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "auto/283-19s",
+   "field": "bytes",
+   "prev": 4017,
+   "cur": 17390,
+   "ratio": 3.33
+  },
+  {
+   "name": "auto/287-15s",
+   "field": "bytes",
+   "prev": 10009,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "auto/287-15s",
    "field": "sites",
    "prev": 15,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "auto/268-15s",
+   "name": "auto/288-15s",
    "field": "bytes",
-   "prev": 14176,
+   "prev": 217656,
    "cur": 3250,
-   "ratio": 0.77
+   "ratio": 0.99
   },
   {
-   "name": "auto/273-12s",
+   "name": "auto/290-14s",
    "field": "bytes",
-   "prev": 11737,
-   "cur": 3989,
-   "ratio": 0.66
+   "prev": 8294,
+   "cur": 3075,
+   "ratio": 0.63
   },
   {
-   "name": "auto/274-12s",
+   "name": "auto/291-14s",
    "field": "bytes",
-   "prev": 3008,
-   "cur": 5396,
-   "ratio": 0.79
+   "prev": 3075,
+   "cur": 9397,
+   "ratio": 2.06
+  },
+  {
+   "name": "auto/296-9s",
+   "field": "bytes",
+   "prev": 3649,
+   "cur": 10387,
+   "ratio": 1.85
+  },
+  {
+   "name": "auto/301-6s",
+   "field": "bytes",
+   "prev": 3649,
+   "cur": 1445,
+   "ratio": 0.6
+  },
+  {
+   "name": "auto/302-6s",
+   "field": "bytes",
+   "prev": 9973,
+   "cur": 23984,
+   "ratio": 1.4
+  },
+  {
+   "name": "auto/303-6s",
+   "field": "bytes",
+   "prev": 3649,
+   "cur": 9973,
+   "ratio": 1.73
+  },
+  {
+   "name": "auto/304-6s",
+   "field": "bytes",
+   "prev": 1509,
+   "cur": 3649,
+   "ratio": 1.42
+  },
+  {
+   "name": "auto/308-4s",
+   "field": "bytes",
+   "prev": 6097,
+   "cur": 1145,
+   "ratio": 0.81
+  },
+  {
+   "name": "auto/311-4s",
+   "field": "bytes",
+   "prev": 1145,
+   "cur": 6097,
+   "ratio": 4.32
+  },
+  {
+   "name": "auto/312-4s",
+   "field": "bytes",
+   "prev": 775,
+   "cur": 1773,
+   "ratio": 1.29
+  },
+  {
+   "name": "auto/313-4s",
+   "field": "bytes",
+   "prev": 6097,
+   "cur": 1034,
+   "ratio": 0.83
+  },
+  {
+   "name": "auto/316-3s",
+   "field": "bytes",
+   "prev": 1293,
+   "cur": 2000,
+   "ratio": 0.55
+  },
+  {
+   "name": "auto/317-3s",
+   "field": "bytes",
+   "prev": 1308,
+   "cur": 2035,
+   "ratio": 0.56
+  },
+  {
+   "name": "auto/318-3s",
+   "field": "bytes",
+   "prev": 678,
+   "cur": 1633,
+   "ratio": 1.41
+  },
+  {
+   "name": "auto/319-3s",
+   "field": "bytes",
+   "prev": 2799,
+   "cur": 19219,
+   "ratio": 5.87
+  },
+  {
+   "name": "auto/320-3s",
+   "field": "bytes",
+   "prev": 16582,
+   "cur": 3273,
+   "ratio": 0.8
+  },
+  {
+   "name": "auto/321-3s",
+   "field": "bytes",
+   "prev": 2000,
+   "cur": 663,
+   "ratio": 0.67
+  },
+  {
+   "name": "auto/324-3s",
+   "field": "bytes",
+   "prev": 1633,
+   "cur": 27484,
+   "ratio": 15.83
+  },
+  {
+   "name": "auto/325-3s",
+   "field": "bytes",
+   "prev": 3273,
+   "cur": 1603,
+   "ratio": 0.51
+  },
+  {
+   "name": "auto/326-3s",
+   "field": "bytes",
+   "prev": 663,
+   "cur": 16582,
+   "ratio": 24.01
+  },
+  {
+   "name": "auto/328-3s",
+   "field": "bytes",
+   "prev": 2799,
+   "cur": 1308,
+   "ratio": 0.53
   }
  ],
- "checked_at": "2026-12-12 18:08:13"
+ "checked_at": "2026-12-13 15:38:05"
 }
