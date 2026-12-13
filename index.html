@@ -56,10 +56,10 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
     <h1>选好客户端，<br>一键拿<span class="mark">视频源订阅</span>。</h1>
     <p class="sub">同一批实测源，按客户端软件分版输出：TVBox、影视仓、FongMi/蜂蜜、OK影视、PickTV、ZyPlayer、MarcoMovie，以及 spider-only 的猫影视 CatVod。</p>
     <div class="routes" id="routes">
-      <button data-route="ghproxy" class="active" class="">ghproxy</button>
+      <button data-route="ghproxy" class="" class="">ghproxy</button>
       <button data-route="raw">raw</button>
       <button data-route="jsdelivr">jsDelivr</button>
-      <button data-route="pages" class="">GitHub Pages</button>
+      <button data-route="pages" class="active" class="">GitHub Pages</button>
       <span class="hint">含本地 deps 的版本请优先 raw/jsDelivr/ghproxy；Pages 通道未携带 deps。</span>
       <span class="hint" id="mirrorhint">国内快线：gh-proxy.com（每日测速择优）</span>
     </div>
@@ -84,14 +84,14 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
     <h2>直播源</h2>
     <p>分类直播频道列表（央视/卫视/港台/组播/精准/全量/聚合）。影视仓 / TVBox：设置 → 直播源 → 复制链接导入。跟随上方通道切换。</p>
     <div class="cards">
-      <div class="card"><span class="tag">央视</span><h3>央视直播</h3><code data-livepath="lives/live_cctv.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_cctv.txt</code><div class="row"><button class="copy" data-copy-target="cctv">复制链接</button><a class="open" id="open-cctv" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_cctv.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">卫视</span><h3>卫视直播</h3><code data-livepath="lives/live_weishi.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_weishi.txt</code><div class="row"><button class="copy" data-copy-target="weishi">复制链接</button><a class="open" id="open-weishi" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_weishi.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">港台</span><h3>港台直播</h3><code data-livepath="lives/live_gangtai.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_gangtai.txt</code><div class="row"><button class="copy" data-copy-target="gangtai">复制链接</button><a class="open" id="open-gangtai" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_gangtai.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">组播</span><h3>组播直播</h3><code data-livepath="lives/live_multicast.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_multicast.txt</code><div class="row"><button class="copy" data-copy-target="multicast">复制链接</button><a class="open" id="open-multicast" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_multicast.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">精准</span><h3>精准直播</h3><code data-livepath="lives/live_precise.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_precise.txt</code><div class="row"><button class="copy" data-copy-target="precise">复制链接</button><a class="open" id="open-precise" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_precise.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">其他</span><h3>其他频道</h3><code data-livepath="lives/live_other.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_other.txt</code><div class="row"><button class="copy" data-copy-target="other">复制链接</button><a class="open" id="open-other" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_other.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">全量</span><h3>全量直播</h3><code data-livepath="lives/live_all.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_all.txt</code><div class="row"><button class="copy" data-copy-target="all">复制链接</button><a class="open" id="open-all" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live_all.txt" target="_blank" rel="noopener">打开</a></div></div>
-      <div class="card"><span class="tag">聚合</span><h3>聚合·分类直播</h3><code data-livepath="lives/live.txt">https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live.txt</code><div class="row"><button class="copy" data-copy-target="agg">复制链接</button><a class="open" id="open-agg" href="https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/lives/live.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">央视</span><h3>央视直播</h3><code data-livepath="lives/live_cctv.txt">https://liu666666667.github.io/teleyingshi/lives/live_cctv.txt</code><div class="row"><button class="copy" data-copy-target="cctv">复制链接</button><a class="open" id="open-cctv" href="https://liu666666667.github.io/teleyingshi/lives/live_cctv.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">卫视</span><h3>卫视直播</h3><code data-livepath="lives/live_weishi.txt">https://liu666666667.github.io/teleyingshi/lives/live_weishi.txt</code><div class="row"><button class="copy" data-copy-target="weishi">复制链接</button><a class="open" id="open-weishi" href="https://liu666666667.github.io/teleyingshi/lives/live_weishi.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">港台</span><h3>港台直播</h3><code data-livepath="lives/live_gangtai.txt">https://liu666666667.github.io/teleyingshi/lives/live_gangtai.txt</code><div class="row"><button class="copy" data-copy-target="gangtai">复制链接</button><a class="open" id="open-gangtai" href="https://liu666666667.github.io/teleyingshi/lives/live_gangtai.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">组播</span><h3>组播直播</h3><code data-livepath="lives/live_multicast.txt">https://liu666666667.github.io/teleyingshi/lives/live_multicast.txt</code><div class="row"><button class="copy" data-copy-target="multicast">复制链接</button><a class="open" id="open-multicast" href="https://liu666666667.github.io/teleyingshi/lives/live_multicast.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">精准</span><h3>精准直播</h3><code data-livepath="lives/live_precise.txt">https://liu666666667.github.io/teleyingshi/lives/live_precise.txt</code><div class="row"><button class="copy" data-copy-target="precise">复制链接</button><a class="open" id="open-precise" href="https://liu666666667.github.io/teleyingshi/lives/live_precise.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">其他</span><h3>其他频道</h3><code data-livepath="lives/live_other.txt">https://liu666666667.github.io/teleyingshi/lives/live_other.txt</code><div class="row"><button class="copy" data-copy-target="other">复制链接</button><a class="open" id="open-other" href="https://liu666666667.github.io/teleyingshi/lives/live_other.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">全量</span><h3>全量直播</h3><code data-livepath="lives/live_all.txt">https://liu666666667.github.io/teleyingshi/lives/live_all.txt</code><div class="row"><button class="copy" data-copy-target="all">复制链接</button><a class="open" id="open-all" href="https://liu666666667.github.io/teleyingshi/lives/live_all.txt" target="_blank" rel="noopener">打开</a></div></div>
+      <div class="card"><span class="tag">聚合</span><h3>聚合·分类直播</h3><code data-livepath="lives/live.txt">https://liu666666667.github.io/teleyingshi/lives/live.txt</code><div class="row"><button class="copy" data-copy-target="agg">复制链接</button><a class="open" id="open-agg" href="https://liu666666667.github.io/teleyingshi/lives/live.txt" target="_blank" rel="noopener">打开</a></div></div>
     </div>
   </section>
 
@@ -133,7 +133,7 @@ const BASE = {
   jsdelivr:"https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/dist/ecosystems/",
   ghproxy:mirror+RAW
 };
-let route="ghproxy", active="tvbox";
+let route="pages", active="tvbox";
 function url(path){return BASE[route]+path}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function files(c){
