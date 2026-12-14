@@ -1,28 +1,26 @@
 {
- "checked_at": "2026-12-14 18:25:04",
+ "checked_at": "2026-12-14 19:08:38",
  "sampled": 3,
- "healthy": 2,
- "verdict": "healthy",
+ "healthy": 0,
+ "verdict": "dead",
  "sites": {
-  "douban_home": {
-   "name": "🎬 豆瓣首页",
-   "api": "csp_Douban",
+  "csp_Aidi": {
+   "name": "爱迪(爬虫)",
+   "api": "csp_Aidi",
    "ok": null,
    "reason": "non-http-api"
   },
-  "csp_xml_索尼资源": {
-   "name": "[235ms|直播] 🐝索尼资源",
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
-   "ok": true,
-   "ms": 115,
-   "status": 200
+  "csp_Enlienli": {
+   "name": "嗯哩嗯哩(爬虫)",
+   "api": "csp_Enlienli",
+   "ok": null,
+   "reason": "non-http-api"
   },
-  "zp128": {
-   "name": "[75ms|apple] 🔞鲨鱼影视",
-   "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
-   "ok": true,
-   "ms": 891,
-   "status": 200
+  "csp_N0ys": {
+   "name": "90影视(爬虫)",
+   "api": "csp_N0ys",
+   "ok": null,
+   "reason": "non-http-api"
   }
  }
 }

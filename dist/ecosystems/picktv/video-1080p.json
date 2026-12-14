@@ -11,13 +11,22 @@
    "group": "综合-采集站"
   },
   {
-   "key": "巨量",
+   "key": "JuLiang",
    "name": "1080P②",
    "type": 1,
    "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "categories": [
+    "韩国剧",
+    "欧美剧",
+    "台湾剧",
+    "战争片",
+    "国产剧",
+    "大陆综艺"
+   ],
+   "hide": 1,
    "group": "综合-采集站"
   },
   {
