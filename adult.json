@@ -1,5 +1,5 @@
 {
- "spider": "./deps/wex/newwex/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg;md5;0820e221d17afac4239893ffea24e065",
+ "spider": "./deps/wex/newwex/thd_file/2026/12/14/3526372a3d006e22d651ca2cc13ac53b.jpg;md5;f85b1c5b28f4dc464fe13f606eef24a3",
  "wallpaper": "https://www.loliapi.com/acg/",
  "ad": [
   "googlevideo.com",
@@ -30,20 +30,9 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-14-b4",
- "updated_at": "2026-12-14T20:58:27+08:00",
+ "version": "2026-12-14-b5",
+ "updated_at": "2026-12-14T22:30:09+08:00",
  "sites": [
-  {
-   "key": "cms_hsckzy_xyz",
-   "name": "🔞黄色仓库",
-   "type": 1,
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "",
-   "group": "🔞18+"
-  },
   {
    "key": "玉兔",
    "name": "玉兔 | 采集",
@@ -56,10 +45,35 @@
    "ext": "proxy"
   },
   {
-   "key": "cms_jkunzyapi_com",
-   "name": "🔞jkun资源",
+   "key": "apiyutu_com",
+   "name": "🔞玉兔资源",
    "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod",
+   "api": "https://apiyutu.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://apiyutu.com"
+  },
+  {
+   "key": "7de11eca32356644ce7da016fa2412e5",
+   "name": "42-玉兔资源(切片)",
+   "type": 1,
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "raw": {
+    "api": "https://apiyutu.com/api.php/provide/vod/",
+    "key": "7de11eca32356644ce7da016fa2412e5",
+    "name": "42-玉兔资源(切片)",
+    "type": 1,
+    "searchable": 1,
+    "quickSearch": 1
+   }
+  },
+  {
+   "key": "cms_hsckzy_xyz",
+   "name": "🔞黄色仓库",
+   "type": 1,
+   "api": "https://hsckzy.xyz/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -67,8 +81,8 @@
    "group": "🔞18+"
   },
   {
-   "key": "hsckzy888com-c558",
-   "name": "X色仓库",
+   "key": "cms_jkunzyapi_com",
+   "name": "🔞jkun资源",
    "type": 1,
    "api": "https://jkunzyapi.com/api.php/provide/vod",
    "searchable": 1,
@@ -89,17 +103,6 @@
    "group": "🔞18+"
   },
   {
-   "key": "cms_www_pgxdy_com",
-   "name": "🔞-黄AVZY",
-   "type": 1,
-   "api": "https://www.pgxdy.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "",
-   "group": "🔞18+"
-  },
-  {
    "key": "hsckzy_xyz",
    "name": "🔞黄色仓库",
    "type": 1,
@@ -111,78 +114,6 @@
    "ext": "https://hsckzy.xyz"
   },
   {
-   "key": "cms_hsckzy_xyz",
-   "name": "🔞黄色仓库",
-   "type": 1,
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "",
-   "group": "🔞18+"
-  },
-  {
-   "key": "hsckzy",
-   "name": "🔞HS资源",
-   "type": 1,
-   "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
-   "searchable": 1,
-   "quickSearch": 1
-  },
-  {
-   "key": "tim_18_5",
-   "name": "🔞155资源",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
-   "key": "apiyutu_com",
-   "name": "🔞玉兔资源",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://apiyutu.com"
-  },
-  {
-   "key": "155zy2_com",
-   "name": "🔞155-资源",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://155zy2.com"
-  },
-  {
-   "key": "cms_api_douapi_cc",
-   "name": "🔞豆豆资源",
-   "type": 1,
-   "api": "https://api.douapi.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "",
-   "group": "🔞18+"
-  },
-  {
-   "key": "doudouzy_com",
-   "name": "🔞豆豆资源",
-   "type": 1,
-   "api": "https://api.douapi.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://doudouzy.com"
-  },
-  {
    "key": "1仓库",
    "name": "💞仓库💞",
    "type": 1,
@@ -192,29 +123,23 @@
    "filterable": 0
   },
   {
-   "key": "7de11eca32356644ce7da016fa2412e5",
-   "name": "42-玉兔资源(切片)",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "raw": {
-    "api": "https://apiyutu.com/api.php/provide/vod/",
-    "key": "7de11eca32356644ce7da016fa2412e5",
-    "name": "42-玉兔资源(切片)",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1
-   }
-  },
-  {
-   "key": "www_pgxdy_com",
+   "key": "cms_www_pgxdy_com",
    "name": "🔞-黄AVZY",
    "type": 1,
    "api": "https://www.pgxdy.com/api/json.php",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://www.pgxdy.com"
+   "filterable": 0,
+   "ext": "",
+   "group": "🔞18+"
+  },
+  {
+   "key": "senlinzy.com",
+   "name": "♥森林(直连)",
+   "type": 1,
+   "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "filterable": 1
   },
   {
    "key": "cms_www_kxgav_com",
@@ -228,15 +153,43 @@
    "group": "🔞18+"
   },
   {
-   "key": "cms_beiyong_slapibf_com",
-   "name": "🔞森林资源",
+   "key": "www_pgxdy_com",
+   "name": "🔞-黄AVZY",
    "type": 1,
-   "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+   "api": "https://www.pgxdy.com/api/json.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://www.pgxdy.com"
+  },
+  {
+   "key": "森林",
+   "name": "🔞采集.森林资源",
+   "type": 1,
+   "api": "https://beiyong.slapibf.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cms_api_douapi_cc",
+   "name": "🔞豆豆资源",
+   "type": 1,
+   "api": "https://api.douapi.cc/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
    "ext": "",
    "group": "🔞18+"
+  },
+  {
+   "key": "tim_18_5",
+   "name": "🔞155资源",
+   "type": 1,
+   "api": "https://155api.com/api.php/provide/vod/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
   },
   {
    "key": "森林专场",
@@ -250,6 +203,17 @@
    "ext": "proxy"
   },
   {
+   "key": "cms_beiyong_slapibf_com",
+   "name": "🔞森林资源",
+   "type": 1,
+   "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "",
+   "group": "🔞18+"
+  },
+  {
    "key": "tim_18_14",
    "name": "🔞滴滴资源",
    "type": 1,
@@ -259,38 +223,17 @@
    "changeable": 1
   },
   {
-   "key": "森林",
-   "name": "🔞采集.森林资源",
+   "key": "slapibfCMS",
+   "name": "👭森林资源👭",
    "type": 1,
-   "api": "https://beiyong.slapibf.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1
+   "api": "https://slapibf.com/api.php/provide/vod/",
+   "changeable": 1
   },
   {
-   "key": "slapibf",
-   "name": "【9kg】森林资源",
+   "key": "cms_api_xiaojizy_live",
+   "name": "🔞小鸡资源",
    "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "www_kxgav_com",
-   "name": "🔞白嫖资源",
-   "type": 1,
-   "api": "https://www.kxgav.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://www.kxgav.com"
-  },
-  {
-   "key": "cms_api_ddapi_cc",
-   "name": "🔞滴滴资源",
-   "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "api": "https://api.xiaojizy.live/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -298,108 +241,10 @@
    "group": "🔞18+"
   },
   {
-   "key": "tim_18_2",
-   "name": "🔞淫水机资源",
+   "key": "cms_www_msnii_com",
+   "name": "🔞-美少女-",
    "type": 1,
-   "api": "https://www.xrbsp.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
-   "key": "apidanaizi",
-   "name": "【9kg】大奶子资源",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "senlinzy.com",
-   "name": "♥森林(直连)",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "slapibf_com",
-   "name": "🔞森林资源",
-   "type": 1,
-   "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://slapibf.com"
-  },
-  {
-   "key": "apidanaizi_com",
-   "name": "🔞-大奶子-",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://apidanaizi.com"
-  },
-  {
-   "key": "深林",
-   "name": "🚀深林",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "didizy_com",
-   "name": "🔞滴滴资源",
-   "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://didizy.com"
-  },
-  {
-   "key": "乐播",
-   "name": "乐播 | 采集",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
-   "quickSearch": 1,
-   "searchable": 1,
-   "changeable": 1,
-   "ext": "proxy"
-  },
-  {
-   "key": "*乐播资源",
-   "name": "🔞乐播资源",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0
-  },
-  {
-   "key": "jkunzyapi_com",
-   "name": "🔞jkun资源",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://jkunzyapi.com"
-  },
-  {
-   "key": "cms_api_xiaojizy_live",
-   "name": "🔞小鸡资源",
-   "type": 1,
-   "api": "https://api.xiaojizy.live/provide/vod",
+   "api": "https://www.msnii.com/api/json.php",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -418,10 +263,76 @@
    "ext": "https://xiaojizy.live"
   },
   {
-   "key": "cms_www_msnii_com",
-   "name": "🔞-美少女-",
+   "key": "155zy2_com",
+   "name": "🔞155-资源",
    "type": 1,
-   "api": "https://www.msnii.com/api/json.php",
+   "api": "https://155api.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://155zy2.com"
+  },
+  {
+   "key": "apidanaizi_com",
+   "name": "🔞-大奶子-",
+   "type": 1,
+   "api": "https://apidanaizi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://apidanaizi.com"
+  },
+  {
+   "key": "slapibf_com",
+   "name": "🔞森林资源",
+   "type": 1,
+   "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://slapibf.com"
+  },
+  {
+   "key": "cms_apidanaizi_com",
+   "name": "🔞-大奶子-",
+   "type": 1,
+   "api": "https://apidanaizi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "",
+   "group": "🔞18+"
+  },
+  {
+   "key": "doudouzy_com",
+   "name": "🔞豆豆资源",
+   "type": 1,
+   "api": "https://api.douapi.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://doudouzy.com"
+  },
+  {
+   "key": "didizy_com",
+   "name": "🔞滴滴资源",
+   "type": 1,
+   "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://didizy.com"
+  },
+  {
+   "key": "cms_api_ddapi_cc",
+   "name": "🔞滴滴资源",
+   "type": 1,
+   "api": "https://api.ddapi.cc/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -440,26 +351,45 @@
    "ext": "https://www.msnii.com"
   },
   {
-   "key": "xingba111_com",
-   "name": "🔞杏吧资源",
+   "key": "乐播",
+   "name": "乐播 | 采集",
    "type": 1,
-   "api": "https://xingba222.com/api.php/provide/vod",
-   "searchable": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod/",
    "quickSearch": 1,
-   "filterable": 1,
+   "searchable": 1,
    "changeable": 1,
-   "ext": "https://xingba111.com"
+   "ext": "proxy"
   },
   {
-   "key": "www_kxgav_com",
-   "name": "🔞白嫖资源",
+   "key": "jkunzyapi_com",
+   "name": "🔞jkun资源",
    "type": 1,
-   "api": "https://www.kxgav.com/api/json.php",
+   "api": "https://jkunzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "changeable": 1,
-   "ext": "https://www.kxgav.com"
+   "ext": "https://jkunzyapi.com"
+  },
+  {
+   "key": "lebozy.com",
+   "name": "💕乐播(直连)",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "filterable": 1,
+   "group": "影视"
+  },
+  {
+   "key": "apilsbzy1_com",
+   "name": "🔞-老色逼-",
+   "type": 1,
+   "api": "https://apilsbzy1.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://apilsbzy1.com"
   },
   {
    "key": "xingba",
@@ -515,6 +445,56 @@
    }
   },
   {
+   "key": "tim_18_12",
+   "name": "🔞乐播资源",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "tim_18_2",
+   "name": "🔞淫水机资源",
+   "type": 1,
+   "api": "https://www.xrbsp.com/api/json.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "xingba111_com",
+   "name": "🔞杏吧资源",
+   "type": 1,
+   "api": "https://xingba222.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://xingba111.com"
+  },
+  {
+   "key": "www_kxgav_com",
+   "name": "🔞白嫖资源",
+   "type": 1,
+   "api": "https://www.kxgav.com/api/json.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://www.kxgav.com"
+  },
+  {
+   "key": "番号",
+   "name": "番号 | 采集",
+   "type": 1,
+   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "proxy"
+  },
+  {
    "key": "番号资源",
    "name": "番号资源(卡切)",
    "type": 1,
@@ -531,13 +511,10 @@
    "filterable": 1
   },
   {
-   "key": "tim_18_12",
-   "name": "🔞乐播资源",
+   "key": "*番号",
+   "name": "*番号",
    "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
+   "api": "http://fhapi9.com/api.php/provide/vod/"
   },
   {
    "key": "apilj.com",
@@ -547,6 +524,15 @@
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 1
+  },
+  {
+   "key": "*乐播资源",
+   "name": "🔞乐播资源",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
   },
   {
    "key": "fhapi9_com",
@@ -560,27 +546,10 @@
    "ext": "http://fhapi9.com"
   },
   {
-   "key": "lebozy.com",
-   "name": "💕乐播(直连)",
+   "key": "cms_apilj_com",
+   "name": "🔞辣椒资源",
    "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1,
-   "group": "影视"
-  },
-  {
-   "key": "bhzy",
-   "name": "🔞百花资源",
-   "type": 1,
-   "api": "https://bhziyuan.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1
-  },
-  {
-   "key": "cms_www_jingpinx_com",
-   "name": "🔞精品资源",
-   "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod",
+   "api": "https://apilj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -588,15 +557,24 @@
    "group": "🔞18+"
   },
   {
-   "key": "www_jingpinx_com",
-   "name": "🔞精品资源",
+   "key": "site_1797255679670",
+   "name": "🔞星夜资源✨",
    "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod",
+   "api": "https://xyezy.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "shayuapi_com",
+   "name": "🔞鲨鱼资源",
+   "type": 1,
+   "api": "https://shayuapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "changeable": 1,
-   "ext": "https://www.jingpinx.com"
+   "ext": "https://shayuapi.com"
   },
   {
    "key": "apilj_com",
@@ -610,15 +588,65 @@
    "ext": "https://apilj.com"
   },
   {
-   "key": "cms_apilj_com",
-   "name": "🔞辣椒资源",
+   "key": "bhzy",
+   "name": "🔞百花资源",
    "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod",
+   "api": "https://bhziyuan.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "*鲨鱼资源",
+   "name": "🔞鲨鱼资源",
+   "type": 1,
+   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "lbapi9_com",
+   "name": "🔞乐播资源",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://lbapi9.com"
+  },
+  {
+   "key": "www_jingpinx_com",
+   "name": "🔞精品资源",
+   "type": 1,
+   "api": "https://www.jingpinx.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://www.jingpinx.com"
+  },
+  {
+   "key": "cms_www_jingpinx_com",
+   "name": "🔞精品资源",
+   "type": 1,
+   "api": "https://www.jingpinx.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
    "ext": "",
    "group": "🔞18+"
+  },
+  {
+   "key": "thzy8_me",
+   "name": "🔞桃花资源",
+   "type": 1,
+   "api": "https://thzy1.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://thzy8.me"
   },
   {
    "key": "百货资源",
@@ -639,59 +667,6 @@
    "filterable": 0,
    "ext": "",
    "group": "🔞18+"
-  },
-  {
-   "key": "shayuapi_com",
-   "name": "🔞鲨鱼资源",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://shayuapi.com"
-  },
-  {
-   "key": "*鲨鱼资源",
-   "name": "🔞鲨鱼资源",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
-   "key": "thzy8_me",
-   "name": "🔞桃花资源",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://thzy8.me"
-  },
-  {
-   "key": "lbapi9_com",
-   "name": "🔞乐播资源",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://lbapi9.com"
-  },
-  {
-   "key": "apilsbzy1_com",
-   "name": "🔞-老色逼-",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://apilsbzy1.com"
   },
   {
    "key": "aidan",

@@ -79,7 +79,7 @@ class Spider(_Spider):
 
     def _local_cookie(self):
         texts = []
-        for path in ('/sdcard/TVBox/bili_cookie.txt', '/storage/emulated/0/TVBox/bili_cookie.txt', 'TVBox/bili_cookie.txt', 'bili_cookie.txt'):
+        for path in ('/sdcard/TVBox/bili_cookie.txt', '/storage/emulated/0/TVBox/bili_cookie.txt', '/sdcard/TV/.bili', '/storage/emulated/0/TV/.bili', '/sdcard/TVBox/.bili', '/storage/emulated/0/TVBox/.bili', 'TVBox/bili_cookie.txt', 'bili_cookie.txt'):
             try:
                 with open(path, 'r', encoding='utf-8') as f:
                     texts.append(f.read())
