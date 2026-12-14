@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 08:32:48",
+ "generated_at": "2026-12-14 10:20:19",
  "note": "自动发现的上游候选；高分配置已同步进 state/extra_upstreams.json 作为 canary 自动拉取",
  "auth": "token",
  "queries": {
@@ -21,23 +21,23 @@
   ]
  },
  "summary": {
-  "candidates": 3057,
-  "probed": 491,
-  "cached_verdicts": 2566,
-  "reachable": 2967,
+  "candidates": 3023,
+  "probed": 356,
+  "cached_verdicts": 2667,
+  "reachable": 2933,
   "unreachable": 90,
   "repos_fresh": 884,
   "repos_expanded": 884,
-  "repos_tree_cached": 717,
-  "files_reused": 2566,
-  "files_probed": 316,
+  "repos_tree_cached": 786,
+  "files_reused": 2667,
+  "files_probed": 181,
   "files_fail_backoff": 0,
-  "gh_api": 1042,
-  "pool_junk_dropped": 2076,
+  "gh_api": 973,
+  "pool_junk_dropped": 2064,
   "pool": 400,
-  "content_dupes": 391,
-  "tvbox_configs": 291,
-  "canary": 269,
+  "content_dupes": 364,
+  "tvbox_configs": 312,
+  "canary": 290,
   "canary_adult": 1
  },
  "candidates": [
@@ -147,6 +147,66 @@
    "url": "https://raw.githubusercontent.com/franksun1211/ge6bu6-1/main/%E6%9C%AC%E5%9C%B0.txt"
   },
   {
+   "url": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox_full.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 580,
+    "lives": 108,
+    "parses": 149,
+    "spider": true
+   },
+   "bytes": 233887,
+   "sha256": "aab1846d6919eeef",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox_full_cn.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 580,
+    "lives": 108,
+    "parses": 149,
+    "spider": true
+   },
+   "bytes": 234853,
+   "sha256": "4e69a0ce2a2afdeb",
+   "sha_partial": false
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 551,
+    "lives": 21,
+    "parses": 85,
+    "spider": true
+   },
+   "bytes": 205470,
+   "sha256": "3962f613728ebc1a",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Leingy/tvbox-config/main/tvbox.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 542,
+    "lives": 21,
+    "parses": 85,
+    "spider": true
+   },
+   "bytes": 200756,
+   "sha256": "10e2d9ae2d24477c",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Leingy/tvbox-config/main/tvbox.slim.json"
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -177,6 +237,21 @@
    "url": "https://raw.githubusercontent.com/franksun1211/ge6bu6-1/main/%E6%98%9F%E8%BE%B0%E5%BD%B1%E9%99%A2.txt"
   },
   {
+   "url": "https://raw.githubusercontent.com/longge83/tvbox-merged/main/tvbox-home.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 439,
+    "lives": 38,
+    "parses": 97,
+    "spider": true
+   },
+   "bytes": 161419,
+   "sha256": "8145eda9f6bf1c7f",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -205,6 +280,36 @@
    "sha256": "8f6a38e918f4f4ed",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/liu673cn/tms/main/2311/m.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 426,
+    "lives": 9,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 160124,
+   "sha256": "a0086befbbd31cfb",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/deploy/tvbox_local.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 426,
+    "lives": 1,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 117639,
+   "sha256": "5abdd37979829a65",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/deploy/tvbox_tvb.json"
   },
   {
    "reachable": true,
@@ -306,6 +411,96 @@
     "parses": 11,
     "spider": true
    },
+   "bytes": 91507,
+   "sha256": "70bc4c5c7bdc211e",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/js.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 298,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
+   "bytes": 76485,
+   "sha256": "8e0e75f546dbb539",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/1/js.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 298,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
+   "bytes": 73377,
+   "sha256": "31a9a921d8a7d2a8",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/2/js.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 298,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
+   "bytes": 95133,
+   "sha256": "ec700276ef1709ef",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/3/js.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 298,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
+   "bytes": 94097,
+   "sha256": "1a1967c176c4999d",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/4/js.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 298,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
+   "bytes": 75449,
+   "sha256": "b3d1c9dd8b84cb24",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/6/js.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 298,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
    "bytes": 113875,
    "sha256": "4c8837beba079668",
    "sha_partial": false,
@@ -327,6 +522,21 @@
    "url": "https://raw.githubusercontent.com/xmbjm/tvbox/master/js.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/gao_js.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 297,
+    "lives": 2,
+    "parses": 11,
+    "spider": true
+   },
+   "bytes": 113809,
+   "sha256": "2048bae494c152fc",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -340,6 +550,21 @@
    "sha256": "74f46fd53b157499",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/liu673cn/gao/master/js.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/longge83/tvbox-merged/main/tvbox-stable7.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 251,
+    "lives": 38,
+    "parses": 97,
+    "spider": true
+   },
+   "bytes": 98470,
+   "sha256": "b06cb69953c4741d",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -372,6 +597,21 @@
    "url": "https://raw.githubusercontent.com/victor1616888/tvbox/main/tvbox1.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/longge83/tvbox-merged/main/tvbox-quality.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 226,
+    "lives": 38,
+    "parses": 84,
+    "spider": true
+   },
+   "bytes": 109215,
+   "sha256": "5759e08c310ff8e5",
+   "sha_partial": false
+  },
+  {
    "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
    "reachable": true,
    "kind": "tvbox",
@@ -382,9 +622,24 @@
     "parses": 23,
     "spider": true
    },
-   "bytes": 94707,
-   "sha256": "d2a1b2c0a1554e9f",
+   "bytes": 94608,
+   "sha256": "a32b95682daf5e93",
    "sha_partial": false
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 218,
+    "lives": 2,
+    "parses": 16,
+    "spider": true
+   },
+   "bytes": 52060,
+   "sha256": "3760a4b7e9e3390a",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hesanyue50-lang/tvbox-config/main/sources/qist-js.json"
   },
   {
    "reachable": true,
@@ -400,6 +655,21 @@
    "sha256": "73c09a91d2bf5d63",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/yw88075_js.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 211,
+    "lives": 1,
+    "parses": 14,
+    "spider": true
+   },
+   "bytes": 60119,
+   "sha256": "25927bf25f568b1b",
+   "sha_partial": false
   },
   {
    "url": "https://leezn.eu.org/TVBox/js.json",
@@ -436,51 +706,6 @@
    "kind": "tvbox",
    "score": 90,
    "evidence": {
-    "sites": 189,
-    "lives": 2,
-    "parses": 28,
-    "spider": true
-   },
-   "bytes": 107416,
-   "sha256": "11a747aabd542dc2",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/deshadow39-Tainwan/TVBox-Config/main/TVBox_Full_RemoteReady.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 189,
-    "lives": 8,
-    "parses": 28,
-    "spider": true
-   },
-   "bytes": 107962,
-   "sha256": "45dd4f463da8e9eb",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/deshadow39-Tainwan/TVBox-Config/main/TVBox_Global_Live_v2.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 189,
-    "lives": 1,
-    "parses": 28,
-    "spider": true
-   },
-   "bytes": 107045,
-   "sha256": "e1571fbf2e6429b9",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/deshadow39-Tainwan/TVBox-Config/main/TVBox_Live_Diagnostic.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
     "sites": 182,
     "lives": 1,
     "parses": 28,
@@ -490,6 +715,36 @@
    "sha256": "36b839e73b3a1a5c",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/franksun1211/maotv-1/main/maotv4.txt"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 181,
+    "lives": 2,
+    "parses": 16,
+    "spider": true
+   },
+   "bytes": 44187,
+   "sha256": "ebd50657700f2509",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hesanyue50-lang/tvbox-config/main/sources/qist-js-uniq.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD-JS%E7%AB%99.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 161,
+    "lives": 0,
+    "parses": 287,
+    "spider": true
+   },
+   "bytes": 139051,
+   "sha256": "f5e5614be56acffe",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -537,7 +792,6 @@
    "url": "https://raw.githubusercontent.com/xisohi/hipy/master/hipy.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/doubao.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -549,7 +803,8 @@
    },
    "bytes": 41152,
    "sha256": "61710d87345eba20",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/doubao.json"
   },
   {
    "reachable": true,
@@ -565,21 +820,6 @@
    "sha256": "d72e549a87bf38d9",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/xmbjm/tvbox/master/jsm.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 153,
-    "lives": 1,
-    "parses": 3,
-    "spider": true
-   },
-   "bytes": 56661,
-   "sha256": "9c7e85e9020d78ec",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/city10666/tvbox-beifen/main/aiyouteng.json"
   },
   {
    "reachable": true,
@@ -612,21 +852,6 @@
    "url": "https://raw.githubusercontent.com/cluntop/tv/main/box.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/fanyang8013/tvbox-auto/main/dist/single_best.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 152,
-    "lives": 5,
-    "parses": 8,
-    "spider": true
-   },
-   "bytes": 41477,
-   "sha256": "04e8ea10ea68445f",
-   "sha_partial": false
-  },
-  {
    "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
    "reachable": true,
    "kind": "tvbox",
@@ -639,6 +864,21 @@
    },
    "bytes": 46130,
    "sha256": "e3b73fd47fdcf3d6",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/qist_jsm.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 151,
+    "lives": 3,
+    "parses": 29,
+    "spider": true
+   },
+   "bytes": 71844,
+   "sha256": "79abdd1c541713bd",
    "sha_partial": false
   },
   {
@@ -676,36 +916,6 @@
    "kind": "tvbox",
    "score": 90,
    "evidence": {
-    "sites": 148,
-    "lives": 1,
-    "parses": 28,
-    "spider": true
-   },
-   "bytes": 47566,
-   "sha256": "a16a49e185768bf4",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/city10666/tvbox-beifen/main/%E4%BC%98%E9%85%B7%E5%88%97%E8%A1%A8%2C%E7%AC%AC%E4%B8%89%E6%96%B9api.json"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/ne7359/decrypt-tvbox/main/json/%E5%B0%8F%E8%99%8E%E6%96%91.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 147,
-    "lives": 1,
-    "parses": 7,
-    "spider": true
-   },
-   "bytes": 52712,
-   "sha256": "37ba2fa15f63221d",
-   "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
     "sites": 145,
     "lives": 1,
     "parses": 11,
@@ -715,6 +925,21 @@
    "sha256": "582065efca930723",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/maoystv/1/main/api.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/hesanyue50-lang/tvbox-config/main/sources/qist-jsm.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 144,
+    "lives": 3,
+    "parses": 8,
+    "spider": true
+   },
+   "bytes": 38035,
+   "sha256": "2f3c7357a5356a92",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -822,21 +1047,6 @@
    "url": "https://raw.githubusercontent.com/yhc7scorpio/tv-sources/main/tvbox_fallback.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/davis317/vod-hub/main/tvbox/jingxuan.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 131,
-    "lives": 14,
-    "parses": 15,
-    "spider": true
-   },
-   "bytes": 71679,
-   "sha256": "9604c86d3fd32f9b",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -897,6 +1107,36 @@
    "url": "https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/ctys.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/hesanyue50-lang/tvbox-config/main/sources/qist-jsm-uniq.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 123,
+    "lives": 3,
+    "parses": 8,
+    "spider": true
+   },
+   "bytes": 30291,
+   "sha256": "bda3e94368ea9dff",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD-Py%E7%AB%99.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 122,
+    "lives": 0,
+    "parses": 287,
+    "spider": true
+   },
+   "bytes": 109236,
+   "sha256": "272dae39be1d97d1",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -927,21 +1167,6 @@
    "url": "https://raw.githubusercontent.com/xuy132/TVBox-api/master/918.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/Daiwangyang/tvbox-probe/main/my.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 114,
-    "lives": 4,
-    "parses": 0,
-    "spider": true
-   },
-   "bytes": 21484,
-   "sha256": "b370ec1a30e201e5",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -955,36 +1180,6 @@
    "sha256": "c144aa01b2e41419",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/xmbjm/tvbox/master/xiaosa/api.json"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/ne7359/decrypt-tvbox/main/json/%E5%9B%9B%E6%AC%A1%E5%85%83.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 111,
-    "lives": 1,
-    "parses": 9,
-    "spider": true
-   },
-   "bytes": 49095,
-   "sha256": "b401a9c33e4bbfa7",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/zxsla/tvboxlaqu/main/tvbox/%E6%BD%87%E6%B4%92.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 111,
-    "lives": 1,
-    "parses": 9,
-    "spider": true
-   },
-   "bytes": 39741,
-   "sha256": "3af0e7c1896115cf",
-   "sha_partial": false
   },
   {
    "reachable": true,
@@ -1062,21 +1257,6 @@
    "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/PG/api.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/ne7359/decrypt-tvbox/main/json/%E6%91%B8%E9%B1%BC%E5%84%BF.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 104,
-    "lives": 1,
-    "parses": 0,
-    "spider": true
-   },
-   "bytes": 42080,
-   "sha256": "55f81a2c8108424b",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1127,21 +1307,6 @@
    "score": 90,
    "evidence": {
     "sites": 100,
-    "lives": 1,
-    "parses": 7,
-    "spider": true
-   },
-   "bytes": 50747,
-   "sha256": "23d1cd251082e609",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%8D%97%E9%A3%8E.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 100,
     "lives": 17,
     "parses": 21,
     "spider": true
@@ -1152,7 +1317,6 @@
    "url": "https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/clun.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E5%8D%97%E9%A3%8E.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1164,7 +1328,8 @@
    },
    "bytes": 50747,
    "sha256": "462cf91fe8582884",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E5%8D%97%E9%A3%8E.json"
   },
   {
    "reachable": true,
@@ -1197,7 +1362,6 @@
    "sha_partial": false
   },
   {
-   "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1209,22 +1373,8 @@
    },
    "bytes": 32311,
    "sha256": "e7e2b987d3de9567",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/zxsla/tvboxlaqu/main/tvbox/%E6%91%B8%E9%B1%BC.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 99,
-    "lives": 1,
-    "parses": 0,
-    "spider": true
-   },
-   "bytes": 29126,
-   "sha256": "7b400796ec9c8421",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json"
   },
   {
    "reachable": true,
@@ -1242,7 +1392,6 @@
    "url": "https://raw.githubusercontent.com/franksun1211/natasha520-TVBox/main/SKY/%E5%BC%BA%E5%93%A5.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/hanyurn/tvbox-config/main/agg_true.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1254,7 +1403,8 @@
    },
    "bytes": 38655,
    "sha256": "e0732c0687e98e3d",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hanyurn/tvbox-config/main/agg_true.json"
   },
   {
    "reachable": true,
@@ -1287,7 +1437,6 @@
    "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%A4%A9%E5%BE%AE/api.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/doubao_lite.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1299,37 +1448,8 @@
    },
    "bytes": 18144,
    "sha256": "2cb082869834038e",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/ne7359/decrypt-tvbox/main/json/%E7%8E%8B%E4%BA%8C%E5%B0%8F.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 97,
-    "lives": 2,
-    "parses": 4,
-    "spider": true
-   },
-   "bytes": 33431,
-   "sha256": "3435b8fbd14ab85d",
-   "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 97,
-    "lives": 2,
-    "parses": 4,
-    "spider": true
-   },
-   "bytes": 25878,
-   "sha256": "a7ab0c2eca519e49",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zxsla/tvboxlaqu/main/tvbox/%E7%8E%8B%E4%BA%8C%E5%B0%8F.json"
+   "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/doubao_lite.json"
   },
   {
    "reachable": true,
@@ -1359,7 +1479,22 @@
    "bytes": 39137,
    "sha256": "ac97ee6d9e7e36d1",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%B8%9C%E7%AF%B1.json"
+   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E4%B8%9C%E7%AF%B1.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/c88_box.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 91,
+    "lives": 17,
+    "parses": 21,
+    "spider": true
+   },
+   "bytes": 48077,
+   "sha256": "00b29f5eab25925d",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -1377,6 +1512,36 @@
    "url": "https://raw.githubusercontent.com/maoystv/000/master/TVBox.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox_adult.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 89,
+    "lives": 19,
+    "parses": 149,
+    "spider": true
+   },
+   "bytes": 72867,
+   "sha256": "b8fae4c561e9aee4",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox_adult_cn.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 89,
+    "lives": 19,
+    "parses": 149,
+    "spider": true
+   },
+   "bytes": 73371,
+   "sha256": "b0ea7f019b7b5e17",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1390,21 +1555,6 @@
    "sha256": "6b84b47b1fb1224e",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/config.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 87,
-    "lives": 7,
-    "parses": 2,
-    "spider": true
-   },
-   "bytes": 22980,
-   "sha256": "547859fa747e4ff7",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zxsla/tvboxlaqu/main/tvbox/%E5%97%B7%E5%91%9C.json"
   },
   {
    "reachable": true,
@@ -1647,6 +1797,21 @@
    "url": "https://raw.githubusercontent.com/tyuecode/TVBox-config/main/seed/TVbox%E5%AE%8C%E6%95%B4%E7%89%88.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/tvbox-legacy.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 69,
+    "lives": 1,
+    "parses": 41,
+    "spider": true
+   },
+   "bytes": 31690,
+   "sha256": "5fd89560dd7f0707",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -1660,21 +1825,6 @@
    "sha256": "356ecfa405e19758",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/liu673cn/feimao/main/2311/m.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 69,
-    "lives": 5,
-    "parses": 14,
-    "spider": true
-   },
-   "bytes": 34746,
-   "sha256": "1220168a8e6b8e25",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/dist/home.json"
   },
   {
    "reachable": true,
@@ -1735,21 +1885,6 @@
    "bytes": 30571,
    "sha256": "6ad54de8458333a1",
    "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 61,
-    "lives": 1,
-    "parses": 14,
-    "spider": true
-   },
-   "bytes": 16384,
-   "sha256": "b65c9d17aa675371",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/adminouyang/231006/main/tvbox/js/js.json"
   },
   {
    "reachable": true,
@@ -1825,21 +1960,6 @@
    "sha256": "ed14553582153654",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/tvbox-osc-config-first-merge.json"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/davis317/vod-hub/main/tvbox/jingxuan-plus.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 58,
-    "lives": 14,
-    "parses": 15,
-    "spider": true
-   },
-   "bytes": 30846,
-   "sha256": "ac8caaaee3b60b91",
-   "sha_partial": false
   },
   {
    "reachable": true,
@@ -1982,6 +2102,21 @@
    "score": 90,
    "evidence": {
     "sites": 52,
+    "lives": 1,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 18096,
+   "sha256": "3a88cc1871564a58",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/fengzhiku123/ysc-api/main/fongmi.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 52,
     "lives": 7,
     "parses": 0,
     "spider": true
@@ -2011,21 +2146,6 @@
    "kind": "tvbox",
    "score": 90,
    "evidence": {
-    "sites": 52,
-    "lives": 1,
-    "parses": 2,
-    "spider": true
-   },
-   "bytes": 56436,
-   "sha256": "e5ecb969303b4965",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zxsla/tvboxlaqu/main/tvbox/X4%E8%8F%A0%E8%8F%9C%E5%9B%AD.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
     "sites": 51,
     "lives": 1,
     "parses": 4,
@@ -2042,14 +2162,44 @@
    "score": 90,
    "evidence": {
     "sites": 50,
-    "lives": 6,
+    "lives": 3,
     "parses": 0,
     "spider": true
    },
-   "bytes": 17077,
-   "sha256": "e3e752e7e603cae7",
+   "bytes": 15913,
+   "sha256": "36ac4351bdf87ffe",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/281049519/tvbox-live-config/main/config.json"
+   "url": "https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/tvbox.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cjacyx/tvbox/main/fty-local.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 50,
+    "lives": 5,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 11797,
+   "sha256": "7831975941e14c69",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cjacyx/tvbox/main/fty.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 50,
+    "lives": 5,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 11820,
+   "sha256": "2e39049cf2ffbf2d",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -2086,21 +2236,6 @@
    "kind": "tvbox",
    "score": 90,
    "evidence": {
-    "sites": 50,
-    "lives": 5,
-    "parses": 0,
-    "spider": true
-   },
-   "bytes": 16993,
-   "sha256": "25ee6df5fa311848",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zxsla/tvboxlaqu/main/tvbox/%E9%A5%AD%E5%A4%AA%E7%A1%AC.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
     "sites": 49,
     "lives": 3,
     "parses": 4,
@@ -2125,21 +2260,6 @@
    "sha256": "0695597c375d465e",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/xmbjm/tvbox/master/tools/jsm.json"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 49,
-    "lives": 5,
-    "parses": 14,
-    "spider": true
-   },
-   "bytes": 40729,
-   "sha256": "a7f790fd3c4f6407",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/data/baohuo.json"
   },
   {
    "url": "http://ztha.top/TVBox/thdjk.json",
@@ -2215,6 +2335,21 @@
    "sha256": "ad4ec6ad29020e93",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/zuopie2024/MAZHA/main/docs/evidence/source_p2_07/sub_config_redacted.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 47,
+    "lives": 6,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 12596,
+   "sha256": "3989fe278e0c9610",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/Fixtures/fantaiying.json"
   },
   {
    "reachable": true,
@@ -2323,21 +2458,6 @@
    "url": "https://raw.githubusercontent.com/kimwang1978/live/main/movies.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/ne7359/decrypt-tvbox/main/json/%E8%82%A5%E7%8C%AB.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 41,
-    "lives": 1,
-    "parses": 4,
-    "spider": true
-   },
-   "bytes": 23737,
-   "sha256": "ae40c48c24a8e6ef",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -2368,21 +2488,6 @@
    "url": "https://raw.githubusercontent.com/franksun1211/lanjing_live/main/TVbox%E6%9C%AC%E5%9C%B0%E5%8C%96%E6%8E%A5%E5%8F%A3/jk.txt"
   },
   {
-   "url": "https://raw.githubusercontent.com/ne7359/decrypt-tvbox/main/json/%E8%8F%9C%E5%A6%AE%E4%B8%9D.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 37,
-    "lives": 0,
-    "parses": 4,
-    "spider": true
-   },
-   "bytes": 15419,
-   "sha256": "51efd377fa115a9a",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -2398,7 +2503,6 @@
    "url": "https://raw.githubusercontent.com/yangxiaoge/tvbox_cust/master/tvbox/fongmi_adult.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/Altoirea/API/main/Kishuto_API/tvbox.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -2410,7 +2514,8 @@
    },
    "bytes": 25289,
    "sha256": "9a7bb8083e3d9349",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Altoirea/API/main/Kishuto_API/tvbox.json"
   },
   {
    "reachable": true,
@@ -2598,21 +2703,6 @@
    "score": 90,
    "evidence": {
     "sites": 31,
-    "lives": 0,
-    "parses": 4,
-    "spider": true
-   },
-   "bytes": 7759,
-   "sha256": "0f7f402b90a9d55a",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/adminouyang/231006/main/tvbox/%E7%82%B9%E6%92%AD%E6%BA%90/%E5%B7%A7%E6%8A%80.txt"
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 90,
-   "evidence": {
-    "sites": 31,
     "lives": 1,
     "parses": 6,
     "spider": true
@@ -2621,6 +2711,21 @@
    "sha256": "33255a8dd3425167",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/victor1616888/zubozhuanIPTV/main/tvbox.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/fengzhiku123/ysc-api/main/tvbox.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 30,
+    "lives": 1,
+    "parses": 4,
+    "spider": true
+   },
+   "bytes": 6238,
+   "sha256": "3c7f3ec03c34df41",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -2653,6 +2758,36 @@
    "sha_partial": false
   },
   {
+   "url": "https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261213.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 28,
+    "lives": 2,
+    "parses": 4,
+    "spider": true
+   },
+   "bytes": 13098,
+   "sha256": "8b15d3fd3ee2a2d2",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 28,
+    "lives": 2,
+    "parses": 4,
+    "spider": true
+   },
+   "bytes": 10427,
+   "sha256": "953e503aa04aafed",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 90,
@@ -2665,7 +2800,7 @@
    "bytes": 9135,
    "sha256": "e9748bb70269b07a",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%8A%A8%E6%BC%AB.json"
+   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E5%8A%A8%E6%BC%AB.json"
   },
   {
    "reachable": true,
@@ -2680,7 +2815,7 @@
    "bytes": 10870,
    "sha256": "3664d79db80da8b7",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%91%A8J.json"
+   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E5%91%A8J.json"
   },
   {
    "url": "http://47.96.82.41:5188/rose/18/xgg.json",
@@ -2710,7 +2845,7 @@
    "bytes": 17244,
    "sha256": "96f008babe4eb6d8",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%BF%8A%E5%AE%87.json"
+   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E4%BF%8A%E5%AE%87.json"
   },
   {
    "reachable": true,
@@ -2726,6 +2861,36 @@
    "sha256": "6a69bcad5c1c1be9",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/vbskycn/tvbox/main/MY%E4%BF%8A%E4%BF%8A.txt"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 22,
+    "lives": 9,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 51846,
+   "sha256": "fa587f8c00e85416",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/tv_repo_scan/_t2.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 21,
+    "lives": 3,
+    "parses": 9,
+    "spider": true
+   },
+   "bytes": 9647,
+   "sha256": "3ce280fd168de81b",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/andywe0921-ops/applecms-sources/main/general_sites.json"
   },
   {
    "reachable": true,
@@ -2987,15 +3152,15 @@
    "kind": "tvbox",
    "score": 90,
    "evidence": {
-    "sites": 13,
-    "lives": 28,
-    "parses": 35,
+    "sites": 14,
+    "lives": 0,
+    "parses": 0,
     "spider": true
    },
-   "bytes": 28328,
-   "sha256": "307eb7b529041d3d",
+   "bytes": 2855,
+   "sha256": "57ca7a0251affd66",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/fl/2.json"
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/vod_best2.json"
   },
   {
    "reachable": true,
@@ -3041,6 +3206,21 @@
    "sha256": "1889abf95049a735",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/franksun1211/CatVodSpider-FM/main/json/config.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/deploy/tvbox.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 90,
+   "evidence": {
+    "sites": 12,
+    "lives": 18,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 116534,
+   "sha256": "b1fb763beadf13ee",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -3103,7 +3283,21 @@
    "url": "https://raw.githubusercontent.com/franksun1211/NSFW-Spiders-0828/main/index.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/Lightconer/tvbox-source/main/tvbox.json",
+   "url": "https://raw.githubusercontent.com/longge83/tvbox-merged/main/tvbox-lite.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 453,
+    "lives": 38,
+    "parses": 80,
+    "spider": false
+   },
+   "bytes": 139613,
+   "sha256": "180cd4dd389f2462",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3115,7 +3309,8 @@
    },
    "bytes": 95672,
    "sha256": "a2a350a6afb56789",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Lightconer/tvbox-source/main/tvbox.json"
   },
   {
    "reachable": true,
@@ -3131,21 +3326,6 @@
    "sha256": "b2aa152e2c13f383",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/franksun1211/ge6bu6-1/main/%E8%B1%9A%E8%B1%9A.txt"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/docs/tvbox.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 218,
-    "lives": 0,
-    "parses": 0,
-    "spider": false
-   },
-   "bytes": 57510,
-   "sha256": "21e238b935ccef53",
-   "sha_partial": false
   },
   {
    "reachable": true,
@@ -3178,6 +3358,21 @@
    "url": "https://raw.githubusercontent.com/franksun1211/natasha520-TVBox/main/SKY/py.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/tian881020/tvbox-config/main/danyuan_online.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 109,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 30257,
+   "sha256": "9604e10897ecf038",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3197,6 +3392,21 @@
    "kind": "tvbox",
    "score": 80,
    "evidence": {
+    "sites": 81,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 22618,
+   "sha256": "c88d267012105e34",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/zhw350442248/tvbox-source/main/tvbox-config-full.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
     "sites": 79,
     "lives": 0,
     "parses": 0,
@@ -3208,7 +3418,6 @@
    "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/py-78.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/ShanguiL/tvbox-multi/main/tvbox-all.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3220,10 +3429,10 @@
    },
    "bytes": 17015,
    "sha256": "9e0503bc831a8e1b",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/ShanguiL/tvbox-multi/main/tvbox-all.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/ShanguiL/tvbox-multi/main/tvbox-video.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3235,7 +3444,8 @@
    },
    "bytes": 15089,
    "sha256": "0f81f260fc85d96f",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/ShanguiL/tvbox-multi/main/tvbox-video.json"
   },
   {
    "reachable": true,
@@ -3251,21 +3461,6 @@
    "sha256": "8e368752e7cb0570",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/huangweiping6666/tvbox-top100/main/top100.json"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 70,
-    "lives": 1,
-    "parses": 1,
-    "spider": false
-   },
-   "bytes": 14660,
-   "sha256": "8df39f5b01723dac",
-   "sha_partial": false
   },
   {
    "reachable": true,
@@ -3288,13 +3483,13 @@
    "kind": "tvbox",
    "score": 80,
    "evidence": {
-    "sites": 66,
+    "sites": 63,
     "lives": 0,
     "parses": 0,
     "spider": false
    },
-   "bytes": 14104,
-   "sha256": "5db4afbf08b46de5",
+   "bytes": 13489,
+   "sha256": "b9fd261a64003aa6",
    "sha_partial": false
   },
   {
@@ -3313,22 +3508,36 @@
    "url": "https://raw.githubusercontent.com/tyuecode/TVBox-config/main/subscription/full.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/InkiChang/tvbox-cms-source/main/source.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
    "evidence": {
-    "sites": 58,
+    "sites": 57,
     "lives": 0,
     "parses": 0,
     "spider": false
    },
-   "bytes": 12757,
-   "sha256": "7dcdde3b4695607c",
+   "bytes": 16097,
+   "sha256": "b9816ebf3317037a",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/zhw350442248/tvbox-source/main/tvbox-config.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/longge83/tvbox-merged/main/tvbox-network.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 53,
+    "lives": 38,
+    "parses": 60,
+    "spider": false
+   },
+   "bytes": 32092,
+   "sha256": "f7a0cf4b69afa2ee",
    "sha_partial": false
   },
   {
-   "url": "https://raw.githubusercontent.com/loonature/TVbox-Configs/main/api/tvbox.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3340,22 +3549,8 @@
    },
    "bytes": 14108,
    "sha256": "6bbac20e8d29f707",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/coldfire430/tvbox/main/config/tvbox.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 51,
-    "lives": 37,
-    "parses": 2,
-    "spider": false
-   },
-   "bytes": 55791,
-   "sha256": "ad5a3cf6d9ae97ea",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/loonature/TVbox-Configs/main/api/tvbox.json"
   },
   {
    "reachable": true,
@@ -3382,13 +3577,27 @@
     "parses": 0,
     "spider": false
    },
-   "bytes": 9851,
-   "sha256": "0f4aac626b7edbec",
+   "bytes": 3636,
+   "sha256": "4e552f9a175b59d9",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/Daiwangyang/tvbox-probe/main/rank.json"
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/candidates.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/app-config.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 45,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 9244,
+   "sha256": "c80c242422a8d2f2",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/vod_all.json"
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3400,10 +3609,10 @@
    },
    "bytes": 14956,
    "sha256": "dbb11ea105fe42f6",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/app-config.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/clean.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3415,25 +3624,40 @@
    },
    "bytes": 12917,
    "sha256": "30777ff96197af4e",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/clean.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/felixwang1987/tv-pocket/main/checked/vod-all.json",
+   "url": "https://raw.githubusercontent.com/longge83/tvbox-merged/main/tvbox-cn-fast.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
    "evidence": {
     "sites": 37,
+    "lives": 38,
+    "parses": 40,
+    "spider": false
+   },
+   "bytes": 25786,
+   "sha256": "0838c3216fb380a4",
+   "sha_partial": false
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 34,
     "lives": 0,
     "parses": 0,
     "spider": false
    },
-   "bytes": 8911,
-   "sha256": "4c586df3a2635cbc",
-   "sha_partial": false
+   "bytes": 4053,
+   "sha256": "3bf16ece7274785d",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Trimmy7/tv-config/main/uz-all.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/Warqiz/tvbox-config/main/marco_config.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3445,55 +3669,10 @@
    },
    "bytes": 12246,
    "sha256": "3df99402d142423d",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/coldfire430/tvbox/main/config/health.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 28,
-    "lives": 0,
-    "parses": 0,
-    "spider": false
-   },
-   "bytes": 4747,
-   "sha256": "906bc4af473076f9",
-   "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 28,
-    "lives": 1,
-    "parses": 0,
-    "spider": false
-   },
-   "bytes": 6884,
-   "sha256": "c02882108923550e",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/api.json"
+   "url": "https://raw.githubusercontent.com/Warqiz/tvbox-config/main/marco_config.json"
   },
   {
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 28,
-    "lives": 1,
-    "parses": 0,
-    "spider": false
-   },
-   "bytes": 6165,
-   "sha256": "498be9cc9d0924b0",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/dist/tvbox-sites.json"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tvbox.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3505,7 +3684,8 @@
    },
    "bytes": 10990,
    "sha256": "f326c0df405764c9",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tvbox.json"
   },
   {
    "reachable": true,
@@ -3557,30 +3737,90 @@
    "kind": "tvbox",
    "score": 80,
    "evidence": {
-    "sites": 20,
+    "sites": 23,
     "lives": 0,
     "parses": 0,
     "spider": false
    },
-   "bytes": 2663,
-   "sha256": "704b5a1a8d68bf16",
+   "bytes": 4779,
+   "sha256": "fc573fa3f4bdfd73",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/Daiwangyang/tvbox-probe/main/sites.json"
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/vod.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/fanyang8013/tvbox-auto/main/dist/depot.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
    "evidence": {
-    "sites": 20,
+    "sites": 23,
     "lives": 0,
     "parses": 0,
     "spider": false
    },
-   "bytes": 8741,
-   "sha256": "096f840e903b1770",
+   "bytes": 41910,
+   "sha256": "aaa29b5af6c92325",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/baymaxwf123/tvbox-config/main/tvbox_cms.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/tvbox.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 22,
+    "lives": 1,
+    "parses": 41,
+    "spider": false
+   },
+   "bytes": 15815,
+   "sha256": "e5c6ee2f612680f6",
    "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Trimmy7/tv-config/main/vod.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 21,
+    "lives": 4,
+    "parses": 3,
+    "spider": false
+   },
+   "bytes": 19842,
+   "sha256": "704809d3a46fd157",
+   "sha_partial": false
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 21,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 6379,
+   "sha256": "22645417ce350649",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/zhw350442248/tvbox-source/main/hpp-bridge/dist/tvbox-hpp.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 19,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 1983,
+   "sha256": "8aff1d8fb6239f97",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Trimmy7/tv-config/main/uz-vod.json"
   },
   {
    "reachable": true,
@@ -3613,21 +3853,6 @@
    "url": "https://raw.githubusercontent.com/kupaotang/my-tvbox-config/main/tv.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 17,
-    "lives": 13,
-    "parses": 12,
-    "spider": false
-   },
-   "bytes": 7702,
-   "sha256": "2fee6de346617813",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3641,6 +3866,36 @@
    "sha256": "674f65f1a0fc16ce",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/Irolumn/moying-android/main/app/src/main/assets/TvBoxSources.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 15,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 2072,
+   "sha256": "503ffd0350ec7373",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Trimmy7/tv-config/main/uz-18.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 15,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 3250,
+   "sha256": "d370a37146234458",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Trimmy7/tv-config/main/vod-18.json"
   },
   {
    "reachable": true,
@@ -3677,6 +3932,21 @@
    "kind": "tvbox",
    "score": 80,
    "evidence": {
+    "sites": 13,
+    "lives": 1,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 7389,
+   "sha256": "dce4af49c3c313b9",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/tvbox_config.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
     "sites": 12,
     "lives": 0,
     "parses": 0,
@@ -3688,7 +3958,6 @@
    "url": "https://raw.githubusercontent.com/Guobamao/tvbox-desktop/main/samples/netdisk-sources.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/sources/collected/Py%E7%AB%99%E8%81%9A%E5%90%88.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3700,22 +3969,8 @@
    },
    "bytes": 5397,
    "sha256": "91a7b5a07c613393",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/coldfire430/tvbox/main/config/tvbox_top.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 80,
-   "evidence": {
-    "sites": 12,
-    "lives": 5,
-    "parses": 2,
-    "spider": false
-   },
-   "bytes": 12873,
-   "sha256": "234a6957ea14d72c",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/sources/collected/Py%E7%AB%99%E8%81%9A%E5%90%88.json"
   },
   {
    "reachable": true,
@@ -3733,6 +3988,21 @@
    "url": "https://raw.githubusercontent.com/yujian0815/fnmedia-ext/main/proxy/assets/cat_lite.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/AtomHH86/yingxia-py-sources/main/tvbox.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 10,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 2219,
+   "sha256": "6609d8674094d5af",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3748,6 +4018,21 @@
    "url": "https://raw.githubusercontent.com/franksun1211/TVpy/main/spiders/batch_20260915/tvbox_spiders_config.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 10,
+    "lives": 0,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 2583,
+   "sha256": "48ec31722a0897b0",
+   "sha_partial": false
+  },
+  {
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3761,6 +4046,36 @@
    "sha256": "94404e6650a41c34",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/vbskycn/tvbox/main/MY%E6%8E%A2%E6%8E%A2.txt"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/best.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 8,
+    "lives": 0,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 9628,
+   "sha256": "7ac7feb6d5c9cb5e",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/best_cn.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 80,
+   "evidence": {
+    "sites": 8,
+    "lives": 0,
+    "parses": 0,
+    "spider": true
+   },
+   "bytes": 9656,
+   "sha256": "3964453d98b445d7",
+   "sha_partial": false
   },
   {
    "reachable": true,
@@ -3823,7 +4138,6 @@
    "url": "https://raw.githubusercontent.com/liu673cn/TVBox_warehouse/main/%E7%9B%B4%E6%92%AD/api.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/Altoirea/API/main/test/tvbox.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -3835,7 +4149,8 @@
    },
    "bytes": 1880,
    "sha256": "e1927ad95c556e78",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Altoirea/API/main/test/tvbox.json"
   },
   {
    "reachable": true,
@@ -3903,14 +4218,14 @@
    "score": 80,
    "evidence": {
     "sites": 4,
-    "lives": 2,
-    "parses": 28,
+    "lives": 1,
+    "parses": 1,
     "spider": true
    },
-   "bytes": 16248,
-   "sha256": "9b26e08c348e7acc",
+   "bytes": 1822,
+   "sha256": "f7eb9cffe28618a8",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/deshadow39-Tainwan/TVBox-Config/main/TVBox_Lite_RemoteReady.json"
+   "url": "https://raw.githubusercontent.com/TANGZHUCC/tvbox-config/main/sources.json"
   },
   {
    "reachable": true,
@@ -4033,7 +4348,6 @@
    "url": "https://raw.githubusercontent.com/gaotianliuyun/fongmi/main/json/demo.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 80,
@@ -4045,7 +4359,8 @@
    },
    "bytes": 27484,
    "sha256": "738c17c0a28cb64e",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc.json"
   },
   {
    "reachable": true,
@@ -4113,14 +4428,14 @@
    "score": 70,
    "evidence": {
     "sites": 6,
-    "lives": 6,
+    "lives": 0,
     "parses": 0,
     "spider": false
    },
-   "bytes": 1952,
-   "sha256": "d2e3467b07bcdf10",
+   "bytes": 1207,
+   "sha256": "e57042e27ee24575",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/davis317/vod-hub/main/tvbox/config.json"
+   "url": "https://raw.githubusercontent.com/allvinhsw/tvbox-vod/main/vod_best.json"
   },
   {
    "reachable": true,
@@ -4153,21 +4468,6 @@
    "url": "https://raw.githubusercontent.com/ShanguiL/tvbox-multi/main/tvbox-sample.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/game1991/tvbox-config/master/tvbox_config.json",
-   "reachable": true,
-   "kind": "tvbox",
-   "score": 70,
-   "evidence": {
-    "sites": 5,
-    "lives": 1,
-    "parses": 0,
-    "spider": false
-   },
-   "bytes": 1245,
-   "sha256": "385bd5d3a05507bf",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "tvbox",
    "score": 70,
@@ -4183,7 +4483,22 @@
    "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/extra-tail.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/felixwang1987/tv-pocket/main/checked/vod-adult.json",
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 70,
+   "evidence": {
+    "sites": 4,
+    "lives": 4,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 1764,
+   "sha256": "6e0725fc78518d88",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/baymaxwf123/tvbox-config/main/sources.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cjacyx/tvbox/main/tvbox.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 70,
@@ -4193,8 +4508,8 @@
     "parses": 0,
     "spider": false
    },
-   "bytes": 922,
-   "sha256": "065890b07e5e60c3",
+   "bytes": 735,
+   "sha256": "70e338f897b5a6aa",
    "sha_partial": false
   },
   {
@@ -4348,7 +4663,6 @@
    "url": "https://raw.githubusercontent.com/havcgc/CatVod/main/json/index1.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/Altoirea/API/main/Pure_JAR/tvbox.json",
    "reachable": true,
    "kind": "tvbox",
    "score": 70,
@@ -4360,7 +4674,8 @@
    },
    "bytes": 822,
    "sha256": "2cbf59b4521613c4",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/Altoirea/API/main/Pure_JAR/tvbox.json"
   },
   {
    "reachable": true,
@@ -4406,6 +4721,66 @@
    "sha256": "382131e81f0eb830",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/yaolin-dev/OKVideoMac/main/OKVideoMac/macOS/OKVideoMac/Packages/OKVideoKit/Tests/OKVideoCoreTests/Fixtures/config-complete.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 60,
+   "evidence": {
+    "sites": 2,
+    "lives": 1,
+    "parses": 4,
+    "spider": false
+   },
+   "bytes": 3038,
+   "sha256": "e7c88d53614e6b7a",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hzxswjy/tvbox-config/main/sources/example-entries.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 60,
+   "evidence": {
+    "sites": 1,
+    "lives": 3,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 1284,
+   "sha256": "5588b6585a7a87e8",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod-worker/tvbox-cloud.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 60,
+   "evidence": {
+    "sites": 1,
+    "lives": 1,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 533,
+   "sha256": "61d0e0c50bd1e6a3",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hzxswjy/tvbox-config/main/dist/tvbox.json"
+  },
+  {
+   "reachable": true,
+   "kind": "tvbox",
+   "score": 60,
+   "evidence": {
+    "sites": 1,
+    "lives": 1,
+    "parses": 0,
+    "spider": false
+   },
+   "bytes": 802,
+   "sha256": "efdaad4c75e3f861",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/hzxswjy/tvbox-config/main/sources/sources.json"
   },
   {
    "reachable": true,
@@ -4466,24 +4841,24 @@
    "kind": "m3u",
    "score": 60,
    "evidence": {
+    "entries": 2436
+   },
+   "bytes": 300000,
+   "sha256": "bdbf3ce428350c94",
+   "sha_partial": true,
+   "url": "https://raw.githubusercontent.com/Trimmy7/tv-config/main/live.m3u"
+  },
+  {
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
     "entries": 2036
    },
    "bytes": 300000,
    "sha256": "da3bfcbd409209f2",
    "sha_partial": true,
    "url": "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/live.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/ttt.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 2019
-   },
-   "bytes": 300000,
-   "sha256": "d036020c7e202f72",
-   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4496,30 +4871,6 @@
    "sha256": "06aa541340359ca2",
    "sha_partial": true,
    "url": "https://raw.githubusercontent.com/gaotianliuyun/YanG-1989/main/Gather.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/xxx.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1920
-   },
-   "bytes": 300000,
-   "sha256": "71b867467294b49a",
-   "sha_partial": true
-  },
-  {
-   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/adult.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1870
-   },
-   "bytes": 300000,
-   "sha256": "08b45bf9210eff55",
-   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4558,6 +4909,18 @@
    "sha_partial": true
   },
   {
+   "url": "https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/live.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 1806
+   },
+   "bytes": 300000,
+   "sha256": "6679890177163933",
+   "sha_partial": true
+  },
+  {
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -4580,18 +4943,6 @@
    "sha256": "d6c38ab6b1735294",
    "sha_partial": true,
    "url": "https://raw.githubusercontent.com/gaotianliuyun/iptv-epg/main/IPTV.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/bormanulik/IPTV1/PL/borlist.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1703
-   },
-   "bytes": 300000,
-   "sha256": "770e07e7a369b751",
-   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4642,16 +4993,40 @@
    "url": "https://raw.githubusercontent.com/franksun1211/ge6bu6-1/main/file/69.m3u"
   },
   {
+   "url": "https://raw.githubusercontent.com/piko8666/IPTV/main/dianshjia.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 1562
+    "entries": 1581
    },
    "bytes": 300000,
-   "sha256": "85876322235e81f8",
-   "sha_partial": true,
-   "url": "https://raw.githubusercontent.com/alantang1977/pg/main/live.m3u"
+   "sha256": "88ef488b7100dd44",
+   "sha_partial": true
+  },
+  {
+   "url": "https://raw.githubusercontent.com/alantang1977/pg/main/live.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 1567
+   },
+   "bytes": 300000,
+   "sha256": "4fe173b9b983ed6c",
+   "sha_partial": true
+  },
+  {
+   "url": "https://raw.githubusercontent.com/piko8666/IPTV/main/index.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 1561
+   },
+   "bytes": 300000,
+   "sha256": "9b850c04162809fa",
+   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4676,18 +5051,6 @@
    "sha256": "3119470983dbe223",
    "sha_partial": true,
    "url": "https://raw.githubusercontent.com/gaotianliuyun/youshandefeiyang/main/m3u/bilibili.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/jrpahe-del/IPTV/main/IPTV.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1525
-   },
-   "bytes": 300000,
-   "sha256": "d893a13b2c695f4e",
-   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4726,19 +5089,18 @@
    "url": "https://raw.githubusercontent.com/gaotianliuyun/YanG-1989/main/ya.m3u"
   },
   {
+   "url": "https://raw.githubusercontent.com/alantang1977/IPTV-CCSH/main/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 1490
+    "entries": 1489
    },
    "bytes": 300000,
-   "sha256": "4948f27c0bdea89f",
-   "sha_partial": true,
-   "url": "https://raw.githubusercontent.com/alantang1977/IPTV-CCSH/main/live.m3u"
+   "sha256": "43a7c77e37767991",
+   "sha_partial": true
   },
   {
-   "url": "https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -4747,7 +5109,8 @@
    },
    "bytes": 300000,
    "sha256": "d9f74e0051c24b9e",
-   "sha_partial": true
+   "sha_partial": true,
+   "url": "https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.m3u"
   },
   {
    "reachable": true,
@@ -4760,18 +5123,6 @@
    "sha256": "2da5c0888df18d6d",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/alantang1977/DailyIPTV/main/outputs/full.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/deshadow39-Tainwan/TVBox-Config/main/TVBox_Global_Live.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1382
-   },
-   "bytes": 300000,
-   "sha256": "a667a12a4762f3db",
-   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4822,18 +5173,6 @@
    "url": "https://raw.githubusercontent.com/franksun1211/freed/master/tv/douyu.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/jrpahe-del/IPTV/main/Eng.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1304
-   },
-   "bytes": 300000,
-   "sha256": "5983eb1f61cb915c",
-   "sha_partial": true
-  },
-  {
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -4858,7 +5197,6 @@
    "sha_partial": false
   },
   {
-   "url": "https://raw.githubusercontent.com/alantang1977/Part_1/main/output/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -4867,19 +5205,20 @@
    },
    "bytes": 300000,
    "sha256": "9f5a41e4cb20d297",
-   "sha_partial": true
+   "sha_partial": true,
+   "url": "https://raw.githubusercontent.com/alantang1977/Part_1/main/output/live.m3u"
   },
   {
+   "url": "https://raw.githubusercontent.com/CCSH/IPTV/main/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 1217
+    "entries": 1216
    },
    "bytes": 300000,
-   "sha256": "189eabcc5ca0503c",
-   "sha_partial": true,
-   "url": "https://raw.githubusercontent.com/CCSH/IPTV/main/live.m3u"
+   "sha256": "6632431c70ac3057",
+   "sha_partial": true
   },
   {
    "reachable": true,
@@ -4894,7 +5233,18 @@
    "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/pkg/live.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/alantang1977/IPTV_SuperB/main/output/live_ipv4.m3u",
+   "url": "https://raw.githubusercontent.com/ilxp/iptv/main/ipv4.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 1195
+   },
+   "bytes": 300000,
+   "sha256": "8e9e7989364c9d29",
+   "sha_partial": true
+  },
+  {
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -4903,6 +5253,19 @@
    },
    "bytes": 300000,
    "sha256": "df4822afdbc5d430",
+   "sha_partial": true,
+   "url": "https://raw.githubusercontent.com/alantang1977/IPTV_SuperB/main/output/live_ipv4.m3u"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/piko8666/IPTV/main/unicom.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 1165
+   },
+   "bytes": 300000,
+   "sha256": "813af1cefb1d6288",
    "sha_partial": true
   },
   {
@@ -4998,7 +5361,7 @@
     "entries": 1065
    },
    "bytes": 300000,
-   "sha256": "7057d479a8faf3d3",
+   "sha256": "21848e769df2c87b",
    "sha_partial": true
   },
   {
@@ -5014,7 +5377,6 @@
    "url": "https://raw.githubusercontent.com/alantang1977/DailyIPTV/main/outputs/tier_a.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/xuy132/m3u-epg-validator/main/output/ipv4/result.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5023,19 +5385,8 @@
    },
    "bytes": 199376,
    "sha256": "d68fdc37c03720b6",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/peterHchina/iptv/main/huyayqk.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 1013
-   },
-   "bytes": 196088,
-   "sha256": "a5ba8864c0bbe9d1",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/xuy132/m3u-epg-validator/main/output/ipv4/result.m3u"
   },
   {
    "reachable": true,
@@ -5050,16 +5401,16 @@
    "url": "https://raw.githubusercontent.com/alantang1977/DailyIPTV/main/outputs/other.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/zsv77/IPTV.MIX/main/IPTV.MIX.m3u",
+   "url": "https://raw.githubusercontent.com/piko8666/IPTV/main/mobile.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 989
+    "entries": 983
    },
-   "bytes": 300000,
-   "sha256": "009697289bd2cd4c",
-   "sha_partial": true
+   "bytes": 202740,
+   "sha256": "25db149849be7406",
+   "sha_partial": false
   },
   {
    "url": "https://epg.pw/test_channels.m3u",
@@ -5067,34 +5418,10 @@
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 959
+    "entries": 958
    },
    "bytes": 300000,
-   "sha256": "e00e65217bcbcf7f",
-   "sha_partial": true
-  },
-  {
-   "url": "https://raw.githubusercontent.com/jrpahe-del/IPTV/main/RafaTV1.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 953
-   },
-   "bytes": 300000,
-   "sha256": "f047cfb256b27bc2",
-   "sha_partial": true
-  },
-  {
-   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/adult2.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 893
-   },
-   "bytes": 300000,
-   "sha256": "3b7ae9317835f557",
+   "sha256": "bd5a52d5a4c5e5c8",
    "sha_partial": true
   },
   {
@@ -5122,19 +5449,6 @@
    "url": "https://raw.githubusercontent.com/victor1616888/gao/master/list.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/tanujb/iptv-playlist/master/playlist.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 814
-   },
-   "bytes": 202745,
-   "sha256": "1bd2e2a25c038a96",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/ly36143614-byte/iptv-pub/main/tv.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5143,6 +5457,19 @@
    },
    "bytes": 177600,
    "sha256": "7bb67f2e46bc2419",
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/ly36143614-byte/iptv-pub/main/tv.m3u"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/wgq11/iptv/main/result.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 770
+   },
+   "bytes": 161311,
+   "sha256": "143221df209500a3",
    "sha_partial": false
   },
   {
@@ -5170,15 +5497,39 @@
    "url": "https://raw.githubusercontent.com/kimwang1978/live/main/tv.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/bormanulik/IPTV1/PL/torrTV.m3u",
+   "url": "https://raw.githubusercontent.com/xfhgzxf/79884/main/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 716
+    "entries": 733
    },
-   "bytes": 146870,
-   "sha256": "dd757c1d99c5d4cc",
+   "bytes": 148620,
+   "sha256": "b4128eb14d9b9c5f",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/piko8666/IPTV/main/IPTV.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 715
+   },
+   "bytes": 141978,
+   "sha256": "927fb784566279ee",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/piko8666/IPTV/main/test.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 715
+   },
+   "bytes": 142845,
+   "sha256": "b98ef2bb9824240f",
    "sha_partial": false
   },
   {
@@ -5206,7 +5557,6 @@
    "url": "https://raw.githubusercontent.com/victor1616888/iptv-vbskycn/master/tv/yd.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5215,18 +5565,19 @@
    },
    "bytes": 89917,
    "sha256": "7b05fdcf14a1ae08",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/live.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/zb_single.m3u",
+   "url": "https://raw.githubusercontent.com/niefeng712/iptv-lunbo-auto/main/dist/all.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 633
+    "entries": 623
    },
-   "bytes": 139122,
-   "sha256": "54ad42c1aa4a4621",
+   "bytes": 133529,
+   "sha256": "9fd01138c2a740af",
    "sha_partial": false
   },
   {
@@ -5242,19 +5593,18 @@
    "url": "https://raw.githubusercontent.com/franksun1211/freed/master/tv/huya.m3u"
   },
   {
+   "url": "https://raw.githubusercontent.com/sktk55526-del/PrismCine/main/sources/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 551
+    "entries": 571
    },
-   "bytes": 230238,
-   "sha256": "ac37ce6611c6193b",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/nehalmahamuddev/SM-IPTV-Category-Playlists-Auto-Sync/main/output/all.m3u"
+   "bytes": 107537,
+   "sha256": "f0dc6cf334d3f5d2",
+   "sha_partial": false
   },
   {
-   "url": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5263,10 +5613,10 @@
    },
    "bytes": 162654,
    "sha256": "96e61c3d23db0793",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5275,34 +5625,10 @@
    },
    "bytes": 112242,
    "sha256": "aa23504402c72d4e",
-   "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 513
-   },
-   "bytes": 130666,
-   "sha256": "12e63de3ce40dee5",
    "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/Daiwangyang/tvbox-probe/main/sports.m3u"
+   "url": "https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/sktk55526-del/PrismCine/main/sources/live.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 510
-   },
-   "bytes": 95706,
-   "sha256": "25b980d671677612",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/alantang1977/IPTV_SuperB/main/output/live_ipv6.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5311,31 +5637,8 @@
    },
    "bytes": 151291,
    "sha256": "77831404643c24f3",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/changyunjiao/iptv/main/mobile.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 502
-   },
-   "bytes": 125270,
-   "sha256": "f4217babe5482509",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/changyunjiao/iptv/main/merged.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 496
-   },
-   "bytes": 124216,
-   "sha256": "7739decafbbbaec9",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/alantang1977/IPTV_SuperB/main/output/live_ipv6.m3u"
   },
   {
    "reachable": true,
@@ -5348,18 +5651,6 @@
    "sha256": "810783aa87a10085",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/iTCoffe/iTV/main/LITV.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/zb.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 451
-   },
-   "bytes": 300000,
-   "sha256": "f2841f2fed4ee59d",
-   "sha_partial": true
   },
   {
    "reachable": true,
@@ -5390,30 +5681,6 @@
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 419
-   },
-   "bytes": 117183,
-   "sha256": "968987e4c69c8e07",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 402
-   },
-   "bytes": 103863,
-   "sha256": "75664fc8d7ad666e",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/alantang1977/yuanzl77/main/live.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
     "entries": 396
    },
    "bytes": 51555,
@@ -5422,15 +5689,27 @@
    "url": "https://raw.githubusercontent.com/kimwang1978/tv2/main/itvlist.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/jrpahe-del/IPTV/main/Rusian.m3u",
+   "url": "https://raw.githubusercontent.com/alantang1977/yuanzl77/main/live.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
    "evidence": {
-    "entries": 386
+    "entries": 395
    },
-   "bytes": 80806,
-   "sha256": "caf1c9fa4a106d5d",
+   "bytes": 103010,
+   "sha256": "2f518c27053e0317",
+   "sha_partial": false
+  },
+  {
+   "url": "https://raw.githubusercontent.com/niefeng712/iptv-lunbo-auto/main/dist/lunbo.m3u",
+   "reachable": true,
+   "kind": "m3u",
+   "score": 60,
+   "evidence": {
+    "entries": 366
+   },
+   "bytes": 74741,
+   "sha256": "3915e45210f547fd",
    "sha_partial": false
   },
   {
@@ -5470,18 +5749,6 @@
    "url": "https://raw.githubusercontent.com/yhc7scorpio/tv-sources/main/live.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/peterHchina/iptv/main/IPTV-V4.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 335
-   },
-   "bytes": 80136,
-   "sha256": "3551c337ae9edb61",
-   "sha_partial": false
-  },
-  {
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5506,7 +5773,6 @@
    "url": "https://raw.githubusercontent.com/victor1616888/4K-IPTV-M3U/main/m3u/%E6%B9%96%E5%8D%97%E7%94%B5%E4%BF%A1.m3u"
   },
   {
-   "url": "https://raw.githubusercontent.com/deli6250/tvbox-config/main/live/result.m3u",
    "reachable": true,
    "kind": "m3u",
    "score": 60,
@@ -5515,7 +5781,8 @@
    },
    "bytes": 68579,
    "sha256": "1f53934f51a52887",
-   "sha_partial": false
+   "sha_partial": false,
+   "url": "https://raw.githubusercontent.com/deli6250/tvbox-config/main/live/result.m3u"
   },
   {
    "reachable": true,
@@ -5528,198 +5795,6 @@
    "sha256": "569102f0d1c2f96c",
    "sha_partial": false,
    "url": "https://raw.githubusercontent.com/gaotianliuyun/fanmingming/main/tv/m3u/global.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tr-tv.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 287
-   },
-   "bytes": 80414,
-   "sha256": "02d74a4ba7742859",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/peterHchina/iptv/main/CNTV-V4.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 281
-   },
-   "bytes": 66693,
-   "sha256": "30348b0f94bf97d1",
-   "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 279
-   },
-   "bytes": 51731,
-   "sha256": "a3a833c2caf73e02",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/gaotianliuyun/Ftindy-IPTV-URL/main/sxg.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 276
-   },
-   "bytes": 62425,
-   "sha256": "180d0b8780f5f151",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/victor1616888/4K-IPTV-M3U/main/m3u/%E6%B1%9F%E8%8B%8F%E7%94%B5%E4%BF%A1.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 269
-   },
-   "bytes": 45756,
-   "sha256": "f44af76db82860f2",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/kimwang1978/iptv-m3u-maker/master/http/tv.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 262
-   },
-   "bytes": 33153,
-   "sha256": "6ab31dd21ea2871a",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/kimwang1978/iptv-org/master/streams/ar.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 258
-   },
-   "bytes": 58666,
-   "sha256": "50c725fce4f0e04d",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/victor1616888/iptv-vbskycn/master/tv/jxdx.m3u"
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 255
-   },
-   "bytes": 57023,
-   "sha256": "03236760558c5d3a",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/victor1616888/4K-IPTV-M3U/main/m3u/%E6%B2%B3%E5%8D%97%E8%81%94%E9%80%9A.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/csev7n/xoilacz-iptv/main/playlist.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 248
-   },
-   "bytes": 163852,
-   "sha256": "714dc0a56d989e29",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/0108.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 245
-   },
-   "bytes": 34889,
-   "sha256": "4c485fa1e4c53ca8",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/sktk55526-del/PrismCine/main/sources/live_global.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 240
-   },
-   "bytes": 44667,
-   "sha256": "6fb76c1ab7462a24",
-   "sha_partial": false
-  },
-  {
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 236
-   },
-   "bytes": 46783,
-   "sha256": "dc22acf1f41dc3fd",
-   "sha_partial": false,
-   "url": "https://raw.githubusercontent.com/ndkhoams/iptv/main/ktv.m3u"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/ndkhoams/iptv/main/thethao.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 235
-   },
-   "bytes": 136879,
-   "sha256": "fff530196213ff75",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv6.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 225
-   },
-   "bytes": 64502,
-   "sha256": "8e1d83e718e9c9b4",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/ndkhoams/iptv/main/fpt-pudp.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 219
-   },
-   "bytes": 40016,
-   "sha256": "06e9ebe95dd32295",
-   "sha_partial": false
-  },
-  {
-   "url": "https://raw.githubusercontent.com/felixwang1987/tv-pocket/main/checked/live.m3u",
-   "reachable": true,
-   "kind": "m3u",
-   "score": 60,
-   "evidence": {
-    "entries": 193
-   },
-   "bytes": 26504,
-   "sha256": "8ac17ccb12adf04e",
-   "sha_partial": false
   }
  ],
  "canary_adult": [
@@ -5731,6 +5806,12 @@
  ],
  "content_dupes": [
   {
+   "url": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/tv_repo_scan/_t3.json",
+   "same_as": "https://raw.githubusercontent.com/funnyday-py/tvbox/main/deploy/tvbox_tvb.json",
+   "sha256": "5abdd37979829a65",
+   "bytes": 117639
+  },
+  {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/lanjing_live/main/TVbox_Free/tv.txt",
    "same_as": "https://raw.githubusercontent.com/franksun1211/lanjing_live/main/TVbox_Free/tv.txt",
    "sha256": "35751a99873442ac",
@@ -5741,6 +5822,12 @@
    "same_as": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
    "sha256": "3f30881d24582ed7",
    "bytes": 51621
+  },
+  {
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/5/js.json",
+   "same_as": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/2/js.json",
+   "sha256": "31a9a921d8a7d2a8",
+   "bytes": 73377
   },
   {
    "url": "https://raw.githubusercontent.com/victor1616888/gao/master/js.json",
@@ -5757,32 +5844,14 @@
   {
    "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
    "same_as": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-   "sha256": "d2a1b2c0a1554e9f",
-   "bytes": 94707
+   "sha256": "a32b95682daf5e93",
+   "bytes": 94608
   },
   {
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
    "same_as": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
    "sha256": "e3b73fd47fdcf3d6",
    "bytes": 46130
-  },
-  {
-   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E5%8D%97%E9%A3%8E.json",
-   "same_as": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E5%8D%97%E9%A3%8E.json",
-   "sha256": "462cf91fe8582884",
-   "bytes": 50747
-  },
-  {
-   "url": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E4%B8%9C%E7%AF%B1.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%B8%9C%E7%AF%B1.json",
-   "sha256": "ac97ee6d9e7e36d1",
-   "bytes": 39137
-  },
-  {
-   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E4%B8%9C%E7%AF%B1.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%B8%9C%E7%AF%B1.json",
-   "sha256": "ac97ee6d9e7e36d1",
-   "bytes": 39137
   },
   {
    "url": "https://raw.githubusercontent.com/cluntop/tv/main/jsm.json",
@@ -5815,6 +5884,12 @@
    "bytes": 15829
   },
   {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/Fixtures/fantaiying.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/Fixtures/fantaiying.json",
+   "sha256": "3989fe278e0c9610",
+   "bytes": 12596
+  },
+  {
    "url": "https://raw.githubusercontent.com/mymine/CatVodSpider/main/json/index.json",
    "same_as": "https://raw.githubusercontent.com/havcgc/CatVod/main/json/index.json",
    "sha256": "f710192cd6e1c908",
@@ -5827,40 +5902,10 @@
    "bytes": 17412
   },
   {
-   "url": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E5%8A%A8%E6%BC%AB.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%8A%A8%E6%BC%AB.json",
-   "sha256": "e9748bb70269b07a",
-   "bytes": 9135
-  },
-  {
-   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E5%8A%A8%E6%BC%AB.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%8A%A8%E6%BC%AB.json",
-   "sha256": "e9748bb70269b07a",
-   "bytes": 9135
-  },
-  {
-   "url": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E5%91%A8J.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%91%A8J.json",
-   "sha256": "3664d79db80da8b7",
-   "bytes": 10870
-  },
-  {
-   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E5%91%A8J.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E5%91%A8J.json",
-   "sha256": "3664d79db80da8b7",
-   "bytes": 10870
-  },
-  {
-   "url": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E4%BF%8A%E5%AE%87.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%BF%8A%E5%AE%87.json",
-   "sha256": "96f008babe4eb6d8",
-   "bytes": 17244
-  },
-  {
-   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/tvbox/%E4%BF%8A%E5%AE%87.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%BF%8A%E5%AE%87.json",
-   "sha256": "96f008babe4eb6d8",
-   "bytes": 17244
+   "url": "https://raw.githubusercontent.com/andywe0921-ops/applecms-sources/main/yingshicang_sites.json",
+   "same_as": "https://raw.githubusercontent.com/andywe0921-ops/applecms-sources/main/general_sites.json",
+   "sha256": "3ce280fd168de81b",
+   "bytes": 9647
   },
   {
    "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/fongmi.json",
@@ -5875,22 +5920,16 @@
    "bytes": 11665
   },
   {
-   "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/tvbox.json",
-   "same_as": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/docs/tvbox.json",
-   "sha256": "21e238b935ccef53",
-   "bytes": 57510
-  },
-  {
    "url": "https://raw.githubusercontent.com/sktk55526-del/PrismCine/main/sources/cinedeck.json",
    "same_as": "https://raw.githubusercontent.com/sktk55526-del/PrismCine/main/android/app/src/main/assets/cinedeck.json",
-   "sha256": "5db4afbf08b46de5",
-   "bytes": 14104
+   "sha256": "b9fd261a64003aa6",
+   "bytes": 13489
   },
   {
-   "url": "https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/config.json",
-   "same_as": "https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/api.json",
-   "sha256": "c02882108923550e",
-   "bytes": 6884
+   "url": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox_cn.json",
+   "same_as": "https://raw.githubusercontent.com/tianyue111/tvboxsource/main/tvbox.json",
+   "sha256": "48ec31722a0897b0",
+   "bytes": 2583
   },
   {
    "url": "https://raw.githubusercontent.com/pettryi/ysyzidong/main/fixtures/source-a.json",
@@ -5995,6 +6034,12 @@
    "bytes": 16553
   },
   {
+   "url": "https://raw.githubusercontent.com/hzxswjy/tvbox-config/main/tvbox.json",
+   "same_as": "https://raw.githubusercontent.com/hzxswjy/tvbox-config/main/dist/tvbox.json",
+   "sha256": "61d0e0c50bd1e6a3",
+   "bytes": 533
+  },
+  {
    "url": "https://raw.githubusercontent.com/xuy132/m3u-epg-validator/main/output/result.m3u",
    "same_as": "https://raw.githubusercontent.com/xuy132/m3u-epg-validator/main/output/ipv4/result.m3u",
    "sha256": "d68fdc37c03720b6",
@@ -6014,12 +6059,6 @@
   },
   {
    "url": "https://raw.githubusercontent.com/nxppru/iptv/main/IPTV.m3u",
-   "same_as": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-   "sha256": "935849a6e2f08388",
-   "bytes": 25215
-  },
-  {
-   "url": "https://raw.githubusercontent.com/peterHchina/iptv/main/IPTV-V6.m3u",
    "same_as": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
    "sha256": "935849a6e2f08388",
    "bytes": 25215
@@ -6199,18 +6238,6 @@
    "bytes": 33558
   },
   {
-   "url": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/src/main/assets/epg_data.json",
-   "sha256": "a6642e85f779d6d4",
-   "bytes": 104743
-  },
-  {
-   "url": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/shared/core/schemas/com.github.avbox.osc.data.AppDataBase/3.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
-   "sha256": "c7fa07ec86ebd076",
-   "bytes": 6261
-  },
-  {
    "url": "https://raw.githubusercontent.com/alantang1977/IPTV-CCSH/main/%E4%B8%BB%E9%A2%91%E9%81%93/MTV.txt",
    "same_as": "https://raw.githubusercontent.com/CCSH/IPTV/main/%E4%B8%BB%E9%A2%91%E9%81%93/MTV.txt",
    "sha256": "99e3d13ba6dde77d",
@@ -6373,30 +6400,6 @@
    "bytes": 20142
   },
   {
-   "url": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-fongmi/app/src/main/res/raw/empty.json",
-   "same_as": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/res/raw/empty.json",
-   "sha256": "9e98c6b6ab636d72",
-   "bytes": 33558
-  },
-  {
-   "url": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-phone/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-live/app/src/main/assets/epg_data.json",
-   "sha256": "eab54776e406b5bc",
-   "bytes": 133985
-  },
-  {
-   "url": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-tv/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-live/app/src/main/assets/epg_data.json",
-   "sha256": "eab54776e406b5bc",
-   "bytes": 133985
-  },
-  {
-   "url": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-tv/app/src/main/assets/live_builtin.txt",
-   "same_as": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-phone/app/src/main/assets/live_builtin.txt",
-   "sha256": "0dfc4d15af3940a7",
-   "bytes": 18574
-  },
-  {
    "url": "https://raw.githubusercontent.com/best-fan/taro/2.x/packages/taro-router-rn/tslint.json",
    "same_as": "https://raw.githubusercontent.com/best-fan/taro/2.x/packages/taro-rn/tslint.json",
    "sha256": "e0d4c4c8b94b0318",
@@ -6511,32 +6514,14 @@
    "bytes": 1673
   },
   {
-   "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/urls.json",
-   "same_as": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/docs/urls.json",
-   "sha256": "3d3d2062e933f410",
-   "bytes": 2069
-  },
-  {
-   "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/urls.txt",
-   "same_as": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/docs/urls.txt",
-   "sha256": "998c714a642cc3fe",
-   "bytes": 761
-  },
-  {
-   "url": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "sha256": "fb2b11158a187670",
-   "bytes": 3723
-  },
-  {
    "url": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/shared/core/schemas/com.github.avbox.osc.data.AppDataBase/3.json",
    "sha256": "c7fa07ec86ebd076",
    "bytes": 6261
   },
   {
    "url": "https://raw.githubusercontent.com/franksun1211/TVBoxOSC/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/shared/core/schemas/com.github.avbox.osc.data.AppDataBase/3.json",
    "sha256": "c7fa07ec86ebd076",
    "bytes": 6261
   },
@@ -6685,14 +6670,26 @@
    "bytes": 13861
   },
   {
+   "url": "https://raw.githubusercontent.com/huangj17/StreamBox-APP/main/client/windows/flutter/CMakeLists.txt",
+   "same_as": "https://raw.githubusercontent.com/CCSH/duanjuapp/main/windows/flutter/CMakeLists.txt",
+   "sha256": "1fe418971b6f41bb",
+   "bytes": 3742
+  },
+  {
+   "url": "https://raw.githubusercontent.com/huangj17/StreamBox-APP/main/client/windows/runner/CMakeLists.txt",
+   "same_as": "https://raw.githubusercontent.com/alantang1977/easy_tv_live/main/windows/runner/CMakeLists.txt",
+   "sha256": "34119ec122e36940",
+   "bytes": 1796
+  },
+  {
    "url": "https://raw.githubusercontent.com/hujingguang/TVBoxOSC/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
   {
    "url": "https://raw.githubusercontent.com/hujingguang/TVBoxOSC/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/shared/core/schemas/com.github.avbox.osc.data.AppDataBase/3.json",
    "sha256": "c7fa07ec86ebd076",
    "bytes": 6261
   },
@@ -6719,6 +6716,42 @@
    "same_as": "https://raw.githubusercontent.com/ccAzy/semaphore/develop/web/src/assets/fonts/LICENSE.txt",
    "sha256": "cfc7749b96f63bd3",
    "bytes": 11358
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/Config/iOS/Assets.xcassets/AppIcon-Classic.appiconset/Contents.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/Config/iOS/Assets.xcassets/AppIcon-Classic.appiconset/Contents.json",
+   "sha256": "1e68bc32d8cc5bb1",
+   "bytes": 699
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/Config/macOS/Assets.xcassets/AppIcon.appiconset/Contents.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/Config/macOS/Assets.xcassets/AppIcon.appiconset/Contents.json",
+   "sha256": "8109aaaedf8c04b7",
+   "bytes": 1272
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/Config/tvOS/Assets.xcassets/App%20Icon%20%26%20Top%20Shelf%20Image.brandassets/Contents.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/Config/tvOS/Assets.xcassets/App%20Icon%20%26%20Top%20Shelf%20Image.brandassets/Contents.json",
+   "sha256": "779dce6eb2b20788",
+   "bytes": 666
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/Design/turntable/motion.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/Design/turntable/motion.json",
+   "sha256": "14d877ab83820358",
+   "bytes": 814
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/website/public/altstore.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/website/public/altstore.json",
+   "sha256": "27d8a60ae38870d5",
+   "bytes": 5177
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/website/public/messages.json",
+   "same_as": "https://raw.githubusercontent.com/chenyynx/tvbox-silicon/main/website/public/messages.json",
+   "sha256": "ba8b732c3a05e7fa",
+   "bytes": 1589
   },
   {
    "url": "https://raw.githubusercontent.com/khw934/TV/master/config/rtp/%E4%B8%8A%E6%B5%B7_%E7%94%B5%E4%BF%A1.txt",
@@ -6811,30 +6844,6 @@
    "bytes": 4523
   },
   {
-   "url": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/data/tv_result.json",
-   "same_as": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/data/last_good/data__tv_result.json",
-   "sha256": "dea1e4cd05352ead",
-   "bytes": 220352
-  },
-  {
-   "url": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/subscriptions/tvbox.json",
-   "same_as": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/data/last_good/subscriptions__tvbox.json",
-   "sha256": "fe3b8085c60d7dec",
-   "bytes": 11941
-  },
-  {
-   "url": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/subscriptions/tvbox.txt",
-   "same_as": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/data/last_good/subscriptions__tvbox.txt",
-   "sha256": "b5b6493fd4636de6",
-   "bytes": 4738
-  },
-  {
-   "url": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/subscriptions/tvbox_fast.json",
-   "same_as": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/data/last_good/subscriptions__tvbox_fast.json",
-   "sha256": "b8a1564d33d945e8",
-   "bytes": 10589
-  },
-  {
    "url": "https://raw.githubusercontent.com/liu673cn/FongMi/main/json/alist.json",
    "same_as": "https://raw.githubusercontent.com/Greatwallcorner/TV-Multiplatform/main/composeApp/src/desktopTest/resources/alist.json",
    "sha256": "6bdaaf6d26eaaab9",
@@ -6925,48 +6934,6 @@
    "bytes": 1820
   },
   {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/base/%E7%9B%B4%E6%92%AD.txt",
-   "same_as": "https://raw.githubusercontent.com/liu673cn/dr_py/main/base/%E7%9B%B4%E6%92%AD.txt",
-   "sha256": "bc85be7605995aba",
-   "bytes": 4587
-  },
-  {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/commands.txt",
-   "same_as": "https://raw.githubusercontent.com/gaotianliuyun/dr_py/main/commands.txt",
-   "sha256": "fc456cf77685539e",
-   "bytes": 712
-  },
-  {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/py/%E7%88%B1%E5%A5%87%E8%89%BA%E7%AD%9B%E9%80%89.json",
-   "same_as": "https://raw.githubusercontent.com/gaotianliuyun/dr_py/main/py/%E7%88%B1%E5%A5%87%E8%89%BA%E7%AD%9B%E9%80%89.json",
-   "sha256": "a83d4d7ef0bb116e",
-   "bytes": 43365
-  },
-  {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/py/qkjs/%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.txt",
-   "same_as": "https://raw.githubusercontent.com/gaotianliuyun/dr_py/main/py/qkjs/%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.txt",
-   "sha256": "e27d60a21be84058",
-   "bytes": 634
-  },
-  {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/requirements.txt",
-   "same_as": "https://raw.githubusercontent.com/liu673cn/dr_py/main/requirements.txt",
-   "sha256": "73c465f102174046",
-   "bytes": 506
-  },
-  {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/templates/config.txt",
-   "same_as": "https://raw.githubusercontent.com/gaotianliuyun/dr_py/main/templates/config.txt",
-   "sha256": "a736fbb9c0654789",
-   "bytes": 10019
-  },
-  {
-   "url": "https://raw.githubusercontent.com/liu673cn/dr_py1/main/txt/issue.txt",
-   "same_as": "https://raw.githubusercontent.com/gaotianliuyun/dr_py/main/txt/issue.txt",
-   "sha256": "0e25dc5e41b6f0c4",
-   "bytes": 1820
-  },
-  {
    "url": "https://raw.githubusercontent.com/liu673cn/drpy/master/commands.txt",
    "same_as": "https://raw.githubusercontent.com/gaotianliuyun/dr_py/main/commands.txt",
    "sha256": "fc456cf77685539e",
@@ -7049,6 +7016,12 @@
    "same_as": "https://raw.githubusercontent.com/liu673cn/feimao/main/0124/lib/%E8%99%8E%E8%99%8E.json",
    "sha256": "c78efd4b56f4f82c",
    "bytes": 1261
+  },
+  {
+   "url": "https://raw.githubusercontent.com/luolihao-aicode/tvbox-githublink/master/output/tv-test.json",
+   "same_as": "https://raw.githubusercontent.com/luolihao-aicode/tvbox-githublink/master/android-tv/app/src/main/assets/tv-test.json",
+   "sha256": "daf613d8827132cc",
+   "bytes": 14023
   },
   {
    "url": "https://raw.githubusercontent.com/maoystv/api/main/XBPQ/%E4%B8%89%E5%9B%9B%E5%85%AB.json",
@@ -7153,12 +7126,6 @@
    "bytes": 4225
   },
   {
-   "url": "https://raw.githubusercontent.com/pengcgg/tvbox-api-backup/main/tvbox/%E4%BC%A0%E8%AF%B4.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/tvbox/%E4%BC%A0%E8%AF%B4.json",
-   "sha256": "befc2b8160ad72ac",
-   "bytes": 25565
-  },
-  {
    "url": "https://raw.githubusercontent.com/pubtargus/CatVodTVSpider/main/MaooXB/%E5%A4%A7%E8%B1%A1TV.json",
    "same_as": "https://raw.githubusercontent.com/gaotianliuyun/mao/main/sub/MeowXB/%E5%A4%A7%E8%B1%A1TV.json",
    "sha256": "0c2194b524590821",
@@ -7207,12 +7174,6 @@
    "bytes": 1301
   },
   {
-   "url": "https://raw.githubusercontent.com/teaGod-s/UnBox/master/testdata/cms/search.json",
-   "same_as": "https://raw.githubusercontent.com/teaGod-s/UnBox/master/testdata/cms/detail.json",
-   "sha256": "c2cedd957f3f2d16",
-   "bytes": 2336
-  },
-  {
    "url": "https://raw.githubusercontent.com/tushen6/James/main/JS/alishare.txt",
    "same_as": "https://raw.githubusercontent.com/maoystv/api/main/JS/alishare.txt",
    "sha256": "f54afcd5d09e2aa1",
@@ -7235,12 +7196,6 @@
    "same_as": "https://raw.githubusercontent.com/ccAzy/nodewarden/main/src/static/global_domains.bitwarden.meta.json",
    "sha256": "98bc6e65ff607ded",
    "bytes": 504
-  },
-  {
-   "url": "https://raw.githubusercontent.com/vgmr-99/tvbox-api-backup-mirror/main/api_list.json",
-   "same_as": "https://raw.githubusercontent.com/mlzbest/tvbox-api-backup/main/api_list.json",
-   "sha256": "228a2a01cb03a5b0",
-   "bytes": 5942
   },
   {
    "url": "https://raw.githubusercontent.com/victor1616888/CHINA-IPTV/main/%E5%88%86%E7%9C%81%E6%A8%A1%E6%9D%BF/mobile.txt",
@@ -7447,18 +7402,6 @@
    "bytes": 13861
   },
   {
-   "url": "https://raw.githubusercontent.com/wio-ki/MoviePilot-Plugins/main/fonts/inter-OFL.txt",
-   "same_as": "https://raw.githubusercontent.com/ccAzy/fileterm/main/apps/tauri/public/licenses/inter/OFL.txt",
-   "sha256": "262481e844521b32",
-   "bytes": 4380
-  },
-  {
-   "url": "https://raw.githubusercontent.com/wio-ki/MoviePilot-Plugins/main/fonts/smiley-OFL.txt",
-   "same_as": "https://raw.githubusercontent.com/iTCoffe/china-ex-city/main/public/fonts/OFL.txt",
-   "sha256": "9401f4050f1b66c2",
-   "bytes": 4422
-  },
-  {
    "url": "https://raw.githubusercontent.com/xisohi/CatVodSpider/main/json/alist.json",
    "same_as": "https://raw.githubusercontent.com/Greatwallcorner/TV-Multiplatform/main/composeApp/src/desktopTest/resources/alist.json",
    "sha256": "6bdaaf6d26eaaab9",
@@ -7526,31 +7469,25 @@
   },
   {
    "url": "https://raw.githubusercontent.com/xisohi/XHYS/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
   {
-   "url": "https://raw.githubusercontent.com/xisohi/XHYS/main/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-live/app/src/main/assets/epg_data.json",
-   "sha256": "eab54776e406b5bc",
-   "bytes": 133985
-  },
-  {
    "url": "https://raw.githubusercontent.com/xisohi/XHYSTV/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
   {
    "url": "https://raw.githubusercontent.com/xisohi/XHYSTV/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/shared/core/schemas/com.github.avbox.osc.data.AppDataBase/3.json",
    "sha256": "c7fa07ec86ebd076",
    "bytes": 6261
   },
   {
    "url": "https://raw.githubusercontent.com/xisohi/XHYSTV/main/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/src/main/assets/epg_data.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/app/src/main/assets/epg_data.json",
    "sha256": "a6642e85f779d6d4",
    "bytes": 104743
   },
@@ -7891,38 +7828,14 @@
    "bytes": 37237
   },
   {
-   "url": "https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/config/alias.txt",
-   "same_as": "https://raw.githubusercontent.com/vbskycn/guovin-iptv-api/master/config/alias.txt",
-   "sha256": "30a0c3e3267027b2",
-   "bytes": 15642
-  },
-  {
-   "url": "https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/config/demo.txt",
-   "same_as": "https://raw.githubusercontent.com/khw934/TV/master/config/demo.txt",
-   "sha256": "94979d42dbb6259b",
-   "bytes": 24067
-  },
-  {
-   "url": "https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/config/local.txt",
-   "same_as": "https://raw.githubusercontent.com/vbskycn/guovin-iptv-api/master/config/local.txt",
-   "sha256": "32be979ec30845a7",
-   "bytes": 534
-  },
-  {
-   "url": "https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/config/whitelist.txt",
-   "same_as": "https://raw.githubusercontent.com/vbskycn/guovin-iptv-api/master/config/whitelist.txt",
-   "sha256": "baac5a0a572f5239",
-   "bytes": 1162
-  },
-  {
    "url": "https://raw.githubusercontent.com/zeyark88/box-lite/main/app/schemas/com.github.tvbox.osc.bbox.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
   {
    "url": "https://raw.githubusercontent.com/zeyark88/box-lite/main/arm64/app/schemas/com.github.tvbox.osc.bbox.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
@@ -7970,19 +7883,19 @@
   },
   {
    "url": "https://raw.githubusercontent.com/zhoujck/TVBoxOS/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
   {
    "url": "https://raw.githubusercontent.com/zhoujck/TVBoxOS/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/3.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/shared/core/schemas/com.github.avbox.osc.data.AppDataBase/3.json",
    "sha256": "c7fa07ec86ebd076",
    "bytes": 6261
   },
   {
    "url": "https://raw.githubusercontent.com/zhoujck/TVBoxOS/main/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/src/main/assets/epg_data.json",
+   "same_as": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/app/src/main/assets/epg_data.json",
    "sha256": "a6642e85f779d6d4",
    "bytes": 104743
   },
@@ -7994,7 +7907,7 @@
   },
   {
    "url": "https://raw.githubusercontent.com/zhoujck/takagen99/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
-   "same_as": "https://raw.githubusercontent.com/736368217/tvboxos-car-2880/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
+   "same_as": "https://raw.githubusercontent.com/franksun1211/TVBoxOS--/main/app/schemas/com.github.tvbox.osc.data.AppDataBase/1.json",
    "sha256": "fb2b11158a187670",
    "bytes": 3723
   },
@@ -8006,7 +7919,7 @@
   },
   {
    "url": "https://raw.githubusercontent.com/zhoujck/takagen99/main/app/src/main/assets/epg_data.json",
-   "same_as": "https://raw.githubusercontent.com/andyzhang1214/PIG-TV/main/pig-tv-live/app/src/main/assets/epg_data.json",
+   "same_as": "https://raw.githubusercontent.com/xisohi/XHYS/main/app/src/main/assets/epg_data.json",
    "sha256": "eab54776e406b5bc",
    "bytes": 133985
   },
@@ -8081,7 +7994,6 @@
   "0610840119/AiCode",
   "0610840119/dsh-qwen-paint",
   "0610840119/rea",
-  "281049519/tvbox-live-config",
   "3222322/CatVodSpider-danmaku",
   "3377/CellularInfo",
   "3377/ChatGPT-Telegram-Bot",
@@ -8113,10 +8025,10 @@
   "3377/win-rclone-webdav",
   "3377/work-tunnel-vless",
   "34previdenza-debug/tvbox",
-  "736368217/tvboxos-car-2880",
+  "692873350/iptv-sync",
   "7788dev/PandaTv",
   "Altoirea/API",
-  "Bhianesse/Bhianesse",
+  "AtomHH86/yingxia-py-sources",
   "Bruce0422/ChatGPT-Next-Web",
   "BurningC4/ArchlinuxARM-rpi-aarch64",
   "BurningC4/ZigUP",
@@ -8158,10 +8070,9 @@
   "CCSH/edgetunnel",
   "CCSH/iOSAPP",
   "CCSH/uniapp",
-  "Daiwangyang/tvbox-probe",
+  "Commodo163/tvbox-network-bootstrap",
   "Darklessing/catvod",
   "DipendraSinghSandhu/dongguaTV",
-  "FanchangWang/tvbox_config",
   "FongMi/CatVodSpider",
   "Greatwallcorner/CatVodSpider",
   "Greatwallcorner/TV-Multiplatform",
@@ -8177,14 +8088,13 @@
   "Guovin/twikoo",
   "Guovin/twikoo-netlify",
   "HerbertHe/iptv-sources",
+  "IPTV-PORTUGAL/M3U8",
   "IY-CPU/test",
   "IY-CPU/test1",
-  "InkiChang/tvbox-cms-source",
   "Inliang/tvbox",
   "Irolumn/moying-android",
   "JMWpower/XJMedia_lite",
-  "Jamin-f/tvbox-config",
-  "Kmatsk/workbuddy-lunatv-config",
+  "JoyNees/IPTV",
   "Kshao123/--MSI-MPG-Z790-13700K-6800xt-EFI-Hackintosh",
   "Kshao123/ChuanhuChatGPT",
   "Kshao123/Gigabyte-Z790-Aorus-Elite-AX-13700K-OpenCore-Hackintosh",
@@ -8218,15 +8128,21 @@
   "LITUATUI/M3UPT",
   "LUNBATiC/catvod",
   "LanLanff/FlyTV",
+  "Leingy/tvbox-config",
   "Lightconer/tvbox-source",
   "LuckyWDGS/YingShiCang",
-  "MillionaireModeD/my-iptv",
-  "Mulla88/MullaIPTV-Releases",
+  "Max4ev1r/iptv-subscription",
+  "MuhammadTalhaBaloch/iptv",
   "PikaChuCH/tvbox-source",
+  "ProgrammerLiZhiYue/JiangSuUnicomIPTV",
   "RickLlamador/iptvchannel",
+  "Rodgervvv/rrvideo",
   "RyuKyou/personal-iptv-config",
   "ShanguiL/tvbox-multi",
   "Supprise0901/TVBox_live",
+  "TANGZHUCC/tvbox-config",
+  "TAO-2026-beep/iptv-hub",
+  "Trimmy7/tv-config",
   "Viciy2023/Onefilm",
   "WLXDWSS/FongMi-Dict",
   "Warqiz/tvbox-config",
@@ -8239,7 +8155,6 @@
   "YueChan/QuanX",
   "YueChan/Rocket",
   "Yzcloud/catvod",
-  "adminouyang/231006",
   "aeroray/Moseek",
   "alantang1977/Collect-IPTV",
   "alantang1977/DailyIPTV",
@@ -8270,11 +8185,15 @@
   "alantang1977/tangtv",
   "alantang1977/tj",
   "alantang1977/yuanzl77",
+  "alexptbg/iptv-sanduk",
+  "allvinhsw/tvbox-vod",
   "andreadegiovinebk/xtream-iptv-client-bk",
-  "andyzhang1214/PIG-TV",
+  "andywe0921-ops/applecms-sources",
+  "anjarcraftman/hehe-cutefish",
   "arixbit/xiaomu-desktop",
-  "atsushi444/iptv",
   "ayongsheng777-rgb/awesome-zhuiju-free",
+  "baymaxwf123/tvbox-config",
+  "be-engineer/yunTV",
   "best-fan/Excel_Insert",
   "best-fan/H5-live-face-video",
   "best-fan/agent-skills",
@@ -8304,7 +8223,6 @@
   "best-fan/wechat-app-web",
   "best-fan/wechat-app-zp",
   "best-fan/zc-ai-base-project",
-  "bormanulik/IPTV1",
   "ccAzy/AirCard",
   "ccAzy/Android-DataBackup",
   "ccAzy/Bark",
@@ -8334,8 +8252,8 @@
   "ccAzy/vpnmax",
   "ccAzy/yshop-drink",
   "ccAzy/yt-dlp",
-  "changyunjiao/iptv",
-  "city10666/tvbox-beifen",
+  "chenyynx/tvbox-silicon",
+  "cjacyx/tvbox",
   "cluntop/Build_Lenovo_sm8750",
   "cluntop/CF-Server-Monitor",
   "cluntop/OKTV",
@@ -8365,17 +8283,11 @@
   "cluntop/tracker",
   "cluntop/tv",
   "cluntop/vsterm",
-  "coldfire430/tvbox",
-  "csev7n/xoilacz-iptv",
   "cyccdma-jim/cinema-config",
   "cyf783/bhbox-catvod",
-  "davis317/vod-hub",
+  "darkbyteprojects/iptv_png",
   "deli6250/tvbox-config",
-  "deshadow39-Tainwan/TVBox-Config",
-  "devatvmo/tvbox-subscription",
   "dexterchock/101movies",
-  "doms9/iptv",
-  "e456zxcv/tvbox2-backup",
   "fanmingming/LinuxScript",
   "fanmingming/Rules",
   "fanmingming/SW-Chinese-received-frequency",
@@ -8390,9 +8302,8 @@
   "fanmingming/myphp",
   "fanmingming/opendmr-cps",
   "fanmingming/static",
-  "fanyang8013/tvbox-auto",
-  "felixwang1987/tv-pocket",
-  "flyb22/tvplayer-android",
+  "fengzhiku123/ysc-api",
+  "flybywind-1986/tvbox-config",
   "franksun1211/CMP4",
   "franksun1211/CatVodSpider-FM",
   "franksun1211/CatVodTVSpider",
@@ -8423,7 +8334,7 @@
   "franksun1211/vinswu.github.io",
   "franksun1211/zakatv-cfg",
   "fuchenyouzai/CatVodSpider",
-  "game1991/tvbox-config",
+  "funnyday-py/tvbox",
   "gaotianliuyun/CatVodOpen",
   "gaotianliuyun/ClashSinicizationTool",
   "gaotianliuyun/Clash_Chinese_Patch",
@@ -8461,7 +8372,11 @@
   "hebijunge/shuatibao-exam-docs",
   "helbermoura2/IPTV-Stream-Lab",
   "hellofan520/CatVodWallpaper",
+  "hengge345666/tvbox-subs",
+  "hesanyue50-lang/tvbox-config",
+  "hkuc/tvbox-config",
   "hoyittvggfh45/fanren-apk-plugins",
+  "huangj17/StreamBox-APP",
   "huangweiping6666/tvbox-top100",
   "hujingguang/30-Days-Of-JavaScript",
   "hujingguang/AlgoNote",
@@ -8492,6 +8407,7 @@
   "hujingguang/system-design-primer",
   "hujingguang/terraformStudy",
   "hujingguang/v-ops",
+  "hzxswjy/tvbox-config",
   "iTCoffe/AdRules",
   "iTCoffe/CF-Workers-Docker.io",
   "iTCoffe/CF-Workers-GitHub",
@@ -8521,13 +8437,14 @@
   "iTCoffe/sub-web-modify",
   "iTCoffe/tts",
   "iTCoffe/type",
-  "jac0bz1980/tvbox-source",
+  "ilxp/iptv",
+  "ishaaaak18/streambox-channels",
+  "islercn/BeiJing-Unicom-IPTV-List",
   "jadehh/TVSpider",
-  "jeffwxg118-beep/tvbox-config",
+  "jasonramg/iptv-epg",
   "jiji262/awesome-tvbox",
-  "jn950/live",
+  "jo32/tvbox-silicon",
   "jovian-zhibai/tvbox-sync-config",
-  "jrpahe-del/IPTV",
   "junhong044/tvbox-ysc-config",
   "khw934/TV",
   "kimwang1978/Cloudflare-Pan",
@@ -8567,8 +8484,8 @@
   "larry-biu/tvbox-config",
   "lebond2021/mediasources",
   "lege0001/legeTV",
-  "leonwu85/HDBYvv",
-  "lhw828/tvbox-sources",
+  "liang272/iptv-guardian",
+  "liruoyu833-alt/tvbox",
   "liu673cn/CatVodOpen",
   "liu673cn/Cloudreve",
   "liu673cn/FongMi",
@@ -8578,6 +8495,7 @@
   "liu673cn/TVBox_live",
   "liu673cn/TVBox_warehouse",
   "liu673cn/TVMovie",
+  "liu673cn/TrafficMonitor",
   "liu673cn/WebStack",
   "liu673cn/alist",
   "liu673cn/book",
@@ -8586,7 +8504,6 @@
   "liu673cn/ck",
   "liu673cn/clash-freenode",
   "liu673cn/dr_py",
-  "liu673cn/dr_py1",
   "liu673cn/drpy",
   "liu673cn/feimao",
   "liu673cn/fty",
@@ -8600,7 +8517,11 @@
   "liu673cn/ysc",
   "liuyunss/LX-source",
   "liwei9745/tvbox-lan",
+  "longge83/tvbox-merged",
   "loonature/TVbox-Configs",
+  "looomix/TVboxOS",
+  "lumiereapp/Lumiere",
+  "luolihao-aicode/tvbox-githublink",
   "ly36143614-byte/iptv-pub",
   "maoystv/0",
   "maoystv/000",
@@ -8613,22 +8534,13 @@
   "maoystv/maomao",
   "maoystv/tt",
   "maoystv/z",
-  "merihfiliz/m3u-tv-list",
-  "midasmatterhorn/nuvio-iptv",
-  "mlzbest/tvbox-api-backup",
   "motao123/webtv",
   "mpjyhy-svg/catvod",
   "mrgaoshuiquan/tvbox-config",
   "mymine/CatVodSpider",
-  "mytv-android/mytv-android",
   "mytv2026/ysc-config",
-  "najat-l/iptv",
   "ndkhoams/iptv",
-  "ne7359/decrypt-tvbox",
-  "nehalmahamuddev/SM-IPTV-Category-Playlists-Auto-Sync",
-  "neilkingmax/tvbox-config",
-  "neo-idea/STREAM-LIB-REPO",
-  "nick-clement/uk-freeview-iptv",
+  "niefeng712/iptv-lunbo-auto",
   "niubihu1/tvbox",
   "nxppru/ChatGPT-Next-Web",
   "nxppru/CloudFlare-ImgBed",
@@ -8659,14 +8571,14 @@
   "nxppru/sing-box-subscribe",
   "nxppru/sub-urls",
   "nxppru/tv",
+  "oaatiq/FluxTV",
   "oiybu/tvbox-ysc-config",
   "othellllo/aurora-tv",
   "outlook84/dashbox",
   "outlook84/openlist-tvbox-gateway",
-  "pengcgg/tvbox-api-backup",
-  "peterHchina/iptv",
   "pettryi/yingshicang",
   "pettryi/ysyzidong",
+  "piko8666/IPTV",
   "pubtargus/CatVodTV",
   "pubtargus/CatVodTVSpider",
   "qist/TVLogo",
@@ -8698,13 +8610,14 @@
   "qist/wallpaper",
   "qist/xray",
   "qist/xray-ui",
+  "rzhnrhjr6j-cloud/tvbox-source-monitor",
   "samhorse/CatVodTV",
+  "santveraaa/iptv",
   "sarogar559/BiliTV",
   "shareu007/tvbox-Swift-macOS",
   "silverbullet-liang/tvbox-web",
   "sktk55526-del/PrismCine",
   "skydeadpeng/hongguo-android-cast",
-  "skyyaman/tvbox",
   "smallniangao/TVBoxHome",
   "smallniangao/tvbox",
   "solplum/anything2video",
@@ -8739,10 +8652,11 @@
   "svefnz/vibe-usage-app",
   "svefnz/wrapper",
   "svefnz/yopass",
-  "tanujb/iptv-playlist",
-  "taochiuthuaco102/Xiptv",
-  "tdebuilt/vaultv",
-  "teaGod-s/UnBox",
+  "taboo-hash/tvbox",
+  "tellitelekoms/iptv",
+  "thevip001/tvbox-agg",
+  "tian881020/tvbox-config",
+  "tianyue111/tvboxsource",
   "tonywu1108/catvod-deploy",
   "tourist723/VideoHub-Demo",
   "tushen6/FR-Badges",
@@ -8816,8 +8730,8 @@
   "walkmanlive/CatVodSpider0.8",
   "wang-neo/yingxia-web",
   "wangb-code/tvbox-parental-control",
-  "wangguo0/tvbox-sub",
-  "wio-ki/MoviePilot-Plugins",
+  "wgq11/iptv",
+  "xfhgzxf/79884",
   "xiaomei5201/CatVodSpider",
   "xingheyewang/tvbox-config",
   "xisohi/ACL4SSR",
@@ -8908,6 +8822,7 @@
   "xuy132/redmi-ax6-build",
   "xuy132/ym-cfip",
   "xuy132/yuedu",
+  "xykt-fix/xtc-8080",
   "yagami-hue/Win-box",
   "yangxiaoge/tvbox_cust",
   "yaolin-dev/OKVideoMac",
@@ -8917,9 +8832,8 @@
   "yoursmile66/starlight-tree",
   "yuan75215215-bit/vod-4k-source",
   "yujian0815/fnmedia-ext",
-  "yyyr-otz/iptv-api",
+  "z499738316/subdeck",
   "zeyark88/box-lite",
-  "zhangxiansheng070422/tvbox-config",
   "zhoujck/Amiibo",
   "zhoujck/DIY_TvBox",
   "zhoujck/FongmiTV",
@@ -8930,7 +8844,7 @@
   "zhoujck/takagen99",
   "zhsiyang/flutter-tvbox",
   "zhuzhuyule/juhe-subhub",
-  "zsv77/IPTV.MIX",
+  "zhw350442248/tvbox-source",
   "zuopie2024/MAZHA",
   "zwc456baby/CameraHook",
   "zwc456baby/IP-Camera-Bridge",
@@ -8960,14 +8874,13 @@
   "zwc456baby/shell-scripts",
   "zwc456baby/shelldav",
   "zwc456baby/v2ray-plugin",
-  "zwc456baby/vmqApk",
-  "zxsla/tvboxlaqu"
+  "zwc456baby/vmqApk"
  ],
  "unreachable": {
   "count": 90,
   "by_error": {
-   "URLError": 46,
-   "HTTPError": 44
+   "HTTPError": 48,
+   "URLError": 42
   },
   "sample": [
    {

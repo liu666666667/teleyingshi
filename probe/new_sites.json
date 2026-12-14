@@ -1,26 +1,28 @@
 {
- "checked_at": "2026-12-14 16:36:11",
+ "checked_at": "2026-12-14 18:25:04",
  "sampled": 3,
- "healthy": 0,
- "verdict": "dead",
+ "healthy": 2,
+ "verdict": "healthy",
  "sites": {
-  "JianSou": {
-   "name": "💖┃简搜┃4K💖",
-   "api": "csp_JianSou",
+  "douban_home": {
+   "name": "🎬 豆瓣首页",
+   "api": "csp_Douban",
    "ok": null,
    "reason": "non-http-api"
   },
-  "ZhiZhenPanCms": {
-   "name": "💖┃至臻┃4K💖",
-   "api": "csp_PanCms",
-   "ok": null,
-   "reason": "non-http-api"
+  "csp_xml_索尼资源": {
+   "name": "[235ms|直播] 🐝索尼资源",
+   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "ok": true,
+   "ms": 115,
+   "status": 200
   },
-  "hjzhencai": {
-   "name": "💖┃花卷┃4K💖",
-   "api": "csp_HjZhenCai",
-   "ok": null,
-   "reason": "non-http-api"
+  "zp128": {
+   "name": "[75ms|apple] 🔞鲨鱼影视",
+   "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
+   "ok": true,
+   "ms": 891,
+   "status": 200
   }
  }
 }

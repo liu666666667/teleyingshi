@@ -75,7 +75,7 @@
   {
    "name": "🍬电信🍬",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
    "playerType": 2,
    "ua": "okhttp/3.15",
    "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
@@ -2971,7 +2971,7 @@
    "name": "🐬国际TV 有🔞",
    "type": 0,
    "ua": "okhttp",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/yihad168/tv/refs/heads/main/tv.m3u"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/yihad168/tv/refs/heads/main/tv.m3u"
   },
   {
    "name": "🐬UnifiTV(马来节点)",
@@ -2995,7 +2995,7 @@
    "name": "🐬洋片XD",
    "type": 0,
    "ua": "okhttp",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/洋片XD.m3u"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/洋片XD.m3u"
   },
   {
    "name": "🐬港台",
@@ -3127,6 +3127,22 @@
    "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/%E5%87%A0%E4%B8%87%E7%94%B5%E5%BD%B1%E9%A2%1%E9%81%93.m3u"
   },
   {
+   "name": "📡央视频",
+   "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
+   "click": "(function(){var n=0,t=setInterval(function(){var e=document.querySelector('.c-container'),v=e&&e.__vue__;if(v&&typeof v.onInitPlayVideo==='function'){clearInterval(t);v.onInitPlayVideo();}else if(++n>50)clearInterval(t);},200);})()",
+   "epg": "http://epg.51zmt.top:8000/e.xml",
+   "logo": "https://tb.zbds.top/logo/{name}.png",
+   "timeout": 7
+  },
+  {
+   "name": "榴芒电视",
+   "type": 0,
+   "url": "http://8.138.7.223/so/uploads/jk/lmds.txt",
+   "timeout": 10,
+   "ua": "bingcha/1.1(mianfeifenxiang)"
+  },
+  {
    "name": "Gather「果」",
    "type": 3,
    "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
@@ -3212,7 +3228,7 @@
    "type": 0,
    "playerType": 2,
    "ua": "okhttp",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
   },
   {
    "name": "易发源 有🔞",
@@ -3286,7 +3302,7 @@
    "name": "地方直播2",
    "type": 0,
    "ua": "okhttp/5.3.2",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
   },
   {
    "name": "薄荷直播",
@@ -3334,7 +3350,7 @@
    "name": "国际TV",
    "type": 0,
    "ua": "okhttp",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u"
   },
   {
    "name": "裤TV",
@@ -3445,6 +3461,89 @@
    "url": "https://ghfast.top/https://raw.githubusercontent.com/Ameria22/TV/refs/heads/main/data/01%E5%9B%BD%E4%BA%A7%E7%9B%B4%E6%92%AD_20260417_024507.m3u"
   },
   {
+   "name": "河南台 · 自建校验",
+   "type": "0",
+   "url": "https://dimogu.github.io/tvbox-merged/live-henan.m3u",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "jn950/holive",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u",
+   "type": "0",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "kimwang/白名单",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/assets/blacklist1/whitelist_auto_tv.txt",
+   "type": "0",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "live · epg.pw",
+   "type": "0",
+   "url": "https://epg.pw/test_channels.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "live · xhztv.top",
+   "type": "0",
+   "url": "http://xhztv.top/xhz/live.txt",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "live · raw.githubusercontent.com",
+   "type": "0",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/qist/tvbox/master/tvlive.txt",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "live · raw.githubusercontent.com (2)",
+   "boot": false,
+   "type": "0",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/qist/tvbox/master/tv.txt",
+   "playerType": 2,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
+   "name": "myernestlu/zby",
+   "url": "https://myernestlu.github.io/zby.txt",
+   "type": "0",
+   "api": "",
+   "ext": "",
+   "jar": ""
+  },
+  {
    "name": "直播源2",
    "type": 1,
    "url": "https://agit.ai/jyj/c120487/raw/branch/main/20230116.txt"
@@ -3470,52 +3569,6 @@
    "name": "全部",
    "type": 0,
    "url": "./live/mmhy.zzong6599.workers.dev"
-  },
-  {
-   "name": "全球直播（總表）",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/index.m3u"
-  },
-  {
-   "name": "台灣 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
-  },
-  {
-   "name": "香港 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/hk.m3u"
-  },
-  {
-   "name": "中國大陸 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
-  },
-  {
-   "name": "日本 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
-  },
-  {
-   "name": "韓國 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
-  },
-  {
-   "name": "美國 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
-  },
-  {
-   "name": "英國 公開直播",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/countries/uk.m3u"
-  },
-  {
-   "name": "直播測試-M3U",
-   "type": 0,
-   "url": "https://epg.pw/test_channels.m3u",
-   "playerType": 2
   },
   {
    "name": "安徽移动",
@@ -3655,119 +3708,11 @@
    "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
-   "name": "🐯牛虎 ┃ 官方综合",
-   "type": 0,
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "📺EasyTV ┃ 熵侦卫视",
-   "type": 0,
-   "url": "https://easyzz.dpdns.org/api/tv.png",
-   "timeout": 10,
-   "changeable": 1,
-   "playerType": 2
-  },
-  {
-   "name": "🌐Guovin ┃ 全网聚合",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🎙️YY轮播 ┃ 影视公网",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🐟斗鱼 ┃ 一起看公网",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🍚饭太硬 ┃ 精选频道",
-   "type": 0,
-   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🐯虎牙 ┃ 一起看公网",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🐎小马综合 ┃ 高清直播",
-   "type": 0,
-   "url": "https://szyyds.cn/tv/live/x.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "🎵音乐台 ┃ 现场MV",
-   "type": 0,
-   "url": "https://szyyds.cn/tv/live/yy.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "feiyang.allinone",
-   "type": 0,
-   "url": "http://127.0.0.1:35457/tv.m3u",
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "feiyang.bililive",
-   "type": 0,
-   "url": "http://127.0.0.1:35457/bililive.m3u",
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "feiyang.huyayqk",
-   "type": 0,
-   "url": "http://127.0.0.1:35457/huyayqk.m3u",
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "feiyang.douyuyqk",
-   "type": 0,
-   "url": "http://127.0.0.1:35457/douyuyqk.m3u",
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "feiyang.yylunbo",
-   "type": 0,
-   "url": "http://127.0.0.1:35457/yylunbo.m3u",
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
    "name": "🐬综合直播",
    "type": 0,
    "playerType": 2,
    "ua": "okhttp",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
   },
   {
    "name": "流畅优选·测速",
@@ -3836,7 +3781,7 @@
   {
    "name": "央视卫视",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
    "playerType": 2
   },
   {
@@ -3857,29 +3802,9 @@
    "pass": true
   },
   {
-   "name": "🏀体育直播·CCTV5(看NBA直播)",
-   "type": 0,
-   "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u"
-  },
-  {
-   "name": "🌍国际体育频道(IPTV·464台)",
-   "type": 0,
-   "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
-  },
-  {
-   "name": "🫘抖音直播(实时热门)",
-   "type": 0,
-   "url": "https://cf.ddngo.space/dylive.m3u"
-  },
-  {
-   "name": "🏀CCTV5·IPv4直连(NBA)",
-   "type": 0,
-   "url": "https://cf.ddngo.space/cctv.m3u"
-  },
-  {
    "name": "大吉直播",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
    "playerType": 1
   },
   {
@@ -4025,7 +3950,7 @@
   },
   {
    "name": "GNTV",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
   },
   {
    "name": "电视狗(2)",
@@ -4402,7 +4327,7 @@
   {
    "name": "Ryukyou┃中文精选(自动更新)",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/RyuKyou/personal-iptv-config/main/lives/chinese.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/RyuKyou/personal-iptv-config/main/lives/chinese.m3u",
    "playerType": 2
   },
   {
@@ -4444,7 +4369,7 @@
   {
    "name": "备用-CollectIPTV",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
    "playerType": 2
   },
   {
@@ -4492,6 +4417,41 @@
    "type": 0,
    "ua": "okhttp",
    "url": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/FGBLH/refs/heads/main/%E6%97%A5%E6%9C%AC%E5%A5%B3%E4%BC%9812.txt"
+  },
+  {
+   "name": "feiyang.allinone",
+   "type": 0,
+   "url": "./lives/feiyang.allinone.txt",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "feiyang.bililive",
+   "type": 0,
+   "url": "./lives/feiyang.bililive.txt",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "feiyang.huyayqk",
+   "type": 0,
+   "url": "./lives/feiyang.huyayqk.txt",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "feiyang.douyuyqk",
+   "type": 0,
+   "url": "./lives/feiyang.douyuyqk.txt",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "feiyang.yylunbo",
+   "type": 0,
+   "url": "./lives/feiyang.yylunbo.txt",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "ua": "okhttp/3.15"
   },
   {
    "name": "MIGU",
@@ -4576,7 +4536,7 @@
   {
    "name": "Summer-TV同款直播(iptv-api每日更新)",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
    "epg": "https://epg.112114.eu.org/?ch={name}&date={date}"
   },
   {
@@ -4584,6 +4544,16 @@
    "type": 0,
    "url": "https://live.zbds.top/tv/iptv4.txt",
    "epg": "https://epg.112114.eu.org/?ch={name}&date={date}"
+  },
+  {
+   "name": "自建直播(121频道)",
+   "type": 0,
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+   "playerType": 2,
+   "ua": "AptvPlayer-UA",
+   "epg": "https://github.tbap.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/epg/{name}.json",
+   "logo": "https://epg.112114.xyz/logo/{name}.png",
+   "timeout": 10
   },
   {
    "name": "sao0",
@@ -4704,11 +4674,13 @@
    "playerType": 1
   },
   {
-   "name": "NBA · tvbox-live",
+   "name": "我的直播(自建·周更)",
    "type": 0,
-   "timeZone": "Asia/Shanghai",
-   "playerType": 2,
-   "url": "https://281049519.github.io/tvbox-live-config/nba.txt"
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "logo": "https://live.fanmingming.com/tv/{name}.png"
   },
   {
    "name": "牛播一",
@@ -4723,24 +4695,24 @@
    "logo": "https://live.fanmingming.com/tv/{name}.png"
   },
   {
+   "name": "央视卫视(zbds)",
+   "type": 0,
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/andywe0921-ops/iptvzbds2/main/%E7%9B%B4%E6%92%AD%E6%BA%901_zbds%E5%A4%AE%E8%A7%86%E5%8D%AB%E8%A7%86.m3u"
+  },
+  {
+   "name": "直播大全(suxuang)",
+   "type": 0,
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/andywe0921-ops/iptvsuxuang/main/%E7%9B%B4%E6%92%AD%E6%BA%902_suxuang%E5%A4%A7%E5%85%A8.m3u"
+  },
+  {
+   "name": "自动更新(guovin)",
+   "type": 0,
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/andywe0921-ops/iptvauto/main/%E7%9B%B4%E6%92%AD%E6%BA%903_guovin%E8%87%AA%E5%8A%A8.m3u"
+  },
+  {
    "name": "家庭直播",
    "type": 0,
    "url": "https://larry-biu.github.io/tvbox-config/live/live.txt"
-  },
-  {
-   "name": "天上人间",
-   "type": 0,
-   "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/fl/live.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "https://diyp20.112114.xyz/",
-   "logo": "https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658"
-  },
-  {
-   "name": "hsck",
-   "type": 0,
-   "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/fuxkjd/hsck/main/dist/all.m3u",
-   "ua": "okhttp/3.15"
   },
   {
    "name": "广播",
@@ -4753,13 +4725,13 @@
   },
   {
    "name": "mlzlzj（直连）",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/mlzlzj/TV/main/output/result.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/mlzlzj/TV/main/output/result.m3u",
    "type": 0,
    "epg": ""
   },
   {
    "name": "Guovin（直连）",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
    "type": 0,
    "epg": ""
   },
@@ -4771,7 +4743,7 @@
   },
   {
    "name": "suxuang（直连）",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
   },
@@ -4794,310 +4766,9 @@
    "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
   },
   {
-   "name": "自建直播源",
-   "url": "http://192.168.1.194:8099/live.m3u",
-   "type": 0
-  },
-  {
-   "name": "央视卫视·💕分享者直播3 (2624台)",
-   "type": 0,
-   "url": "http://lisha521.dynv6.net.fh4u.org/tv.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·线路4 (1619台)",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·薄荷直播 (1288台)",
-   "type": 0,
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/bhmb.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·zbefine源 (1286台)",
-   "type": 0,
-   "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·直播大全(suxuang) (1273台)",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/andywe0921-ops/iptvsuxuang/main/%E7%9B%B4%E6%92%AD%E6%BA%902_suxuang%E5%A4%A7%E5%85%A8.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·直播｜91电视（自动签名） (538台)",
-   "type": 0,
-   "url": "https://cfg.m2027.icu/live91.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·自动更新(guovin) (473台)",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/andywe0921-ops/iptvauto/main/%E7%9B%B4%E6%92%AD%E6%BA%903_guovin%E8%87%AA%E5%8A%A8.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·直播｜1080P+高清（实测） (420台)",
-   "type": 0,
-   "url": "https://cfg.m2027.icu/live1080.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·IPTV4 (335台)",
-   "type": 0,
-   "url": "https://gh-proxy.org/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·niuber (264台)",
-   "type": 0,
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niuber/iptv-api/refs/heads/master/output/iptv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "咪咕直播·移动咪咕 (124台)",
-   "type": 0,
-   "url": "https://gh-proxy.org/https://github.com/jia070310/lemonTV/blob/main/iptv-fe.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "咪咕直播·咪咕TV直播 (123台)",
-   "type": 0,
-   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·Kimentanm (120台)",
-   "type": 0,
-   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·💕分享者直播4 (106台)",
-   "type": 0,
-   "url": "http://lisha521.dynv6.net.fh4u.org/iptv.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·范明明 (82台)",
-   "type": 0,
-   "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·Summer-TV同款直播(iptv-api每日更新) (41台)",
-   "type": 0,
-   "url": "https://gh.sixyin.com/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·有效期27年7月 (20台)",
-   "type": 0,
-   "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "央视卫视·🏀CCTV5·IPv4直连(NBA) (1台)",
-   "type": 0,
-   "url": "https://cf.ddngo.space/cctv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "境外频道·LIVEfl (2066台)",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zeee-u/lzh06/main/fl.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "境外频道 (1872台)",
-   "type": 0,
-   "url": "https://epg.pw/test_channels.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "境外频道·LIVE2 (373台)",
-   "type": 0,
-   "url": "https://gh-proxy.org/raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "境外频道·LIVE_fan (140台)",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwb521/live/main/tv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "境外频道·台湾台 (61台)",
-   "type": 0,
-   "url": "https://epg.pw/test_channels_taiwan.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "境外频道·🍿土耳其TV直播 (57台)",
-   "type": 0,
-   "url": "https://445569.pages.dev/https://raw.githubusercontent.com/nigelhayes11/temp/refs/heads/main/MAN%20NORMAL%20TV%202025.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "B站直播 (1352台)",
-   "type": 0,
-   "url": "https://file.icve.com.cn/file_doc/220/1003/370FAE41BD301F89BA1FCD6FDB8D5BD6.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "虎牙直播·虎牙一起看 (1257台)",
-   "type": 0,
-   "url": "https://file.icve.com.cn/file_doc/946/41/ECB0A5FBED1D8C4D4E049E95DB9F756F.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "斗鱼直播·☁云霄斗鱼直播 (1200台)",
-   "type": 0,
-   "url": "https://douyu.445569.xyz/live.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "游戏直播·🍿哔哩TV直播 (1016台)",
-   "type": 0,
-   "url": "https://445569.pages.dev/https://raw.githubusercontent.com/pan8664716/MultiLive/main/output/bilibili_live.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "斗鱼直播·斗鱼一起看 (949台)",
-   "type": 0,
-   "url": "https://file.icve.com.cn/file_doc/254/346/3FB56B2C49DF92B3252352FBE5CD00F1.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "YY直播·YY轮播 (594台)",
-   "type": 0,
-   "url": "https://file.icve.com.cn/file_doc/178/700/2C9AF1F98DBC1523826C0CD4DA8D8947.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "游戏直播·☁云霄抖音直播 (214台)",
-   "type": 0,
-   "url": "https://douyin.445569.xyz/live.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "综合直播·超清测试 (3542台)",
-   "type": 0,
-   "url": "https://gh-proxy.com/raw.githubusercontent.com/fuleishu/ceshi/refs/heads/main/aptv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "影视轮播·央视卫视(zbds) (445台)",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/andywe0921-ops/iptvzbds2/main/%E7%9B%B4%E6%92%AD%E6%BA%901_zbds%E5%A4%AE%E8%A7%86%E5%8D%AB%E8%A7%86.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "综合直播 (222台)",
-   "type": 0,
-   "url": "http://193.123.86.190:14888/TV/iptv.php",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "全球直播 (11346台)",
-   "type": 0,
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/%E5%85%A8%E7%90%83%E7%9B%B4%E6%92%AD.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "♒TV123 (3015台)",
-   "type": 0,
-   "url": "http://tv123.vvvv.ee/tv.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
-   "name": "🫘抖音直播(实时热门) (15台)",
-   "type": 0,
-   "url": "https://cf.ddngo.space/dylive.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.8.1",
-   "timeout": 20
-  },
-  {
    "name": "中文直播",
    "type": 0,
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
    "group": "all",
    "epg": ""
   },
@@ -5117,27 +4788,27 @@
   },
   {
    "name": "IPTV默认",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
    "ua": "okhttp/3.15"
   },
   {
    "name": "IPTV_IPv4",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
    "ua": "okhttp/3.15"
   },
   {
    "name": "IPTV_IPv6",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
    "ua": "okhttp/3.15"
   },
   {
    "name": "myIPTV_IPv4",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
    "ua": "okhttp/3.15"
   },
   {
    "name": "myIPTV_IPv6",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
    "ua": "okhttp/3.15"
   },
   {
@@ -5157,7 +4828,7 @@
   },
   {
    "name": "范明明IPv6",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
    "ua": "okhttp/3.15"
   },
   {
@@ -5167,7 +4838,7 @@
   },
   {
    "name": "YueChan直播",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
    "ua": "okhttp/3.15"
   },
   {
@@ -5177,7 +4848,7 @@
   },
   {
    "name": "BigBigGrandG",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
    "ua": "okhttp/3.15"
   },
   {
@@ -5217,7 +4888,7 @@
   },
   {
    "name": "Free-TV全球",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
    "ua": "okhttp/3.15"
   },
   {
@@ -5230,113 +4901,58 @@
    "logo": ""
   },
   {
-   "name": "STTV主源 ZB",
-   "url": "https://sttottv.ccwu.cc/ZB.TXT",
+   "name": "自建直播(92频道)",
    "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+   "playerType": 2,
+   "ua": "AptvPlayer-UA",
+   "epg": "https://cdn.jsdelivr.net/gh/TAO-2026-beep/iptv-hub@main/epg/{name}.json",
+   "logo": "https://epg.112114.xyz/logo/{name}.png",
    "timeout": 10
   },
   {
-   "name": "央视精选·cctv",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Hululu007/live-sources/main/cctv.m3u",
+   "name": "⚡ 精选极速直播 (中英日韩+FAST·已测速)",
    "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/live_plus.txt",
    "playerType": 1,
-   "timeout": 10
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "logo": "https://live.fanmingming.com/tv/{name}.png"
   },
   {
-   "name": "央卫港台·mit",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
+   "name": "📡 原版全量直播 (保留4800+)",
    "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/live.txt",
    "playerType": 1,
-   "timeout": 10
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "logo": "https://live.fanmingming.com/tv/{name}.png"
   },
   {
-   "name": "央卫·clun",
-   "url": "https://clun.top/lib/iptv.m3u",
+   "name": "⚡ 精选直播 (jsDelivr CDN备用)",
    "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "url": "https://cdn.jsdelivr.net/gh/Trimmy7/tv-config@main/live_plus.txt",
    "playerType": 1,
-   "timeout": 10
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "logo": "https://live.fanmingming.com/tv/{name}.png"
   },
   {
-   "name": "卫视精选·weishi",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Hululu007/live-sources/main/weishi.m3u",
+   "name": "📡 原版全量直播 (jsDelivr CDN备用)",
    "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "url": "https://cdn.jsdelivr.net/gh/Trimmy7/tv-config@main/live.txt",
    "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "直播全量·live",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Hululu007/live-sources/main/live.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "全量备份·bestfan",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "央卫·all_merged",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "港台优选·gangtai",
-   "url": "https://github.boringhex.top/https://raw.githubusercontent.com/Hululu007/live-sources/main/gangtai.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "直播备份·peterh",
-   "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "轮播·剧集",
-   "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "轮播·抖音",
-   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
-  },
-  {
-   "name": "轮播·B站",
-   "url": "https://sub.ottiptv.cc/bililive.m3u",
-   "type": 0,
-   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-   "playerType": 1,
-   "timeout": 10
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+   "logo": "https://live.fanmingming.com/tv/{name}.png"
   },
   {
    "name": "央视一套",
    "url": "http://live.example.com/cctv1.m3u8",
    "group": "央视"
+  },
+  {
+   "name": "自建直播源",
+   "type": 0,
+   "url": "https://YOUR-DOMAIN.com/tvbox/live.m3u",
+   "playerType": 1,
+   "enabled": false
   },
   {
    "name": "央视一套（重复）",
@@ -6936,6 +6552,48 @@
    "url": "https://www.1717yun.com/beiyongjiexi/?url="
   },
   {
+   "name": "LTRX",
+   "type": 1,
+   "url": "https://svip.spchat.top/api/?type=ys&key=bKemW41JnxmQb4l67h&url=",
+   "ext": {
+    "flag": [
+     "rx"
+    ]
+   }
+  },
+  {
+   "name": "⑦秒播",
+   "type": 1,
+   "url": "https://app.okmedcos.com/4k/?url="
+  },
+  {
+   "name": "王牌",
+   "type": 1,
+   "url": "https://za.kuanjv.com/?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "mgtv",
+     "芒果",
+     "搜狐",
+     "sohu",
+     "letv",
+     "乐视",
+     "bilibili",
+     "哔哩哔哩",
+     "哔哩",
+     "xigua",
+     "西瓜"
+    ]
+   }
+  },
+  {
    "name": "码上解析8",
    "type": 1,
    "url": "http://www.jzmhtt.com/zdy/vip/?url="
@@ -6994,48 +6652,6 @@
    "name": "奧斯卡資源",
    "type": 0,
    "url": "https://aosikazyplayurl.com/?url="
-  },
-  {
-   "name": "LTRX",
-   "type": 1,
-   "url": "https://svip.spchat.top/api/?type=ys&key=bKemW41JnxmQb4l67h&url=",
-   "ext": {
-    "flag": [
-     "rx"
-    ]
-   }
-  },
-  {
-   "name": "⑦秒播",
-   "type": 1,
-   "url": "https://app.okmedcos.com/4k/?url="
-  },
-  {
-   "name": "王牌",
-   "type": 1,
-   "url": "https://za.kuanjv.com/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "搜狐",
-     "sohu",
-     "letv",
-     "乐视",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩",
-     "xigua",
-     "西瓜"
-    ]
-   }
   },
   {
    "name": "GGTV2",
@@ -7183,33 +6799,6 @@
    }
   },
   {
-   "name": "江湖",
-   "type": 1,
-   "url": "https://api.jhdyw.vip/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "iqiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "letv",
-     "乐视",
-     "pptv",
-     "PPTV",
-     "sohu",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩"
-    ]
-   }
-  },
-  {
    "name": "巧记",
    "type": 1,
    "url": "https://www.qiaoji8.com/tvbox/json1.php?url=",
@@ -7278,6 +6867,161 @@
      "leduo"
     ]
    }
+  },
+  {
+   "name": "11号解析",
+   "type": 0,
+   "url": "https://api.qianqi.net/vip/?url="
+  },
+  {
+   "name": "星辰云解析2",
+   "type": 1,
+   "url": "https://json.key521.cn/api/?key=df27d9ca9ec97e22c47f8565a50aa6f5&url="
+  },
+  {
+   "name": "AG",
+   "type": 0,
+   "url": "https://www.codjx.com/?url="
+  },
+  {
+   "name": "盒",
+   "type": 0,
+   "url": " https://tljiaqing.nde.tw/m3u8/?url="
+  },
+  {
+   "name": "💝分享者解析0",
+   "type": 1,
+   "url": "http://8.134.205.252:39466/ceshi/qianyi.php?key=rkd&url="
+  },
+  {
+   "name": "💝分享者解析7",
+   "type": 1,
+   "url": "http://jiexi.fc8001.top/QdmDeQSTpxSyDwgn.php?url="
+  },
+  {
+   "name": "💝分享者解析8",
+   "type": 1,
+   "url": "http://zq0143yimmi.xian.zxtongshuo.cn/qq.php?url="
+  },
+  {
+   "name": "💖分享者2",
+   "type": 1,
+   "url": "https://stray.serv00.net/s3.php?url=",
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.145 Safari/537.36"
+   }
+  },
+  {
+   "name": "💖分享者3",
+   "type": 1,
+   "url": "https://stray.serv00.net/s4.php?url=",
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0"
+   }
+  },
+  {
+   "name": "💖分享者4",
+   "type": 1,
+   "url": "https://stray.serv00.net/s5.php?url=",
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.145 Safari/537.36"
+   }
+  },
+  {
+   "name": "jx165",
+   "type": 1,
+   "url": "https://ltjx.kuaixiao.vip/home/api?type=ys&uid=506916&key=dlmpwBHIKLMPQRVW23&url=",
+   "ext": {
+    "flag": [
+     "ltnb"
+    ]
+   }
+  },
+  {
+   "name": "Json聚合2",
+   "type": 3,
+   "url": "http:///Demo"
+  },
+  {
+   "name": "Web聚合2",
+   "type": 3,
+   "url": "http:///Web"
+  },
+  {
+   "name": "Web聚合3",
+   "type": 3,
+   "url": "https://ghproxy.monkeyray.net/raw.githubusercontent.com/yoursmile66/TVBox/main/Web"
+  },
+  {
+   "name": "Json聚合3",
+   "type": 3,
+   "url": "https://ghproxy.monkeyray.net/raw.githubusercontent.com/yoursmile66/TVBox/main/Demo"
+  },
+  {
+   "name": "影视2",
+   "type": 3,
+   "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/影视"
+  },
+  {
+   "name": "Web聚合4",
+   "type": 3,
+   "url": "http://xhztv.top/Web"
+  },
+  {
+   "name": "Json聚合4",
+   "type": 3,
+   "url": "http://xhztv.top/Demo"
+  },
+  {
+   "name": "推荐22",
+   "url": "http://115.231.220.36:8801/jx/tvbox/zyy.php?url=",
+   "type": 1,
+   "ext": {
+    "flag": [
+     "youku",
+     "qq",
+     "qiyi",
+     "bilibili",
+     "mgtv",
+     "pptv",
+     "xigua",
+     "xiguatv",
+     "mytv",
+     "dsj",
+     "FYNB",
+     "NBY",
+     "BTJSON"
+    ],
+    "header": {
+     "User-Agent": "Dalvik/2.1.0"
+    }
+   }
+  },
+  {
+   "name": "DJ专线",
+   "url": "http://jx.voooe.cn/api/?key=aa70f97f8c109a3c6937ea27a98da6e0&url=",
+   "flag": [
+    "duanju"
+   ],
+   "header": {
+    "User-Agent": "Dalvik/2.1.0"
+   },
+   "type": 1
+  },
+  {
+   "name": "盘古2",
+   "type": 4,
+   "url": "https://www.pangujiexi.com/jiexi/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.57"
+    }
+   }
+  },
+  {
+   "name": "盘古3",
+   "type": 0,
+   "url": "http://www.pangujiexi.cc/jiexi.php?url="
   },
   {
    "name": "阳途",
@@ -7390,22 +7134,6 @@
    }
   },
   {
-   "name": "解析23",
-   "type": 0,
-   "url": "https://www.pangujiexi.cc/jiexi.php?url="
-  },
-  {
-   "name": "DJ专线",
-   "url": "http://jx.voooe.cn/api/?key=aa70f97f8c109a3c6937ea27a98da6e0&url=",
-   "flag": [
-    "duanju"
-   ],
-   "header": {
-    "User-Agent": "Dalvik/2.1.0"
-   },
-   "type": 1
-  },
-  {
    "name": "BLWH",
    "type": 1,
    "url": "https://coffee.1ljx.com:32000/api/?key=36d3e7f8-f971-44a7-9063-5db4f218491d&url=",
@@ -7491,6 +7219,18 @@
    }
   },
   {
+   "name": "自建解析",
+   "type": 1,
+   "url": "https://YOUR-DOMAIN.com/tvbox/parse?url=",
+   "flag": [
+    "qq",
+    "youku",
+    "iqiyi",
+    "mgtv"
+   ],
+   "enabled": false
+  },
+  {
    "name": "官方",
    "type": 1,
    "url": "https://google.com/api/?url="
@@ -7525,8 +7265,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-14-b1",
- "updated_at": "2026-12-14T16:32:57+08:00",
+ "version": "2026-12-14-b2",
+ "updated_at": "2026-12-14T18:20:29+08:00",
  "sites": [
   {
    "key": "Cat_聚合短剧",
@@ -7703,7 +7443,7 @@
     "分类": "抖音短剧$20#快手短剧$21#视频号短剧$22#热播短剧$23",
     "分类链接": "http://www.duanjutv.cc/vodtype/{cateId}-{catePg}.html;;m"
    },
-   "jar": "https://github.boringhex.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧",
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -8131,7 +7871,7 @@
     "分类url": "http://vip.zhuiying.cyou/index.php/vod/show/id/{cateId}/page/{catePg}/are/{are}/by/{by}/class/{class}/lang/{lang}/year/{year}.html",
     "分类": "電影$2#剧集$1#綜藝$3#動漫$4#短剧$20#體育$21"
    },
-   "jar": "https://github.boringhex.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧",
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -9008,7 +8748,7 @@
     "搜索url": "https://www.duanjuxia.cn/index.php/vod/search.html?wd={wd}",
     "分类url": "https://www.duanjuxia.cn/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/year/{year}/page/{catePg}.html"
    },
-   "jar": "https://github.boringhex.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧",
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -9244,21 +8984,6 @@
    "_type": "短剧"
   },
   {
-   "key": "围观短剧",
-   "name": "🏖️围观丨短剧爽看",
-   "type": 3,
-   "api": "csp_ShortWeiguan",
-   "genre": "shortdrama",
-   "jar": "https://raw.gitcode.com/2501_90909032/oooo/blobs/090afa22836ca90a8ae421e3e03a0a51a57bcbbc/261213.jar;md5;a0b99680ae145dbe99f36f428eed708a",
-   "group": "短剧",
-   "_health": "healthy",
-   "_checked_at": "2026-10-02 12:15:33",
-   "_latency_ms": 1184,
-   "_level": "C5",
-   "_source": null,
-   "_type": "短剧"
-  },
-  {
    "key": "米兔影视",
    "name": "🐰米兔┃影视",
    "type": 3,
@@ -9286,36 +9011,6 @@
    "_checked_at": "2026-10-02 12:15:33",
    "_latency_ms": 409,
    "_level": "C1",
-   "_source": null,
-   "_type": "短剧"
-  },
-  {
-   "key": "七猫短剧",
-   "name": "🐱七猫丨短剧爽看",
-   "type": 3,
-   "api": "csp_ShortQimao",
-   "genre": "shortdrama",
-   "jar": "https://raw.gitcode.com/2501_90909032/oooo/blobs/090afa22836ca90a8ae421e3e03a0a51a57bcbbc/261213.jar;md5;a0b99680ae145dbe99f36f428eed708a",
-   "group": "短剧",
-   "_health": "healthy",
-   "_checked_at": "2026-10-02 12:15:33",
-   "_latency_ms": 1988,
-   "_level": "C5",
-   "_source": null,
-   "_type": "短剧"
-  },
-  {
-   "key": "好看短剧",
-   "name": "💞好看丨短剧爽看",
-   "type": 3,
-   "api": "csp_ShortHaokan",
-   "genre": "shortdrama",
-   "jar": "https://raw.gitcode.com/2501_90909032/oooo/blobs/090afa22836ca90a8ae421e3e03a0a51a57bcbbc/261213.jar;md5;a0b99680ae145dbe99f36f428eed708a",
-   "group": "短剧",
-   "_health": "healthy",
-   "_checked_at": "2026-10-02 12:15:33",
-   "_latency_ms": 31435,
-   "_level": "C5",
    "_source": null,
    "_type": "短剧"
   },

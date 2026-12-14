@@ -59,12 +59,19 @@
  },
  "ccsh-iptv": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/live.m3u",
+    "sha256": "8a02ebccc0955869ee4f8712271b310b70ade1997729105d9491fe50ab895b85"
+   }
+  ],
+  "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "live.m3u",
-  "sha256": "8a02ebccc0955869ee4f8712271b310b70ade1997729105d9491fe50ab895b85",
-  "size": 1241472,
+  "sha256": "89408f1ed0497ad7b7c6b8d564c417463dc5c3810499252a0d4371957d5fbb5d",
+  "size": 1280955,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/ccsh/iptv/main/live.m3u"
  },
@@ -113,14 +120,19 @@
     "date": "2026-12-14",
     "path": "history/2026-12-14/cnTV_AutoUpdate.m3u8",
     "sha256": "0cfffd6bf9adb1a6d89696eb142a859d95f908d4e0d93fa36e3b73d24670899e"
+   },
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/cnTV_AutoUpdate.m3u8",
+    "sha256": "eb9064700c4e123dabf983b509f7b581fe6c5d1440caaeecd69b957afca0221e"
    }
   ],
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "cnTV_AutoUpdate.m3u8",
-  "sha256": "eb9064700c4e123dabf983b509f7b581fe6c5d1440caaeecd69b957afca0221e",
-  "size": 16440,
+  "sha256": "f6cfc061bcd08ac45e35d46cf298ec8c4c3eebb0c93b2a066f0db255929c11d5",
+  "size": 15788,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8"
  },
@@ -254,14 +266,19 @@
     "date": "2026-12-14",
     "path": "history/2026-12-14/iptv4.m3u",
     "sha256": "f3d41ec7fd7bc00d1c9960ceb623c1497ac51ed362fbc01e2eda2354fc894912"
+   },
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/iptv4.m3u",
+    "sha256": "3551c337ae9edb615ed6435cb22e7fd2a15739c0d0caee1d38ddb8eff44b39dd"
    }
   ],
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "iptv4.m3u",
-  "sha256": "3551c337ae9edb615ed6435cb22e7fd2a15739c0d0caee1d38ddb8eff44b39dd",
-  "size": 80136,
+  "sha256": "c45b16e94fc74a6b5efd9107a75e15d9b94761e375a61393d2e5701fd5b47af8",
+  "size": 77839,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
  },
