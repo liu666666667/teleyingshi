@@ -9,17 +9,38 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "小肥羊的点播台",
-   "detail": "命中[点击]",
-   "file": "tvbox.json",
-   "key": "sbe0af2"
-  },
-  {
-   "kind": "ad_removed",
    "raw": "🎬金鹰点播",
    "detail": "命中[点击]",
    "file": "tvbox.json",
    "key": "jinyingzy.com"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点338c",
+   "detail": "命中[点击]",
+   "file": "tvbox.json",
+   "key": "43HG"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点0f2e（需翻墙）",
+   "detail": "命中[点击]",
+   "file": "tvbox.json",
+   "key": "pocket_f0ca5356c3d6e280"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "360点播",
+   "detail": "命中[点击]",
+   "file": "tvbox.json",
+   "key": "s13"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点034c",
+   "detail": "命中[点击]",
+   "file": "tvbox.json",
+   "key": "62秒播"
   },
   {
    "kind": "ad_removed",
@@ -62,6 +83,13 @@
    "detail": "命中[福利]",
    "file": "tvbox.json",
    "key": "✨高清福利社✨"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "初忆┃高清点播",
+   "detail": "命中[点击]",
+   "file": "tvbox.json",
+   "key": "cy_hqdianbo"
   },
   {
    "kind": "ad_removed",
@@ -205,6 +233,20 @@
   },
   {
    "kind": "ad_removed",
+   "raw": "免费看",
+   "detail": "命中[免费看]",
+   "file": "tvbox.json",
+   "key": "免费看"
+  },
+  {
+   "kind": "empty_name",
+   "raw": "免费看",
+   "detail": "纯空白/纯符号，用 key 替代",
+   "file": "tvbox.json",
+   "key": "免费看"
+  },
+  {
+   "kind": "ad_removed",
    "raw": "磁力熊[js]|索引",
    "detail": "命中[磁力]",
    "file": "tvbox.json",
@@ -212,7 +254,7 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "[影]木偶4K网盘",
+   "raw": "[影]木偶4K网盘 · 12-07",
    "detail": "命中[网盘]",
    "file": "tvbox.json",
    "key": "py_313"
@@ -370,13 +412,6 @@
    "detail": "命中[网盘]",
    "file": "tvbox.json",
    "key": "csp_Netfixtv2"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]移动4k网盘",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_4k_1a9cfd9e"
   },
   {
    "kind": "ad_removed",
@@ -987,62 +1022,6 @@
    "key": "Market"
   },
   {
-   "kind": "ad_removed",
-   "raw": "[网盘]二小免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_cbdd2e37"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]多多免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_8f8816f0"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]快映免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_bcf2efdf"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]木偶免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_82e88824"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]欧歌免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_a887c5f3"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]玩偶免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_175b1ad5"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]花卷免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_68a9ef26"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]虎斑免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "py_src_4468fadd"
-  },
-  {
    "file": "tvbox.json",
    "key": "小纸条_cli",
    "kind": "type_out_of_range",
@@ -1214,6 +1193,12 @@
   },
   {
    "file": "tvbox.json",
+   "key": "T4-xingzhige",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "tvbox.json",
    "key": "旺旺PHP",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -1245,12 +1230,6 @@
    "detail": "命中[网盘]",
    "file": "tvbox.json",
    "key": "盘Ta"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "360資源資源",
-   "kind": "type_out_of_range",
-   "detail": "type='cms' 越界，修正为 3"
   },
   {
    "file": "tvbox.json",
@@ -1298,27 +1277,6 @@
    "key": "py_149"
   },
   {
-   "kind": "ad_removed",
-   "raw": "[影视]6v磁力电影",
-   "detail": "命中[磁力]",
-   "file": "tvbox.json",
-   "key": "py_6v_96d32386"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]耐看点播",
-   "detail": "命中[点击]",
-   "file": "tvbox.json",
-   "key": "py_src_626eed9e"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]高清点播",
-   "detail": "命中[点击]",
-   "file": "tvbox.json",
-   "key": "py_src_d098c3c9"
-  },
-  {
    "file": "tvbox.json",
    "key": "js集合",
    "kind": "type_out_of_range",
@@ -1360,6 +1318,18 @@
    "detail": "命中[公众号]",
    "file": "tvbox.json",
    "key": "腾.py"
+  },
+  {
+   "file": "tvbox.json",
+   "key": "spider_2097848347502055424",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "tvbox.json",
+   "key": "spider_2097848346373787648",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
   },
   {
    "file": "tvbox.json",
@@ -1571,12 +1541,6 @@
   {
    "file": "tvbox.json",
    "key": "123-3",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "Qile优视频",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -1918,6 +1882,12 @@
   },
   {
    "file": "tvbox.json",
+   "key": "优视频",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "tvbox.json",
    "key": "其他清单播放",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -1948,31 +1918,7 @@
   },
   {
    "file": "tvbox.json",
-   "key": "嗷呜剧爸爸",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "嗷呜小苹果",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "嗷呜爱瓜TV",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
    "key": "py_官方采集789",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "影探",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -1985,12 +1931,6 @@
   {
    "file": "tvbox.json",
    "key": "影视清单播放",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "恰逢永乐",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -2016,12 +1956,6 @@
   {
    "file": "tvbox.json",
    "key": "py_新韩剧网",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
-   "key": "月佬瓜子影视",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -2232,12 +2166,6 @@
   },
   {
    "file": "tvbox.json",
-   "key": "Telegram @uTVBox_Bot 获取专属订阅链接",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "tvbox.json",
    "key": "vv003",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -2326,17 +2254,38 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "小肥羊的点播台",
-   "detail": "命中[点击]",
-   "file": "vod.json",
-   "key": "sbe0af2"
-  },
-  {
-   "kind": "ad_removed",
    "raw": "🎬金鹰点播",
    "detail": "命中[点击]",
    "file": "vod.json",
    "key": "jinyingzy.com"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点338c",
+   "detail": "命中[点击]",
+   "file": "vod.json",
+   "key": "43HG"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点0f2e（需翻墙）",
+   "detail": "命中[点击]",
+   "file": "vod.json",
+   "key": "pocket_f0ca5356c3d6e280"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "360点播",
+   "detail": "命中[点击]",
+   "file": "vod.json",
+   "key": "s13"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点034c",
+   "detail": "命中[点击]",
+   "file": "vod.json",
+   "key": "62秒播"
   },
   {
    "kind": "ad_removed",
@@ -2379,6 +2328,13 @@
    "detail": "命中[福利]",
    "file": "vod.json",
    "key": "✨高清福利社✨"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "初忆┃高清点播",
+   "detail": "命中[点击]",
+   "file": "vod.json",
+   "key": "cy_hqdianbo"
   },
   {
    "kind": "ad_removed",
@@ -2522,6 +2478,20 @@
   },
   {
    "kind": "ad_removed",
+   "raw": "免费看",
+   "detail": "命中[免费看]",
+   "file": "vod.json",
+   "key": "免费看"
+  },
+  {
+   "kind": "empty_name",
+   "raw": "免费看",
+   "detail": "纯空白/纯符号，用 key 替代",
+   "file": "vod.json",
+   "key": "免费看"
+  },
+  {
+   "kind": "ad_removed",
    "raw": "磁力熊[js]|索引",
    "detail": "命中[磁力]",
    "file": "vod.json",
@@ -2529,7 +2499,7 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "[影]木偶4K网盘",
+   "raw": "[影]木偶4K网盘 · 12-07",
    "detail": "命中[网盘]",
    "file": "vod.json",
    "key": "py_313"
@@ -2687,13 +2657,6 @@
    "detail": "命中[网盘]",
    "file": "vod.json",
    "key": "csp_Netfixtv2"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]移动4k网盘",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_4k_1a9cfd9e"
   },
   {
    "kind": "ad_removed",
@@ -3304,62 +3267,6 @@
    "key": "Market"
   },
   {
-   "kind": "ad_removed",
-   "raw": "[网盘]二小免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_cbdd2e37"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]多多免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_8f8816f0"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]快映免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_bcf2efdf"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]木偶免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_82e88824"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]欧歌免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_a887c5f3"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]玩偶免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_175b1ad5"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]花卷免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_68a9ef26"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]虎斑免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "py_src_4468fadd"
-  },
-  {
    "file": "vod.json",
    "key": "小纸条_cli",
    "kind": "type_out_of_range",
@@ -3531,6 +3438,12 @@
   },
   {
    "file": "vod.json",
+   "key": "T4-xingzhige",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "vod.json",
    "key": "旺旺PHP",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -3562,12 +3475,6 @@
    "detail": "命中[网盘]",
    "file": "vod.json",
    "key": "盘Ta"
-  },
-  {
-   "file": "vod.json",
-   "key": "360資源資源",
-   "kind": "type_out_of_range",
-   "detail": "type='cms' 越界，修正为 3"
   },
   {
    "file": "vod.json",
@@ -3615,27 +3522,6 @@
    "key": "py_149"
   },
   {
-   "kind": "ad_removed",
-   "raw": "[影视]6v磁力电影",
-   "detail": "命中[磁力]",
-   "file": "vod.json",
-   "key": "py_6v_96d32386"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]耐看点播",
-   "detail": "命中[点击]",
-   "file": "vod.json",
-   "key": "py_src_626eed9e"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]高清点播",
-   "detail": "命中[点击]",
-   "file": "vod.json",
-   "key": "py_src_d098c3c9"
-  },
-  {
    "file": "vod.json",
    "key": "js集合",
    "kind": "type_out_of_range",
@@ -3677,6 +3563,18 @@
    "detail": "命中[公众号]",
    "file": "vod.json",
    "key": "腾.py"
+  },
+  {
+   "file": "vod.json",
+   "key": "spider_2097848347502055424",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "vod.json",
+   "key": "spider_2097848346373787648",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
   },
   {
    "file": "vod.json",
@@ -3888,12 +3786,6 @@
   {
    "file": "vod.json",
    "key": "123-3",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
-   "key": "Qile优视频",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -4235,6 +4127,12 @@
   },
   {
    "file": "vod.json",
+   "key": "优视频",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "vod.json",
    "key": "其他清单播放",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -4265,31 +4163,7 @@
   },
   {
    "file": "vod.json",
-   "key": "嗷呜剧爸爸",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
-   "key": "嗷呜小苹果",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
-   "key": "嗷呜爱瓜TV",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
    "key": "py_官方采集789",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
-   "key": "影探",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -4302,12 +4176,6 @@
   {
    "file": "vod.json",
    "key": "影视清单播放",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
-   "key": "恰逢永乐",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -4333,12 +4201,6 @@
   {
    "file": "vod.json",
    "key": "py_新韩剧网",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
-   "key": "月佬瓜子影视",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -4549,12 +4411,6 @@
   },
   {
    "file": "vod.json",
-   "key": "Telegram @uTVBox_Bot 获取专属订阅链接",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "vod.json",
    "key": "vv003",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -4736,6 +4592,12 @@
   },
   {
    "file": "short.json",
+   "key": "T4-xingzhige",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "short.json",
    "key": "旺旺PHP",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -4777,10 +4639,31 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "小肥羊的点播台",
+   "raw": "360点播",
    "detail": "命中[点击]",
    "file": "stores/cms.json",
-   "key": "sbe0af2"
+   "key": "s13"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点0f2e（需翻墙）",
+   "detail": "命中[点击]",
+   "file": "stores/cms.json",
+   "key": "pocket_f0ca5356c3d6e280"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点338c",
+   "detail": "命中[点击]",
+   "file": "stores/cms.json",
+   "key": "43HG"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "站点034c",
+   "detail": "命中[点击]",
+   "file": "stores/cms.json",
+   "key": "62秒播"
   },
   {
    "kind": "ad_removed",
@@ -4791,7 +4674,7 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "[影]木偶4K网盘",
+   "raw": "[影]木偶4K网盘 · 12-07",
    "detail": "命中[网盘]",
    "file": "stores/pan.json",
    "key": "py_313"
@@ -4907,13 +4790,6 @@
    "detail": "命中[网盘]",
    "file": "stores/pan.json",
    "key": "csp_Netfixtv2"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]移动4k网盘",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_4k_1a9cfd9e"
   },
   {
    "kind": "ad_removed",
@@ -5500,62 +5376,6 @@
    "key": "Market"
   },
   {
-   "kind": "ad_removed",
-   "raw": "[网盘]二小免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_cbdd2e37"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]多多免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_8f8816f0"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]快映免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_bcf2efdf"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]木偶免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_82e88824"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]欧歌免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_a887c5f3"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]玩偶免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_175b1ad5"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]花卷免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_68a9ef26"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[网盘]虎斑免登录夸克",
-   "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "py_src_4468fadd"
-  },
-  {
    "file": "stores/pan.json",
    "key": "123推送",
    "kind": "type_out_of_range",
@@ -5628,6 +5448,13 @@
    "detail": "命中[福利]",
    "file": "stores/csp.json",
    "key": "✨高清福利社✨"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "初忆┃高清点播",
+   "detail": "命中[点击]",
+   "file": "stores/csp.json",
+   "key": "cy_hqdianbo"
   },
   {
    "kind": "ad_removed",
@@ -5742,6 +5569,20 @@
    "key": "drpy_js_4KHDR[磁]"
   },
   {
+   "kind": "ad_removed",
+   "raw": "免费看",
+   "detail": "命中[免费看]",
+   "file": "stores/csp.json",
+   "key": "免费看"
+  },
+  {
+   "kind": "empty_name",
+   "raw": "免费看",
+   "detail": "纯空白/纯符号，用 key 替代",
+   "file": "stores/csp.json",
+   "key": "免费看"
+  },
+  {
    "file": "stores/csp.json",
    "key": "wogg_4k",
    "kind": "type_out_of_range",
@@ -5828,12 +5669,6 @@
   },
   {
    "file": "stores/csp.json",
-   "key": "360資源資源",
-   "kind": "type_out_of_range",
-   "detail": "type='cms' 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
    "key": "T4a",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -5878,27 +5713,6 @@
    "key": "py_149"
   },
   {
-   "kind": "ad_removed",
-   "raw": "[影视]6v磁力电影",
-   "detail": "命中[磁力]",
-   "file": "stores/csp.json",
-   "key": "py_6v_96d32386"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]耐看点播",
-   "detail": "命中[点击]",
-   "file": "stores/csp.json",
-   "key": "py_src_626eed9e"
-  },
-  {
-   "kind": "ad_removed",
-   "raw": "[影视]高清点播",
-   "detail": "命中[点击]",
-   "file": "stores/csp.json",
-   "key": "py_src_d098c3c9"
-  },
-  {
    "file": "stores/csp.json",
    "key": "js集合",
    "kind": "type_out_of_range",
@@ -5940,6 +5754,18 @@
    "detail": "命中[公众号]",
    "file": "stores/csp.json",
    "key": "腾.py"
+  },
+  {
+   "file": "stores/csp.json",
+   "key": "spider_2097848347502055424",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "stores/csp.json",
+   "key": "spider_2097848346373787648",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
   },
   {
    "file": "stores/csp.json",
@@ -6151,12 +5977,6 @@
   {
    "file": "stores/csp.json",
    "key": "123-3",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
-   "key": "Qile优视频",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -6498,6 +6318,12 @@
   },
   {
    "file": "stores/csp.json",
+   "key": "优视频",
+   "kind": "type_out_of_range",
+   "detail": "type=4 越界，修正为 3"
+  },
+  {
+   "file": "stores/csp.json",
    "key": "其他清单播放",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
@@ -6528,31 +6354,7 @@
   },
   {
    "file": "stores/csp.json",
-   "key": "嗷呜剧爸爸",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
-   "key": "嗷呜小苹果",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
-   "key": "嗷呜爱瓜TV",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
    "key": "py_官方采集789",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
-   "key": "影探",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -6565,12 +6367,6 @@
   {
    "file": "stores/csp.json",
    "key": "影视清单播放",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
-   "key": "恰逢永乐",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -6596,12 +6392,6 @@
   {
    "file": "stores/csp.json",
    "key": "py_新韩剧网",
-   "kind": "type_out_of_range",
-   "detail": "type=4 越界，修正为 3"
-  },
-  {
-   "file": "stores/csp.json",
-   "key": "月佬瓜子影视",
    "kind": "type_out_of_range",
    "detail": "type=4 越界，修正为 3"
   },
@@ -6832,5 +6622,5 @@
    "key": "drpy_js_超前点播"
   }
  ],
- "total": 1058
+ "total": 1026
 }

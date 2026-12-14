@@ -1,88 +1,88 @@
 {
- "generated_at": "2026-12-13T13:46:00",
+ "generated_at": "2026-12-14T09:03:52",
  "is_baseline": false,
  "vod": {
-  "total": 7825,
+  "total": 7907,
   "summary": {
    "healthy": 180,
    "degraded": 1506,
-   "unknown": 5708,
+   "unknown": 5790,
    "dead": 431
   },
   "new": [
    {
-    "key": "影探蓝光",
-    "name": "影探蓝光",
+    "key": "cms13_ikunzyapicom",
+    "name": "ikun",
     "health": "unknown"
    },
    {
-    "key": "白嫖弹幕",
-    "name": "弹幕｜白嫖",
+    "key": "cms06_zuidazyme",
+    "name": "最大资源",
     "health": "unknown"
    },
    {
-    "key": "酷云七七",
-    "name": "酷云七七",
+    "key": "pocket_1083a4da6ad60b4b",
+    "name": "红牛采集",
     "health": "unknown"
    },
    {
-    "key": "酷看影视",
-    "name": "酷看影视",
+    "key": "量子3",
+    "name": "量子",
     "health": "unknown"
    },
    {
-    "key": "秒播短剧",
-    "name": "秒播短剧",
+    "key": "xoxowin86cisyap",
+    "name": "影视资源站·直连",
     "health": "unknown"
    },
    {
-    "key": "py_AnyShortZN_73c81cdf",
-    "name": "[短剧]AnyShort@ZN版",
+    "key": "pocket_dc452b5aa0ce8f3b",
+    "name": "⚡ 非凡秒播 [587ms]",
     "health": "unknown"
    },
    {
-    "key": "py_src_a6ce0628",
-    "name": "[短剧]红果弹窗登录版",
+    "key": "xifanys",
+    "name": "稀饭影视 XIFANYS·转码",
     "health": "unknown"
    },
    {
-    "key": "py_src_d2dcfdac",
-    "name": "[短剧]红果短剧播放重构版",
+    "key": "pocket_05eb93ecfd5c1f57",
+    "name": "金鹰采集",
     "health": "unknown"
    },
    {
-    "key": "py_52_67a36cd4",
-    "name": "[影视]52影院",
+    "key": "jiaheyy",
+    "name": "影视综合站·直连",
     "health": "unknown"
    },
    {
-    "key": "py_miguo_7f451d5f",
-    "name": "[影视]miguo",
+    "key": "taohua",
+    "name": "桃花┃采集",
     "health": "unknown"
    },
    {
-    "key": "py_pomo_27c9c69e",
-    "name": "[影视]pomo",
+    "key": "ffzyapi",
+    "name": "非凡资源网·直连",
     "health": "unknown"
    },
    {
-    "key": "py_ptt_bee723ce",
-    "name": "[影视]ptt个人镜像站",
+    "key": "mujiziyuan00",
+    "name": "母鸡资源站·转码",
     "health": "unknown"
    },
    {
-    "key": "py_pyanime_e78902d2",
-    "name": "[影视]py anime",
+    "key": "rytvapi",
+    "name": "如意资源网·转码",
     "health": "unknown"
    },
    {
-    "key": "py_src_6e85d3e4",
-    "name": "[影视]一起看",
+    "key": "yhzy",
+    "name": "樱花资源·转码",
     "health": "unknown"
    },
    {
-    "key": "py_src_e5c7acc7",
-    "name": "[影视]动漫共和国",
+    "key": "SuiYuan",
+    "name": "🍂┆随缘┆4K",
     "health": "unknown"
    }
   ],
@@ -272,101 +272,101 @@
    }
   ],
   "counts": {
-   "new": 21,
+   "new": 34,
    "gone": 0,
    "down": 73,
    "recovered": 21
   }
  },
  "live": {
-  "total": 1345,
+  "total": 1375,
   "summary": {
-   "degraded": 530,
-   "healthy": 366,
-   "unknown": 408,
-   "dead": 41
+   "degraded": 538,
+   "healthy": 387,
+   "unknown": 410,
+   "dead": 40
   },
   "counts": {
-   "new": 15,
+   "new": 30,
    "gone": 0,
    "down": 0,
-   "recovered": 0
+   "recovered": 1
   },
   "new": [
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
     "name": "🍬电信🍬",
     "health": "healthy"
    },
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/mytv2026/ysc-config/main/pkg/live_core.m3u",
-    "name": "直播｜央卫视（实测可用）",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/mytv2026/ysc-config/main/pkg/live_all.m3u",
+    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/live_all.m3u",
     "name": "直播｜全频道（备用）",
     "health": "healthy"
    },
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
-    "name": "央视卫视",
-    "health": "degraded"
-   },
-   {
-    "key": "https://iptv.zsdc.eu.org/udpxy/192.168.1.1:4022",
-    "name": "成都电信IPTV",
+    "key": "https://cfg.m2027.icu/live/yonsm.m3u",
+    "name": "直播｜吉视/CGTN（备用）",
     "health": "healthy"
    },
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
-    "name": "大吉直播",
+    "key": "https://cfg.m2027.icu/live/xfytw.m3u",
+    "name": "直播｜港澳台全量（576条）",
     "health": "healthy"
    },
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/live/all_channels.m3u",
-    "name": "直播合集（港台·央视·卫视·其他）",
+    "key": "https://cfg.m2027.icu/live/xfy.m3u",
+    "name": "直播｜港澳台精选（新锋云）",
     "health": "healthy"
    },
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
-    "name": "Summer-TV同款直播(iptv-api每日更新)",
+    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/zeee-u/lzh06/main/fl.m3u",
+    "name": "境外频道·LIVEfl (2066台)",
     "health": "healthy"
    },
    {
-    "key": "./广东IPTV组播.txt",
-    "name": "广东IPTV",
-    "health": "unknown"
-   },
-   {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/xuy132/m3u-epg-validator/main/output/ipv4/result.m3u",
-    "name": "聚合全部",
+    "key": "https://file.icve.com.cn/file_doc/220/1003/370FAE41BD301F89BA1FCD6FDB8D5BD6.m3u",
+    "name": "B站直播 (1352台)",
     "health": "healthy"
    },
    {
-    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
+    "key": "https://file.icve.com.cn/file_doc/946/41/ECB0A5FBED1D8C4D4E049E95DB9F756F.m3u",
+    "name": "虎牙直播·虎牙一起看 (1257台)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://file.icve.com.cn/file_doc/254/346/3FB56B2C49DF92B3252352FBE5CD00F1.m3u",
+    "name": "斗鱼直播·斗鱼一起看 (949台)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
     "name": "中文直播",
     "health": "healthy"
    },
    {
-    "key": "https://iptv-org.github.io/iptv/countries/it.m3u",
-    "name": "意大利台",
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+    "name": "IPTV_IPv6",
     "health": "healthy"
    },
    {
-    "key": "https://iptv-org.github.io/iptv/regions/eur.m3u",
-    "name": "欧洲综合",
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "name": "myIPTV_IPv4",
     "health": "healthy"
    },
    {
-    "key": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/list.txt",
-    "name": "央卫•移动源",
-    "health": "degraded"
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+    "name": "myIPTV_IPv6",
+    "health": "healthy"
    },
    {
-    "key": "https://gcore.jsdelivr.net/gh/dxawi/0@main/tvlive.txt",
-    "name": "央卫•阿里源",
-    "health": "degraded"
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+    "name": "范明明IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://github.boringhex.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+    "name": "YueChan直播",
+    "health": "healthy"
    }
   ],
   "down": []

@@ -10,36 +10,33 @@
    "group": "综合-采集站"
   },
   {
-   "key": "cms_hong_hgyx_vip",
+   "key": "43HG",
    "name": "720P②",
-   "api": "https://hong.hgyx.vip/api.php/provide/vod",
    "type": 1,
+   "api": "https://hong.hgyx.vip/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 23608,
+   "filterable": 0,
    "group": "综合-采集站"
   },
   {
-   "key": "agg_52",
+   "key": "api_apibdzy_com",
    "name": "720P③",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
+   "rating": 4.3,
    "group": "综合-采集站"
   },
   {
-   "key": "k0010",
+   "key": "cms02_apiyyzytvvip",
    "name": "720P④",
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
    "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "level": "B-slow",
-   "ms": 13321,
+   "timeout": 15,
    "group": "综合-采集站"
   }
  ],

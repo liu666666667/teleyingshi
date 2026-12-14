@@ -1,19 +1,26 @@
 {
  "3377-iptv": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/result~561542.m3u",
+    "sha256": "b3adb1520afb9aa55a5bc5fcae3ec8b71be9e511184c3b427a1f79510c7cf367"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "result~561542.m3u",
-  "sha256": "b3adb1520afb9aa55a5bc5fcae3ec8b71be9e511184c3b427a1f79510c7cf367",
-  "size": 565612,
+  "sha256": "bf1d0e5ecfc6483b007f0b6daef59f6610423220b5cf6628f57761b140b308d8",
+  "size": 566179,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/3377/IPTV/master/output/result.m3u"
  },
  "bestfan-status": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "cn_all_status.m3u8",
   "sha256": "67f747c3f8aed2b525e70c6f2166bf8c6fd650b20a59c0123e314db223ce9131",
@@ -23,19 +30,26 @@
  },
  "bruce0422-iptv": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/result~fe20db.m3u",
+    "sha256": "c7ed483d9552e2c3ed6751425a561167ce4d0cd7869e8afcd6df7ccedf5ce071"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "result~fe20db.m3u",
-  "sha256": "c7ed483d9552e2c3ed6751425a561167ce4d0cd7869e8afcd6df7ccedf5ce071",
-  "size": 827378,
+  "sha256": "f2fad13699303ee83114801b408f58165e7cc084043b4b8a01bbaa4332399774",
+  "size": 828140,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/Bruce0422/iptv-api/master/output/result.m3u"
  },
  "burningc4-iptv": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "TV-IPV4.m3u",
   "sha256": "6a888a9258bdaab6ad49bc2ebdf21804d7493f927aaec9d2306f2f540cddb14d",
@@ -46,7 +60,7 @@
  "ccsh-iptv": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "live.m3u",
   "sha256": "8a02ebccc0955869ee4f8712271b310b70ade1997729105d9491fe50ab895b85",
@@ -57,7 +71,7 @@
  "fanmingming-index": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "index.m3u",
   "sha256": "76cf22fd7d77bd23067d28f3713d4e8b4c044ae679877cdf73743f7934b281b4",
@@ -68,7 +82,7 @@
  "guovin-gd-ipv4": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "result.m3u",
   "sha256": "7b6f299f36c3a45312ccc24140905994eeeed8d2b756ab43a4f70c8e68cc7535",
@@ -79,7 +93,7 @@
  "guovin-release": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "result~21425c.m3u",
   "sha256": "30e78fb068be293ae94ac311ed477bb4014dbc74f7043c3781e9556c83a19c99",
@@ -94,21 +108,26 @@
     "date": "2026-12-13",
     "path": "history/2026-12-13/cnTV_AutoUpdate.m3u8",
     "sha256": "3d963d4b6cd336924902a1b969fbc133205f3a77f2c09c997e474a604980eb47"
+   },
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/cnTV_AutoUpdate.m3u8",
+    "sha256": "0cfffd6bf9adb1a6d89696eb142a859d95f908d4e0d93fa36e3b73d24670899e"
    }
   ],
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "cnTV_AutoUpdate.m3u8",
-  "sha256": "0cfffd6bf9adb1a6d89696eb142a859d95f908d4e0d93fa36e3b73d24670899e",
-  "size": 15805,
+  "sha256": "eb9064700c4e123dabf983b509f7b581fe6c5d1440caaeecd69b957afca0221e",
+  "size": 16440,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8"
  },
  "ibert-fmml": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "fmml_itv.txt",
   "sha256": "ff2ecd34f25edbf14d068409f09cc41d91559970716197e65797194ddbfefea4",
@@ -119,7 +138,7 @@
  "ibert-ycl": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "ycl_iptv.m3u",
   "sha256": "51ad8d1054704d90121742e9eea57d2dc0e7d685e4052b3bf0efa7e474e6bf5a",
@@ -129,23 +148,37 @@
  },
  "itcoffe-itv": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/Internet_iTV.m3u",
+    "sha256": "78e76919ede451a331146d608eb13854fc5882a6c2148acdc281253100d07be1"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "Internet_iTV.m3u",
-  "sha256": "78e76919ede451a331146d608eb13854fc5882a6c2148acdc281253100d07be1",
-  "size": 170113,
+  "sha256": "7ad5c89c6015f0bea5df1af243984db2ee06c22b21aaf9f37bb6155418ca3957",
+  "size": 163313,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/iTCoffe/Collect-iTV/main/Internet_iTV.m3u"
  },
  "juntv-main": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/result~66f033.m3u",
+    "sha256": "8d8e0b8dd017c9c8a854ec9a52b88dc78a3ca0449b0d8c3f54344ad0e46badf5"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "result~66f033.m3u",
-  "sha256": "8d8e0b8dd017c9c8a854ec9a52b88dc78a3ca0449b0d8c3f54344ad0e46badf5",
-  "size": 352215,
+  "sha256": "70503f3866b70f2142bb99143a0f8de397f6a806ad1188b229cb48d39e3f6ceb",
+  "size": 370302,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/alantang1977/JunTV/main/output/result.m3u"
  },
@@ -159,7 +192,7 @@
    }
   ],
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "bbxx365_lite.m3u",
   "sha256": "9cf90c225cc243ccecc1eca05cb844d87c8830acf2dbf187cd057ba4a4e0a5c3",
@@ -169,12 +202,19 @@
  },
  "kshao123-tv": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/result~f5849a.m3u",
+    "sha256": "3eed33a3310e8261e8d92fc623e71a38bcc17dfb0aee095ba99bdabf7f93a0aa"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "result~f5849a.m3u",
-  "sha256": "3eed33a3310e8261e8d92fc623e71a38bcc17dfb0aee095ba99bdabf7f93a0aa",
-  "size": 674339,
+  "sha256": "abc92db792ce8cc24893f45621be2af9d100f9847c4ab410355aff0785da36be",
+  "size": 684855,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/Kshao123/TV/master/output/result.m3u"
  },
@@ -188,7 +228,7 @@
    }
   ],
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "cn.m3u",
   "sha256": "fff00626544cf025ae7c8d1bf452a447731631d06cbbea691aad1d807aa63a84",
@@ -199,7 +239,7 @@
  "svefnz-iptvn": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "IPTV.m3u",
   "sha256": "bbccdf6e33523a13c44f15e8c6fe27451d5151b6366bbdf6b3a7b741a106083d",
@@ -209,19 +249,26 @@
  },
  "vbskycn-iptv4": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/iptv4.m3u",
+    "sha256": "f3d41ec7fd7bc00d1c9960ceb623c1497ac51ed362fbc01e2eda2354fc894912"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "iptv4.m3u",
-  "sha256": "f3d41ec7fd7bc00d1c9960ceb623c1497ac51ed362fbc01e2eda2354fc894912",
-  "size": 78428,
+  "sha256": "3551c337ae9edb615ed6435cb22e7fd2a15739c0d0caee1d38ddb8eff44b39dd",
+  "size": 80136,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
  },
  "xisohi-china-iptv": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "live~1eb3ca.txt",
   "sha256": "50021af4b2fb4070579dd8a9ff6263c3e2dcf66f852da1599e25e4519f84be75",
@@ -232,7 +279,7 @@
  "yang-gather": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "Gather.m3u",
   "sha256": "f945658ede25eef57fd74d6377fb5d29ffae9959f7781420e595c9d2651490f5",
@@ -243,7 +290,7 @@
  "yoursmile66-tvbox": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "live.txt",
   "sha256": "642a23605a7a442228a5c1c4d8124a293c67c5ea442cdd892eb8737344c60f49",
@@ -254,7 +301,7 @@
  "yuechan-iptv": {
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "IPTV~fede91.m3u",
   "sha256": "0d381407e060dcbb374dd3dea84920dde0e058c8c1a1f5d057a17590e82a4579",
@@ -264,12 +311,19 @@
  },
  "zhi35-iptv": {
   "first_seen": "2026-12-13",
-  "last_changed": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/iptv~b926f5.m3u",
+    "sha256": "b51a41423384661de14b5da2c6d555a286e39347f57f5baf55e77d2ffbc9248c"
+   }
+  ],
+  "last_changed": "2026-12-14",
+  "last_checked": "2026-12-14",
   "ledger": null,
   "path": "iptv~b926f5.m3u",
-  "sha256": "b51a41423384661de14b5da2c6d555a286e39347f57f5baf55e77d2ffbc9248c",
-  "size": 83044,
+  "sha256": "3a1fa822c44c2cc9ddb3e4d575f3cce7f46629ee7dacd1f1c2cff80e7cc3715a",
+  "size": 84331,
   "status": "ok",
   "url": "https://live.zhi35.com/iptv.m3u"
  }
