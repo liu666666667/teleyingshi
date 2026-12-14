@@ -1,26 +1,29 @@
 {
- "checked_at": "2026-12-14 19:08:38",
+ "checked_at": "2026-12-14 20:22:46",
  "sampled": 3,
- "healthy": 0,
- "verdict": "dead",
+ "healthy": 3,
+ "verdict": "healthy",
  "sites": {
-  "csp_Aidi": {
-   "name": "爱迪(爬虫)",
-   "api": "csp_Aidi",
-   "ok": null,
-   "reason": "non-http-api"
+  "csp_xml_索尼资源": {
+   "name": "索尼资源",
+   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "ok": true,
+   "ms": 398,
+   "status": 200
   },
-  "csp_Enlienli": {
-   "name": "嗯哩嗯哩(爬虫)",
-   "api": "csp_Enlienli",
-   "ok": null,
-   "reason": "non-http-api"
+  "taiee96": {
+   "name": "极速 · 零一",
+   "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+   "ok": true,
+   "ms": 326,
+   "status": 200
   },
-  "csp_N0ys": {
-   "name": "90影视(爬虫)",
-   "api": "csp_N0ys",
-   "ok": null,
-   "reason": "non-http-api"
+  "cms_subo": {
+   "name": "速播 · 资源",
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "ok": true,
+   "ms": 951,
+   "status": 200
   }
  }
 }
