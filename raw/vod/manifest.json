@@ -5487,6 +5487,8 @@
   "url": "https://raw.githubusercontent.com/liu673cn/TVBox_warehouse/main/%E6%95%99%E8%82%B2/api.json"
  },
  "auto/193-36s": {
+  "deleted_at": "2026-12-14",
+  "deleted_reason": "HTTPError: HTTP Error 404: Not Found",
   "first_seen": "2026-12-14",
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -5494,7 +5496,7 @@
   "path": "adult~bd873b.json",
   "sha256": "318897d5a8be018442b386e6a31241d05239f6d1d78ccec60fa12c7e8cec68a3",
   "size": 9562,
-  "status": "ok",
+  "status": "deleted_upstream",
   "url": "https://raw.githubusercontent.com/xisohi/VodSpider/main/json/adult.json"
  },
  "auto/194-15s": {
@@ -6173,6 +6175,8 @@
   "url": "https://raw.githubusercontent.com/alantang1977/cluntop/main/js/aa.json"
  },
  "auto/204-32s": {
+  "deleted_at": "2026-12-14",
+  "deleted_reason": "HTTPError: HTTP Error 404: Not Found",
   "first_seen": "2026-12-14",
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -6180,7 +6184,7 @@
   "path": "config~a818d0.json",
   "sha256": "5c6f4cff6dc8b48027922a18932b24edec3b50c00f585f434ef8d61f3b07b58e",
   "size": 10081,
-  "status": "ok",
+  "status": "deleted_upstream",
   "url": "https://raw.githubusercontent.com/xisohi/VodSpider/main/json/config.json"
  },
  "auto/205-12s": {
@@ -9427,12 +9431,19 @@
  },
  "auto/256-109s": {
   "first_seen": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/danyuan_online~71e6d9.json",
+    "sha256": "9a945c25d8fbd7d20628424b59bf133aa465aeea33fdaf6976b0dbea07db1f08"
+   }
+  ],
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "danyuan_online~71e6d9.json",
-  "sha256": "9a945c25d8fbd7d20628424b59bf133aa465aeea33fdaf6976b0dbea07db1f08",
-  "size": 30248,
+  "sha256": "b79bccc2227f760054be827c4aae4d0790021bb06815f62dcd48eaa4310c3740",
+  "size": 28375,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/tian881020/tvbox-config/main/danyuan_online.json"
  },
@@ -11494,12 +11505,19 @@
  },
  "auto/295-22s": {
   "first_seen": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/tvbox~72bfb8.json",
+    "sha256": "77469e26b7b3e2ed920dcf1bb9b57464711dceaa071376612c135bc597dbec73"
+   }
+  ],
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "tvbox~72bfb8.json",
-  "sha256": "77469e26b7b3e2ed920dcf1bb9b57464711dceaa071376612c135bc597dbec73",
-  "size": 15753,
+  "sha256": "eae6bd29f7a53f002e6aac6c5bf861ebb7601fdc5114a68da164a40e4e3bd54c",
+  "size": 34372,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/tvbox.json"
  },
@@ -13405,14 +13423,19 @@
     "date": "2026-12-14",
     "path": "history/2026-12-14/doubao~b6a318.json",
     "sha256": "61710d87345eba20e94ed05b3ae67fbf6bd9130fb78229bd5ff8a33bb0577e6a"
+   },
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/doubao~b6a318.json",
+    "sha256": "b41c44d4608e518b60bfb355d662f892f14f5131a496c0ff75c1e31edb94a1c5"
    }
   ],
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "doubao~b6a318.json",
-  "sha256": "b41c44d4608e518b60bfb355d662f892f14f5131a496c0ff75c1e31edb94a1c5",
-  "size": 40748,
+  "sha256": "fa5cbb7303e699393d99b26ff8daabc3a518e117eb82ccc8e3d7d1363da37014",
+  "size": 40422,
   "status": "ok",
   "url": "https://raw.githubusercontent.com/mytv2026/ysc-config/main/doubao.json"
  },
@@ -16301,12 +16324,19 @@
  },
  "auto/96-99s": {
   "first_seen": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "path": "history/2026-12-14/fish~26ddb7.json",
+    "sha256": "80be3114958b6a4c82b789c8a800feb5f540226754eade41467f211eb623fda4"
+   }
+  ],
   "last_changed": "2026-12-14",
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "fish~26ddb7.json",
-  "sha256": "80be3114958b6a4c82b789c8a800feb5f540226754eade41467f211eb623fda4",
-  "size": 33648,
+  "sha256": "d32de23eeaf55c51782317a3d1dd52edd6d1a37c991227ddde7370f015ab2a50",
+  "size": 33391,
   "status": "ok",
   "url": "https://6800.kstore.vip/fish.json"
  },
@@ -17224,7 +17254,7 @@
   "last_checked": "2026-12-14",
   "ledger": null,
   "path": "%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-  "sha256": "4a2700829943be11ecca87c061265229d857b44552d409c33f7c97df124a38bd",
+  "sha256": "e7420b34ab4ca9dc77c97ab09c3500ddd21ec2a6d35442188aba2e9502acc6bb",
   "size": 105808,
   "status": "ok",
   "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95"

@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-14 20:19:26 +08:00",
+ "generated_at": "2026-12-14 20:58:27 +08:00",
  "summary": {
-  "interfaces_total": 494,
-  "interfaces_usable": 347,
-  "interfaces_full": 314,
-  "interfaces_partial": 24,
-  "interfaces_dead": 113,
-  "sites_total": 9509,
-  "sites_kept": 7636,
-  "sites_short": 306,
-  "sites_adult": 1129,
-  "sites_tested": 599,
-  "sites_tested_pass": 405,
-  "sites_removed": 595,
-  "sites_untested": 8910,
-  "sites_secondary_dedup": 1650,
-  "mirrors_skipped": 8,
+  "interfaces_total": 555,
+  "interfaces_usable": 391,
+  "interfaces_full": 353,
+  "interfaces_partial": 28,
+  "interfaces_dead": 130,
+  "sites_total": 10368,
+  "sites_kept": 8472,
+  "sites_short": 331,
+  "sites_adult": 1043,
+  "sites_tested": 705,
+  "sites_tested_pass": 414,
+  "sites_removed": 703,
+  "sites_untested": 9663,
+  "sites_secondary_dedup": 1674,
+  "mirrors_skipped": 9,
   "adult_gate_sweep": {
    "note": "P0-2 红线对齐（2026-09-26）：写主产物前按门禁口径终扫，站点/直播命中重定向 adult.json，解析/顶层字符串命中剔除；词表事实源=state/vocab/categories.json（单一维护）",
    "sites_redirected": 194,
    "lives_redirected": 68,
    "parses_dropped": 1
   },
-  "lives": 747,
-  "parses": 170,
-  "deps_total": 5905,
-  "deps_collected": 2799,
-  "deps_rewritten": 3303,
-  "deps_localized_candidates": 612,
-  "deps_localized_ok": 64,
-  "deps_localized_rewritten": 236,
-  "deps_localized_kept": 1182,
-  "deps_api_endpoints_untouched": 1618
+  "lives": 774,
+  "parses": 197,
+  "deps_total": 6540,
+  "deps_collected": 3306,
+  "deps_rewritten": 3656,
+  "deps_localized_candidates": 665,
+  "deps_localized_ok": 65,
+  "deps_localized_rewritten": 237,
+  "deps_localized_kept": 1476,
+  "deps_api_endpoints_untouched": 1644
  },
  "upstreams_health": {
   "note": "checks.json 的摘要镜像；disabled=连续不达标自动停用，blacklisted=手动黑名单",
@@ -43,11 +43,11 @@
   "total": 417,
   "ok": 370,
   "degraded": 1,
-  "dead": 1,
+  "dead": 6,
   "disabled": 18,
   "blacklisted": 18,
   "disabled_now": [],
-  "snapshot_files": 373,
+  "snapshot_files": 428,
   "snapshot_pruned": []
  },
  "spider": {
@@ -57,28 +57,28 @@
  },
  "site_verdicts": {
   "note": "O3 站点验活历史记忆；连续 3 轮失败剔除，通过自动复位回捞",
-  "tracked": 3696,
-  "removed": 1123
+  "tracked": 3691,
+  "removed": 1124
  },
  "site_speed": {
   "note": "check_ms = 取到有效配置内容的完整耗时（DNS+建连+正文读取），已并入 sites_probe.json 供 rank_sites 排序；adult.json 同源块内也按此升序",
-  "measured": 405,
-  "p50_ms": 491,
+  "measured": 414,
+  "p50_ms": 471,
   "probe_file": "probe/sites_probe.json"
  },
  "runtime": {
   "gh_mirrors": [
-   "https://gh-proxy.com/",
-   "https://v6.gh-proxy.org/",
-   "https://github.mayx.eu.org/",
+   "https://gh.sixyin.com/",
    "https://github.boringhex.top/",
-   "https://gh.acmsz.top/",
-   "https://github.tbap.top/",
-   "https://ghproxy.felicity.land/",
    "https://git.820828.xyz/",
    "https://gh.dpik.top/",
-   "https://gh.sixyin.com/",
+   "https://github.mayx.eu.org/",
+   "https://ghproxy.felicity.land/",
+   "https://github.tbap.top/",
    "https://fastgit.cc/",
+   "https://v6.gh-proxy.org/",
+   "https://gh-proxy.com/",
+   "https://gh.acmsz.top/",
    "https://githubproxy.cc/",
    "https://github.cnxiaobai.com/"
   ],
@@ -299,7 +299,7 @@
    {
     "dropped_key": "wex_WexHanXiaoQuan",
     "kept_key": "WexHanXiaoQuan",
-    "dropped_origin": "auto/33-219s",
+    "dropped_origin": "auto/38-219s",
     "kept_origin": "wex/newwex"
    },
    {
@@ -378,12 +378,12 @@
     "dropped_key": "下饭",
     "kept_key": "wex_下饭",
     "dropped_origin": "wex/newwex",
-    "kept_origin": "auto/33-219s"
+    "kept_origin": "auto/38-219s"
    },
    {
     "dropped_key": "AppV7_大师兄",
     "kept_key": "AppV7 | 大师兄",
-    "dropped_origin": "auto/181-30s",
+    "dropped_origin": "auto/208-30s",
     "kept_origin": "wex/newwex"
    }
   ]
@@ -400,270 +400,37 @@
    "wex/newwex",
    "itcoffe-itv",
    "hujingguang-cntv",
-   "auto/18-336s",
-   "auto/19-298s",
-   "auto/20-298s",
-   "auto/21-298s",
-   "auto/22-298s",
-   "auto/23-298s",
-   "auto/24-298s",
-   "auto/25-298s",
-   "auto/26-298s",
-   "auto/27-298s",
-   "auto/28-298s",
-   "auto/29-297s",
-   "auto/30-253s",
-   "auto/31-243s",
-   "auto/32-239s",
-   "auto/33-219s",
-   "auto/36-211s",
-   "auto/37-211s",
-   "auto/38-203s",
-   "auto/39-201s",
-   "auto/40-182s",
-   "auto/41-181s",
-   "auto/42-170s",
-   "auto/47-152s",
-   "auto/48-152s",
-   "auto/49-152s",
-   "auto/50-151s",
-   "auto/51-151s",
-   "auto/52-151s",
-   "auto/53-149s",
-   "auto/54-145s",
-   "auto/55-144s",
-   "auto/56-142s",
-   "auto/57-142s",
-   "auto/58-140s",
-   "auto/59-140s",
-   "auto/60-137s",
-   "auto/61-135s",
-   "auto/62-135s",
-   "auto/63-129s",
-   "auto/64-129s",
-   "auto/65-126s",
-   "auto/66-126s",
-   "auto/67-126s",
-   "auto/68-123s",
-   "auto/69-123s",
-   "auto/70-121s",
-   "auto/71-117s",
-   "auto/72-114s",
-   "auto/73-109s",
-   "auto/74-108s",
-   "auto/75-108s",
-   "auto/76-106s",
-   "auto/77-106s",
-   "auto/78-106s",
-   "auto/79-103s",
-   "auto/80-103s",
-   "auto/81-101s",
-   "auto/82-100s",
-   "auto/83-100s",
-   "auto/84-99s",
-   "auto/85-99s",
-   "auto/86-98s",
-   "auto/87-98s",
-   "auto/88-98s",
-   "auto/89-97s",
-   "auto/90-97s",
-   "auto/91-96s",
-   "auto/92-91s",
-   "auto/93-91s",
-   "auto/94-88s",
-   "auto/95-87s",
-   "auto/96-86s",
-   "auto/97-85s",
-   "auto/98-79s",
-   "auto/99-79s",
-   "auto/100-79s",
-   "auto/101-79s",
-   "auto/102-78s",
-   "auto/103-77s",
-   "auto/104-77s",
-   "auto/105-77s",
-   "auto/106-76s",
-   "auto/107-76s",
-   "auto/109-74s",
-   "auto/110-73s",
-   "auto/111-71s",
-   "auto/112-69s",
-   "auto/113-69s",
-   "auto/114-66s",
-   "auto/115-64s",
-   "auto/116-63s",
-   "auto/117-62s",
-   "auto/118-61s",
-   "auto/119-61s",
-   "auto/120-59s",
-   "auto/121-59s",
-   "auto/122-58s",
-   "auto/123-58s",
-   "auto/124-57s",
-   "auto/125-57s",
-   "auto/126-56s",
-   "auto/127-56s",
-   "auto/128-55s",
-   "auto/129-54s",
-   "auto/130-54s",
-   "auto/131-54s",
-   "auto/132-53s",
-   "auto/133-53s",
-   "auto/135-52s",
-   "auto/136-52s",
-   "auto/137-52s",
-   "auto/138-51s",
-   "auto/139-51s",
-   "auto/140-50s",
-   "auto/141-50s",
-   "auto/142-50s",
-   "auto/143-49s",
-   "auto/144-49s",
-   "auto/145-49s",
-   "auto/146-48s",
-   "auto/147-48s",
-   "auto/148-48s",
-   "auto/149-48s",
-   "auto/150-48s",
-   "auto/151-48s",
-   "auto/152-47s",
-   "auto/153-47s",
-   "auto/154-47s",
-   "auto/155-47s",
-   "auto/156-46s",
-   "auto/157-46s",
-   "auto/158-45s",
-   "auto/159-42s",
-   "auto/171-35s",
-   "auto/172-35s",
-   "auto/173-35s",
-   "auto/174-33s",
-   "auto/175-33s",
-   "auto/176-32s",
-   "auto/177-32s",
-   "auto/178-32s",
-   "auto/181-30s",
-   "auto/183-28s",
-   "auto/184-28s",
-   "auto/185-28s",
-   "auto/186-26s",
-   "auto/187-24s",
-   "auto/189-21s",
-   "auto/190-21s",
-   "auto/192-19s",
-   "auto/194-18s",
-   "auto/195-18s",
-   "auto/196-18s",
-   "auto/197-17s",
-   "auto/198-17s",
-   "auto/199-16s",
-   "auto/200-15s",
-   "auto/201-15s",
-   "auto/202-15s",
-   "auto/203-15s",
-   "auto/204-14s",
-   "auto/205-13s",
-   "auto/206-12s",
-   "auto/207-12s",
-   "auto/208-12s",
-   "auto/209-12s",
-   "auto/211-11s",
-   "auto/212-11s",
-   "auto/213-652s",
-   "auto/214-295s",
-   "auto/215-294s",
-   "auto/216-216s",
-   "auto/217-118s",
-   "auto/218-109s",
-   "auto/219-96s",
-   "auto/220-85s",
-   "auto/221-81s",
-   "auto/223-72s",
-   "auto/224-70s",
-   "auto/225-63s",
-   "auto/226-62s",
-   "auto/227-57s",
-   "auto/228-53s",
-   "auto/229-48s",
-   "auto/230-48s",
-   "auto/232-45s",
-   "auto/233-44s",
-   "auto/234-41s",
-   "auto/236-29s",
-   "auto/237-25s",
-   "auto/238-24s",
-   "auto/239-24s",
-   "auto/240-24s",
-   "auto/241-23s",
-   "auto/242-23s",
-   "auto/243-23s",
-   "auto/244-22s",
-   "auto/245-21s",
-   "auto/246-21s",
-   "auto/248-19s",
-   "auto/249-19s",
-   "auto/250-17s",
-   "auto/251-15s",
-   "auto/253-15s",
-   "auto/254-15s",
-   "auto/255-14s",
-   "auto/256-12s",
-   "auto/257-12s",
-   "auto/258-11s",
-   "auto/259-10s",
-   "auto/260-10s",
-   "auto/261-10s",
-   "auto/262-9s",
-   "auto/263-8s",
-   "auto/264-8s",
-   "auto/265-7s",
-   "auto/266-6s",
-   "auto/267-6s",
-   "auto/268-6s",
-   "auto/269-5s",
-   "auto/270-5s",
-   "auto/271-5s",
-   "auto/272-4s",
-   "auto/273-4s",
-   "auto/274-4s",
-   "auto/275-4s",
-   "auto/276-4s",
-   "auto/277-3s",
-   "auto/278-3s",
-   "auto/279-3s",
-   "auto/280-3s",
-   "auto/281-3s",
-   "auto/282-3s",
-   "auto/283-3s",
-   "auto/284-3s",
-   "auto/285-3s"
+   "auto/51-157s",
+   "auto/96-99s",
+   "auto/256-109s",
+   "auto/295-22s"
   ],
   "vod_deps": {
-   "total": 8166,
-   "ok": 8123,
-   "deleted_upstream": 43
+   "total": 7697,
+   "ok": 7653,
+   "deleted_upstream": 44
   },
   "vod_verify_active": true,
   "vod_dep_transitions": {
-   "new": 999,
-   "changed": 14,
-   "changed_recovered": 1,
+   "new": 547,
+   "changed": 16,
+   "changed_recovered": 0,
    "restored": 0,
-   "unchanged": 39,
-   "deleted_upstream_kept": 9
+   "unchanged": 34,
+   "deleted_upstream_kept": 11
   }
  },
  "adult_clean": {
   "note": "2026-09-23 adult.json 生成逻辑优化：多信号分类 + 解析池清洗 + 上游归类",
   "parses_clean_stats": {
-   "before": 793,
-   "after": 171,
-   "dropped_invalid": 37,
+   "before": 1119,
+   "after": 198,
+   "dropped_invalid": 150,
    "dropped_private": 10,
-   "dropped_duplicate": 385,
-   "dropped_unreachable": 190,
-   "probe_alive": 165,
-   "probe_dead": 190,
+   "dropped_duplicate": 489,
+   "dropped_unreachable": 272,
+   "probe_alive": 192,
+   "probe_dead": 272,
    "safety_valve_triggered": false,
    "do_probe": true
   },
@@ -678,29 +445,31 @@
    "auto/7-698s": 21,
    "auto/11-459s": 187,
    "auto/16-387s": 61,
-   "auto/37-211s": 2,
-   "auto/39-201s": 63,
-   "auto/60-137s": 4,
-   "auto/64-129s": 89,
-   "auto/65-126s": 1,
-   "auto/71-117s": 6,
-   "auto/75-108s": 4,
-   "auto/99-79s": 1,
-   "auto/110-73s": 1,
-   "auto/111-71s": 29,
-   "auto/149-48s": 5,
-   "auto/160-41s": 1,
-   "auto/196-18s": 5,
-   "auto/197-17s": 4,
-   "auto/211-11s": 1,
-   "auto/215-294s": 3,
-   "auto/217-118s": 1,
-   "auto/218-109s": 1,
-   "auto/220-85s": 50,
-   "auto/221-81s": 28,
-   "auto/228-53s": 1,
-   "auto/246-21s": 7,
-   "auto/253-15s": 4
+   "auto/44-201s": 63,
+   "auto/70-137s": 4,
+   "auto/74-129s": 89,
+   "auto/75-126s": 1,
+   "auto/80-122s": 1,
+   "auto/82-117s": 6,
+   "auto/87-108s": 4,
+   "auto/130-73s": 1,
+   "auto/131-71s": 29,
+   "auto/170-48s": 4,
+   "auto/180-41s": 1,
+   "auto/228-18s": 5,
+   "auto/229-17s": 4,
+   "auto/247-11s": 1,
+   "auto/249-424s": 1,
+   "auto/251-294s": 3,
+   "auto/254-118s": 1,
+   "auto/256-109s": 2,
+   "auto/259-85s": 50,
+   "auto/261-81s": 26,
+   "auto/270-53s": 1,
+   "auto/298-21s": 7,
+   "auto/307-15s": 4,
+   "auto/311-14s": 1,
+   "auto/317-10s": 1
   },
   "adult_breakdown_by_origin": {
    "auto/1-814s": 487,
@@ -714,34 +483,35 @@
    "auto/15-390s": 1,
    "auto/16-387s": 16,
    "auto/17-374s": 2,
-   "auto/196-18s": 1,
-   "auto/197-17s": 4,
-   "auto/215-294s": 4,
-   "auto/217-118s": 1,
-   "auto/218-109s": 10,
-   "auto/220-85s": 54,
-   "auto/221-81s": 19,
-   "auto/223-72s": 1,
-   "auto/226-62s": 1,
-   "auto/228-53s": 1,
-   "auto/253-15s": 4,
-   "auto/259-10s": 1,
-   "auto/261-10s": 2,
-   "auto/278-3s": 1,
-   "auto/36-211s": 1,
-   "auto/37-211s": 90,
-   "auto/38-203s": 1,
-   "auto/39-201s": 72,
-   "auto/40-182s": 1,
-   "auto/60-137s": 21,
-   "auto/65-126s": 1,
-   "auto/68-123s": 1,
-   "auto/7-698s": 61,
-   "auto/70-121s": 1,
-   "auto/71-117s": 2,
-   "auto/75-108s": 1,
-   "auto/93-91s": 1,
-   "auto/99-79s": 1,
+   "auto/170-48s": 4,
+   "auto/18-373s": 2,
+   "auto/215-24s": 1,
+   "auto/228-18s": 1,
+   "auto/229-17s": 4,
+   "auto/249-424s": 3,
+   "auto/251-294s": 4,
+   "auto/254-118s": 1,
+   "auto/256-109s": 12,
+   "auto/259-85s": 54,
+   "auto/261-81s": 17,
+   "auto/264-72s": 1,
+   "auto/268-62s": 1,
+   "auto/270-53s": 1,
+   "auto/307-15s": 4,
+   "auto/311-14s": 4,
+   "auto/318-10s": 1,
+   "auto/338-3s": 1,
+   "auto/41-211s": 1,
+   "auto/43-203s": 1,
+   "auto/44-201s": 72,
+   "auto/45-182s": 1,
+   "auto/7-698s": 60,
+   "auto/70-137s": 21,
+   "auto/75-126s": 1,
+   "auto/78-123s": 1,
+   "auto/81-121s": 1,
+   "auto/82-117s": 2,
+   "auto/87-108s": 1,
    "cluntop/fun": 18,
    "hajimi/kstore": 1,
    "jinying/wdjyys": 3,
@@ -755,19 +525,19 @@
  "lives_by_category": {
   "cctv": {
    "channels": 146,
-   "urls": 312,
+   "urls": 313,
    "input_urls": 3541,
    "speed_tested": true,
-   "slow_speed_urls": 194,
+   "slow_speed_urls": 195,
    "fallback_urls": 101
   },
   "weishi": {
    "channels": 114,
-   "urls": 223,
+   "urls": 225,
    "input_urls": 3621,
    "speed_tested": true,
-   "slow_speed_urls": 110,
-   "fallback_urls": 96
+   "slow_speed_urls": 108,
+   "fallback_urls": 99
   },
   "gangtai": {
    "channels": 71,
@@ -778,117 +548,117 @@
    "fallback_urls": 100
   },
   "other": {
-   "channels": 285,
-   "urls": 401,
+   "channels": 293,
+   "urls": 410,
    "input_urls": 10492,
    "speed_tested": true,
-   "slow_speed_urls": 294,
+   "slow_speed_urls": 303,
    "fallback_urls": 101
   }
  },
  "stores": {
   "note": "按接口类型拆分多仓：cms/app 按实测延迟升序；stores/duocang.json 为多仓入口（纯 urls 格式对齐社区标准，只含 CMS/蜘蛛两条代理线路）；子仓内部依赖引用一律本仓库路径（第三方静态依赖已落库 deps/localized/）",
   "counts": {
-   "cms": 290,
+   "cms": 299,
    "app": 21,
-   "pan": 224,
-   "csp": 3901
+   "pan": 233,
+   "csp": 4595
   },
-  "entry_mirror": "https://gh-proxy.com",
-  "speed_tested": 311,
-  "speed_ok": 297,
+  "entry_mirror": "https://gh.sixyin.com",
+  "speed_tested": 320,
+  "speed_ok": 303,
   "csp_searchable_filter": {
-   "total": 4228,
-   "kept": 3901,
-   "dropped": 327,
+   "total": 4942,
+   "kept": 4595,
+   "dropped": 347,
    "by_reason": {
-    "site.searchable=0": 310,
+    "site.searchable=0": 320,
     "ext文件缺失(死源)": 3,
     "js.searchable=0": 14
    }
   },
   "cms_speed_top10": [
    {
-    "name": "🎬金鹰点播",
-    "ms": 63
-   },
-   {
-    "name": "新浪 (api.xinlangapi.com 2)",
-    "ms": 108
-   },
-   {
-    "name": "🚀 U酷秒播 [171ms]",
-    "ms": 108
-   },
-   {
-    "name": "155",
-    "ms": 112
-   },
-   {
-    "name": "新浪资源(切)",
-    "ms": 116
-   },
-   {
-    "name": "优酷资源",
-    "ms": 119
-   },
-   {
-    "name": "U酷",
-    "ms": 120
-   },
-   {
     "name": "鲸鱼资源┃采集",
-    "ms": 122
-   },
-   {
-    "name": "虎牙采集",
-    "ms": 124
+    "ms": 65
    },
    {
     "name": "索尼资源",
-    "ms": 126
+    "ms": 75
+   },
+   {
+    "name": "🐉┃索尼┃高清·ok线路1",
+    "ms": 76
+   },
+   {
+    "name": "最大(切)",
+    "ms": 81
+   },
+   {
+    "name": "索尼(切)",
+    "ms": 96
+   },
+   {
+    "name": "最大资源",
+    "ms": 104
+   },
+   {
+    "name": "影视 • 索尼[直连]",
+    "ms": 107
+   },
+   {
+    "name": "色戒(18)",
+    "ms": 112
+   },
+   {
+    "name": "155",
+    "ms": 117
+   },
+   {
+    "name": "金鹰资源",
+    "ms": 119
    }
   ],
   "app_speed_top10": [
    {
     "name": "公开直播 · 中文",
-    "ms": 84
-   },
-   {
-    "name": "小乐｜星源",
-    "ms": 287
+    "ms": 76
    },
    {
     "name": "香奶 | 采集",
-    "ms": 313
-   },
-   {
-    "name": "淘片资源┃采集",
-    "ms": 372
-   },
-   {
-    "name": "湿妹 | 采集",
-    "ms": 460
-   },
-   {
-    "name": "taopianapi_com",
-    "ms": 618
-   },
-   {
-    "name": "红牛资源",
-    "ms": 640
-   },
-   {
-    "name": "新浪资源",
-    "ms": 707
-   },
-   {
-    "name": "CCTV",
-    "ms": 723
+    "ms": 302
    },
    {
     "name": "*美少女",
-    "ms": 753
+    "ms": 347
+   },
+   {
+    "name": "⚡ 淘片秒播 [461ms]",
+    "ms": 408
+   },
+   {
+    "name": "小乐｜星源",
+    "ms": 458
+   },
+   {
+    "name": "湿妹 | 采集",
+    "ms": 519
+   },
+   {
+    "name": "taopianapi_com",
+    "ms": 639
+   },
+   {
+    "name": "CCTV",
+    "ms": 750
+   },
+   {
+    "name": "淘片资源",
+    "ms": 857
+   },
+   {
+    "name": "红牛资源",
+    "ms": 949
    }
   ],
   "pan_sites": [
@@ -8936,7 +8706,7 @@
      "key": "my_少儿教育",
      "name": "🧒┆少儿┆教育",
      "missing": [
-      "deps/auto/33-219s/upload/4687120/2026-12-13/leave/772340665_2_1797169239845.jar;md5;886af355b675c7ee47db5336a90ad2f0"
+      "deps/auto/38-219s/upload/4687120/2026-12-13/leave/772340665_2_1797169239845.jar;md5;886af355b675c7ee47db5336a90ad2f0"
      ]
     },
     {
@@ -21652,80 +21422,80 @@
   "note": "产物 sha256 指纹（前 12 位）与字节数",
   "items": {
    "tvbox.json": {
-    "bytes": 1902953,
-    "sha256": "740a59069a73"
+    "bytes": 2169212,
+    "sha256": "25ad8b6210b0"
    },
    "vod.json": {
-    "bytes": 1749391,
-    "sha256": "8ed34f6b8cfc"
+    "bytes": 2005886,
+    "sha256": "a8da8f1ea4f9"
    },
    "live.json": {
     "bytes": 264,
     "sha256": "49a00f02c006"
    },
    "short.json": {
-    "bytes": 211864,
-    "sha256": "45746ea0703e"
+    "bytes": 225232,
+    "sha256": "fbaa24a02ecc"
    },
    "adult.json": {
-    "bytes": 137293,
-    "sha256": "43193a4b5558"
+    "bytes": 133226,
+    "sha256": "35fe94696890"
    },
    "list.json": {
-    "bytes": 271664,
-    "sha256": "dc88173d5514"
+    "bytes": 307730,
+    "sha256": "e950fd9297c3"
    },
    "status.json": {
     "bytes": 557757,
     "sha256": "a365fdfc4cb8"
    },
    "checks.json": {
-    "bytes": 247502,
-    "sha256": "2875a40d741e"
+    "bytes": 284978,
+    "sha256": "cbefc05dc25b"
    },
    "lives/live.txt": {
-    "bytes": 84669,
-    "sha256": "cd5184802fb0"
+    "bytes": 85249,
+    "sha256": "b0cd76ecc0b5"
    },
    "lives/live_cctv.txt": {
-    "bytes": 22191,
-    "sha256": "3d581f5ba95f"
+    "bytes": 22247,
+    "sha256": "0db36452e476"
    },
    "lives/live_weishi.txt": {
-    "bytes": 19600,
-    "sha256": "5317c3f27148"
+    "bytes": 19706,
+    "sha256": "d436f0d4be93"
    },
    "lives/live_gangtai.txt": {
     "bytes": 9873,
-    "sha256": "d19bff01d90e"
+    "sha256": "84c5e7fef995"
    },
    "lives/live_other.txt": {
-    "bytes": 33005,
-    "sha256": "76d81ef45116"
+    "bytes": 33423,
+    "sha256": "3280d9a0a8c9"
    },
    "stores/duocang.json": {
-    "bytes": 349,
-    "sha256": "16f1a4475e01"
+    "bytes": 351,
+    "sha256": "196a02f7db99"
    },
    "stores/cms.json": {
-    "bytes": 126271,
-    "sha256": "f598fb9bc0d8"
+    "bytes": 133951,
+    "sha256": "6aeae31e759c"
    },
    "stores/app.json": {
-    "bytes": 44702,
-    "sha256": "30aab48f2e48"
+    "bytes": 51025,
+    "sha256": "017470739865"
    },
    "stores/pan.json": {
-    "bytes": 117891,
-    "sha256": "6a21e0c0961b"
+    "bytes": 128014,
+    "sha256": "bc6678cac2da"
    },
    "stores/csp.json": {
-    "bytes": 1414601,
-    "sha256": "17510ca6f334"
+    "bytes": 1671355,
+    "sha256": "a0634594bbfb"
    },
    "stores/pan_ck.json": {
     "bytes": 2328,
-    "sha256": "ba8bae9309f4"
+    "sha256": "dd0d008500b9"
    }
   }
  },

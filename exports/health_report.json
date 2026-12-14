@@ -1,18 +1,23 @@
 {
- "generated_at": "2026-12-14T12:53:29",
+ "generated_at": "2026-12-14T13:31:58",
  "is_baseline": false,
  "vod": {
-  "total": 8606,
+  "total": 8578,
   "summary": {
    "healthy": 269,
    "degraded": 1684,
-   "unknown": 6220,
+   "unknown": 6192,
    "dead": 433
   },
   "new": [
    {
-    "key": "jiujiusese",
-    "name": "久久瑟瑟",
+    "key": "TNAFlix",
+    "name": "[瑟]TNAFlix",
+    "health": "unknown"
+   },
+   {
+    "key": "XNXX",
+    "name": "[瑟]XNXX",
     "health": "unknown"
    },
    {
@@ -31,58 +36,8 @@
     "health": "unknown"
    },
    {
-    "key": "bili_xuetang",
-    "name": "🅰学堂┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_shaoer",
-    "name": "🅰少儿┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_chuzhong",
-    "name": "🅰️初中┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_xiaoxue",
-    "name": "🅰️小学┃哔哩",
-    "health": "unknown"
-   },
-   {
     "key": "演唱",
     "name": "🅰️演唱┃哔哩 · 内置",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_ruanjian",
-    "name": "🅰️软件┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_gaozhong",
-    "name": "🅰️高中┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_koucai",
-    "name": "🧒口才┃儿童",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_guoxue",
-    "name": "🧒国学┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_dili",
-    "name": "🧒地理┃哔哩",
-    "health": "unknown"
-   },
-   {
-    "key": "bili_siwei",
-    "name": "🧒思维┃儿童",
     "health": "unknown"
    }
   ],
@@ -272,100 +227,100 @@
    }
   ],
   "counts": {
-   "new": 19,
+   "new": 6,
    "gone": 0,
    "down": 73,
    "recovered": 22
   }
  },
  "live": {
-  "total": 1464,
+  "total": 1492,
   "summary": {
-   "degraded": 557,
-   "healthy": 444,
+   "degraded": 554,
+   "healthy": 476,
    "unknown": 420,
-   "dead": 43
+   "dead": 42
   },
   "counts": {
-   "new": 27,
+   "new": 55,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
   "new": [
    {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/taoBox2620/taoBox2620/main/logo1.png",
-    "name": "涛涛live",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+    "name": "我的直播(自建·周更)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/xinyicang/xinyi-box/main/lives/xinyi-live.txt",
+    "name": "心仪直播",
     "health": "degraded"
    },
    {
-    "key": "http://82.156.245.233:30008/",
-    "name": "高清咪咕直播1",
-    "health": "unknown"
-   },
-   {
-    "key": "http://112.80.137.135:1234/",
-    "name": "高清咪咕直播2",
-    "health": "unknown"
-   },
-   {
-    "key": "http://www.52top.com.cn:678/list.php?fileid=migu",
-    "name": "高清咪咕直播3",
-    "health": "unknown"
-   },
-   {
-    "key": "http://45.78.61.93:1234/",
-    "name": "高清咪咕直播4",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/4yt1k-m3u-autoupdate__output_result.m3u",
+    "name": "output_result",
     "health": "healthy"
    },
    {
-    "key": "http://113.98.11.46:3000/",
-    "name": "高清咪咕直播5",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/best-fan-iptv-sources__cn_all.m3u8",
+    "name": "cn_all",
     "health": "healthy"
    },
    {
-    "key": "http://122.227.204.50:1905/",
-    "name": "高清咪咕直播6",
-    "health": "unknown"
-   },
-   {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-    "name": "飞鱼直播",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/best-fan-iptv-sources__cn_cctv.m3u8",
+    "name": "cn_cctv",
     "health": "healthy"
    },
    {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/iTCoffe/Collect-iTV/main/Internet_iTV.m3u",
-    "name": "i TV•直播",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/best-fan-iptv-sources__cn_province.m3u8",
+    "name": "cn_province",
     "health": "healthy"
    },
    {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-    "name": "Kime直播",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__Global.m3u8",
+    "name": "Global",
     "health": "healthy"
    },
    {
-    "key": "https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u",
-    "name": "央视直播",
-    "health": "unknown"
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__HongKong.m3u8",
+    "name": "HongKong",
+    "health": "healthy"
    },
    {
-    "key": "https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u",
-    "name": "卫视直播",
-    "health": "unknown"
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__HunanTV1.m3u8",
+    "name": "HunanTV1",
+    "health": "healthy"
    },
    {
-    "key": "https://live.hacks.tools/tv/ipv4/categories/电影频道.m3u",
-    "name": "电影直播",
-    "health": "unknown"
-   },
-   {
-    "key": "https://wget.la/https://github.com/two2025/tv/raw/main/itvlist.txt",
-    "name": "青鱼直播",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__HunanTV2.m3u8",
+    "name": "HunanTV2",
     "health": "degraded"
    },
    {
-    "key": "https://kakaxi.indevs.in/iptv.txt",
-    "name": "卡卡西直播",
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__HunanTV3_notOK.m3u8",
+    "name": "HunanTV3_notOK",
+    "health": "degraded"
+   },
+   {
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__HunanTV_AutoUpdate.m3u8",
+    "name": "HunanTV_AutoUpdate",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__Japan.m3u8",
+    "name": "Japan",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__Macao.m3u8",
+    "name": "Macao",
+    "health": "degraded"
+   },
+   {
+    "key": "https://gh.sixyin.com/https://raw.githubusercontent.com/707214981/tvbox-sources/main/staging/live/m3u/hujingguang-ChinaIPTV__NorthKorea.m3u8",
+    "name": "NorthKorea",
     "health": "degraded"
    }
   ],
