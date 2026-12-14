@@ -112,6 +112,7 @@ jobs:
         env:
           # P0-1 CI 加速：上游拉取并发 24→40（同域名信号量已在 fetch_merge 内兜底，不被 WAF 封）
           CONCURRENCY: "40"
+          PROBE_CONCURRENCY: "128"  # 探活并发 48→128
           # canary 上游已按「独有站点数 unique>=3」自动收编（不是按 score），
           # 且失效由自动黑名单兜底，故开启并入。要停用改回 "0" 即可。
           EXTRA_UPSTREAMS: "1"
