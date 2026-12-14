@@ -47,7 +47,8 @@ def to_sites(raw, fmt):
             name = str(item.get("name") or "").strip()
             url = str(item.get("url") or "").strip()
             if name and url.startswith("http"):
-                sites.append({"key": name, "name": name, "type": 1,
+                uname = "zj-" + name  # 唯一 key，避免撞名被合并丢弃
+                sites.append({"key": uname, "name": uname, "type": 1,
                               "api": url, "searchable": 1, "quickSearch": 1,
                               "filterable": 1})
     elif fmt == "sources":
