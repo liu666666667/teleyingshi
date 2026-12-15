@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:07:17",
+ "generated_at": "2026-12-15T00:19:52",
  "is_baseline": false,
  "vod": {
   "total": 8602,
@@ -9,43 +9,7 @@
    "unknown": 6216,
    "dead": 433
   },
-  "new": [
-   {
-    "key": "Keke",
-    "name": "可可影视",
-    "health": "unknown"
-   },
-   {
-    "key": "91短剧",
-    "name": "[瑟]91短剧",
-    "health": "unknown"
-   },
-   {
-    "key": "麦田影院",
-    "name": "[影视]麦田影院",
-    "health": "unknown"
-   },
-   {
-    "key": "啪啪啦",
-    "name": "[瑟]啪啪啦",
-    "health": "unknown"
-   },
-   {
-    "key": "好色猫",
-    "name": "[瑟]好色猫",
-    "health": "unknown"
-   },
-   {
-    "key": "色剧场",
-    "name": "[瑟]色剧场",
-    "health": "unknown"
-   },
-   {
-    "key": "jiujiusese",
-    "name": "久久瑟瑟",
-    "health": "unknown"
-   }
-  ],
+  "new": [],
   "gone": [],
   "down": [
    {
@@ -232,101 +196,101 @@
    }
   ],
   "counts": {
-   "new": 7,
+   "new": 0,
    "gone": 0,
    "down": 73,
    "recovered": 22
   }
  },
  "live": {
-  "total": 1519,
+  "total": 1535,
   "summary": {
-   "degraded": 570,
-   "healthy": 480,
-   "unknown": 426,
+   "degraded": 567,
+   "healthy": 500,
+   "unknown": 425,
    "dead": 43
   },
   "counts": {
-   "new": 27,
+   "new": 16,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
   "new": [
    {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/taoBox2620/taoBox2620/main/logo1.png",
-    "name": "涛涛live",
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "name": "🍬电信🍬",
+    "health": "healthy"
+   },
+   {
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
+    "name": "央视卫视",
     "health": "degraded"
    },
    {
-    "key": "http://82.156.245.233:30008/",
-    "name": "高清咪咕直播1",
-    "health": "unknown"
-   },
-   {
-    "key": "http://112.80.137.135:1234/",
-    "name": "高清咪咕直播2",
-    "health": "unknown"
-   },
-   {
-    "key": "http://www.52top.com.cn:678/list.php?fileid=migu",
-    "name": "高清咪咕直播3",
-    "health": "unknown"
-   },
-   {
-    "key": "http://45.78.61.93:1234/",
-    "name": "高清咪咕直播4",
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
+    "name": "大吉直播",
     "health": "healthy"
    },
    {
-    "key": "http://113.98.11.46:3000/",
-    "name": "高清咪咕直播5",
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/RyuKyou/personal-iptv-config/main/lives/chinese.m3u",
+    "name": "Ryukyou┃中文精选(自动更新)",
     "health": "healthy"
    },
    {
-    "key": "http://122.227.204.50:1905/",
-    "name": "高清咪咕直播6",
-    "health": "unknown"
-   },
-   {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-    "name": "飞鱼直播",
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
+    "name": "备用-CollectIPTV",
     "health": "healthy"
    },
    {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/iTCoffe/Collect-iTV/main/Internet_iTV.m3u",
-    "name": "i TV•直播",
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
+    "name": "Summer-TV同款直播(iptv-api每日更新)",
     "health": "healthy"
    },
    {
-    "key": "https://g.blfrp.cn/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-    "name": "Kime直播",
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+    "name": "我的直播(自建·周更)",
     "health": "healthy"
    },
    {
-    "key": "https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u",
-    "name": "央视直播",
-    "health": "unknown"
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
+    "name": "中文直播",
+    "health": "healthy"
    },
    {
-    "key": "https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u",
-    "name": "卫视直播",
-    "health": "unknown"
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+    "name": "IPTV默认",
+    "health": "healthy"
    },
    {
-    "key": "https://live.hacks.tools/tv/ipv4/categories/电影频道.m3u",
-    "name": "电影直播",
-    "health": "unknown"
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+    "name": "IPTV_IPv6",
+    "health": "healthy"
    },
    {
-    "key": "https://wget.la/https://github.com/two2025/tv/raw/main/itvlist.txt",
-    "name": "青鱼直播",
-    "health": "degraded"
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "name": "myIPTV_IPv4",
+    "health": "healthy"
    },
    {
-    "key": "https://kakaxi.indevs.in/iptv.txt",
-    "name": "卡卡西直播",
-    "health": "degraded"
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+    "name": "myIPTV_IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+    "name": "范明明IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+    "name": "YueChan直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://git.820828.xyz/https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+    "name": "BigBigGrandG",
+    "health": "healthy"
    }
   ],
   "down": []

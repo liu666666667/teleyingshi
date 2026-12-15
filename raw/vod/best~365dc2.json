@@ -1,7 +1,7 @@
 {
  "spider": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
  "wallpaper": "https://raw.liucn.cc/box/img/bg.jpg",
- "warningText": "自动巡检 2026-12-14 16:46：8 站在线；tags 按站点真实分类 id 对齐，只留有片的分类。",
+ "warningText": "自动巡检 2026-12-15 02:38：9 站在线，标签页已按各站真实分类重排（只留有片的分类）。",
  "sites": [
   {
    "key": "b01",
@@ -334,6 +334,53 @@
   },
   {
    "key": "b06",
+   "name": "飞飞资源",
+   "type": 1,
+   "api": "https://ffzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "其它",
+    "其它",
+    "其它",
+    "动漫片",
+    "其它",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "其它",
+    "其它",
+    "其它",
+    "记录片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "伦理片",
+    "其它",
+    "短剧"
+   ]
+  },
+  {
+   "key": "b07",
    "name": "无尽资源",
    "type": 1,
    "api": "https://api.wujinapi.com/api.php/provide/vod/",
@@ -408,7 +455,7 @@
    ]
   },
   {
-   "key": "b07",
+   "key": "b08",
    "name": "闪电资源",
    "type": 1,
    "api": "https://sdzyapi.com/api.php/provide/vod/",
@@ -494,7 +541,7 @@
    ]
   },
   {
-   "key": "b08",
+   "key": "b09",
    "name": "魔都资源",
    "type": 1,
    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
