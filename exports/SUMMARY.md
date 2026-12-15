@@ -1,15 +1,15 @@
 # 每日健康日报（人读版）
 
-生成时间：2026-12-15T08:18:17
+生成时间：2026-12-15T23:33:56
 
 ## 总览
 
 | 类别 | 总量 | healthy | degraded | unknown | dead |
 |---|---|---|---|---|---|
-| 点播 | 8741 | 279 | 1742 | 6168 | 552 |
-| 直播 | 1579 | 529 | 576 | 431 | 43 |
+| 点播 | 8545 | 278 | 1740 | 5975 | 552 |
+| 直播 | 1581 | 525 | 585 | 430 | 41 |
 
-较上轮变化：新增 1｜掉线 73｜恢复 22｜移除 0（点播）；新增 22｜掉线 0｜恢复 0｜移除 0（直播）
+较上轮变化：新增 11｜掉线 74｜恢复 23｜移除 188（点播）；新增 2｜掉线 0｜恢复 1｜移除 0（直播）
 
 ## 点播掉线（前 10）
 
@@ -26,6 +26,7 @@
 
 ## 点播恢复（前 10）
 
+- [616ms|软件] 来看｜影视（dead → degraded）
 -  🌾在线电影(XP)（dead → degraded）
 - 💢vo fl ix〔XB〕（dead → degraded）
 - 🔥短剧网[影视]_HK（dead → degraded）
@@ -35,8 +36,16 @@
 - ❄冷曦影视（dead → degraded）
 - 🌑氢视频（dead → degraded）
 - 🌟金眼影视（dead → degraded）
-- 🌤TVB云播（dead → degraded）
 
 ## 点播新增（前 10）
 
-- [瑟]女优库（unknown）
+- 厂长 · 二号（unknown）
+- 极速 · 二号（unknown）
+- 巨量 · 资源（unknown）
+- 天堂 · 弹幕（unknown）
+- DD · 资源（unknown）
+- 处女（unknown）
+- [瑟]HClips（unknown）
+- [瑟]RedTube（unknown）
+- [瑟]RedTube-G（unknown）
+- [瑟]SexVid-G（unknown）

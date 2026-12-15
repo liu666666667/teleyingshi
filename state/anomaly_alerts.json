@@ -1,9 +1,23 @@
 {
  "alerts": [
   {
-   "name": "feishu-sync",
+   "name": "cluntop/bb",
    "field": "bytes",
-   "prev": 1294552,
+   "prev": 2829,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "bocai/x4pro",
+   "field": "bytes",
+   "prev": 84605,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
+   "name": "bocai/update",
+   "field": "bytes",
+   "prev": 84605,
    "cur": 0,
    "ratio": 1.0
   },
@@ -16,22 +30,8 @@
   },
   {
    "name": "juhe-tvapi",
-   "field": "bytes",
-   "prev": 47345,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "juhe-tvapi",
    "field": "sites",
    "prev": 101,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "qist/jsm",
-   "field": "bytes",
-   "prev": 41477,
    "cur": 0,
    "ratio": 1.0
   },
@@ -44,22 +44,8 @@
   },
   {
    "name": "qist/dianshi",
-   "field": "bytes",
-   "prev": 40780,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "qist/dianshi",
    "field": "sites",
    "prev": 153,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "qist/fty",
-   "field": "bytes",
-   "prev": 11796,
    "cur": 0,
    "ratio": 1.0
   },
@@ -72,22 +58,8 @@
   },
   {
    "name": "qist/XYQ",
-   "field": "bytes",
-   "prev": 19017,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "qist/XYQ",
    "field": "sites",
    "prev": 49,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "qist/9918",
-   "field": "bytes",
-   "prev": 15264,
    "cur": 0,
    "ratio": 1.0
   },
@@ -100,13 +72,6 @@
   },
   {
    "name": "qist/99188",
-   "field": "bytes",
-   "prev": 15243,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "qist/99188",
    "field": "sites",
    "prev": 73,
    "cur": 0,
@@ -114,22 +79,8 @@
   },
   {
    "name": "gao/XYQ",
-   "field": "bytes",
-   "prev": 19203,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "gao/XYQ",
    "field": "sites",
    "prev": 49,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "gao/0827",
-   "field": "bytes",
-   "prev": 9972,
    "cur": 0,
    "ratio": 1.0
   },
@@ -142,22 +93,8 @@
   },
   {
    "name": "cluntop/jsm",
-   "field": "bytes",
-   "prev": 40249,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "cluntop/jsm",
    "field": "sites",
    "prev": 79,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "cluntop/box",
-   "field": "bytes",
-   "prev": 31314,
    "cur": 0,
    "ratio": 1.0
   },
@@ -170,22 +107,8 @@
   },
   {
    "name": "cluntop/fun",
-   "field": "bytes",
-   "prev": 39756,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "cluntop/fun",
    "field": "sites",
    "prev": 87,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "cluntop/aa",
-   "field": "bytes",
-   "prev": 16215,
    "cur": 0,
    "ratio": 1.0
   },
@@ -205,22 +128,15 @@
   },
   {
    "name": "cluntop/wv",
-   "field": "bytes",
-   "prev": 3596,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "cluntop/wv",
    "field": "sites",
    "prev": 15,
    "cur": 0,
    "ratio": 1.0
   },
   {
-   "name": "cluntop/test",
+   "name": "cluntop/yt",
    "field": "bytes",
-   "prev": 1833,
+   "prev": 233,
    "cur": 0,
    "ratio": 1.0
   },
@@ -232,37 +148,9 @@
    "ratio": 1.0
   },
   {
-   "name": "nxppru/XYQ",
-   "field": "bytes",
-   "prev": 19197,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "nxppru/XYQ",
-   "field": "sites",
-   "prev": 49,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "nxppru/0821",
-   "field": "bytes",
-   "prev": 23881,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
    "name": "nxppru/0821",
    "field": "sites",
-   "prev": 86,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "nxppru/0825",
-   "field": "bytes",
-   "prev": 27642,
+   "prev": 77,
    "cur": 0,
    "ratio": 1.0
   },
@@ -275,13 +163,6 @@
   },
   {
    "name": "top98",
-   "field": "bytes",
-   "prev": 16542,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "top98",
    "field": "sites",
    "prev": 24,
    "cur": 0,
@@ -289,43 +170,8 @@
   },
   {
    "name": "pg/jsm",
-   "field": "bytes",
-   "prev": 34365,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "pg/jsm",
    "field": "sites",
    "prev": 74,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "deepseek/gaoops404",
-   "field": "bytes",
-   "prev": 17495,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "deepseek/gaoops404",
-   "field": "sites",
-   "prev": 52,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "deepseek/gao777520",
-   "field": "bytes",
-   "prev": 17495,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "tushen6/tvbox",
-   "field": "bytes",
-   "prev": 6076,
    "cur": 0,
    "ratio": 1.0
   },
@@ -338,13 +184,6 @@
   },
   {
    "name": "victor/tvbox",
-   "field": "bytes",
-   "prev": 49829,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "victor/tvbox",
    "field": "sites",
    "prev": 148,
    "cur": 0,
@@ -352,22 +191,8 @@
   },
   {
    "name": "franksun/cks2026",
-   "field": "bytes",
-   "prev": 23987,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "franksun/cks2026",
    "field": "sites",
    "prev": 63,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "yingm/dm",
-   "field": "bytes",
-   "prev": 8737,
    "cur": 0,
    "ratio": 1.0
   },
@@ -387,13 +212,6 @@
   },
   {
    "name": "bocai/x4",
-   "field": "bytes",
-   "prev": 56438,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "bocai/x4",
    "field": "sites",
    "prev": 52,
    "cur": 0,
@@ -408,22 +226,8 @@
   },
   {
    "name": "xingfu/bbm",
-   "field": "bytes",
-   "prev": 53722,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "xingfu/bbm",
    "field": "sites",
    "prev": 123,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "aowu/kstore",
-   "field": "bytes",
-   "prev": 14981,
    "cur": 0,
    "ratio": 1.0
   },
@@ -436,22 +240,8 @@
   },
   {
    "name": "shaoer/tv",
-   "field": "bytes",
-   "prev": 35203,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "shaoer/tv",
    "field": "sites",
    "prev": 25,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "laozhang/serv00",
-   "field": "bytes",
-   "prev": 12834,
    "cur": 0,
    "ratio": 1.0
   },
@@ -464,22 +254,8 @@
   },
   {
    "name": "xiaxia/qk4k",
-   "field": "bytes",
-   "prev": 21864,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "xiaxia/qk4k",
    "field": "sites",
    "prev": 43,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "xiaokai/kai",
-   "field": "bytes",
-   "prev": 20842,
    "cur": 0,
    "ratio": 1.0
   },
@@ -492,22 +268,8 @@
   },
   {
    "name": "sv/tiantian-qiaoji",
-   "field": "bytes",
-   "prev": 41788,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/tiantian-qiaoji",
    "field": "sites",
    "prev": 36,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/api",
-   "field": "bytes",
-   "prev": 61417,
    "cur": 0,
    "ratio": 1.0
   },
@@ -520,22 +282,8 @@
   },
   {
    "name": "sv/feimao",
-   "field": "bytes",
-   "prev": 23283,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/feimao",
    "field": "sites",
    "prev": 50,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/wangxiaoer",
-   "field": "bytes",
-   "prev": 27934,
    "cur": 0,
    "ratio": 1.0
   },
@@ -548,22 +296,8 @@
   },
   {
    "name": "sv/xiaobudian",
-   "field": "bytes",
-   "prev": 35955,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/xiaobudian",
    "field": "sites",
    "prev": 74,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/xiaomi",
-   "field": "bytes",
-   "prev": 18269,
    "cur": 0,
    "ratio": 1.0
   },
@@ -576,22 +310,8 @@
   },
   {
    "name": "sv/xiaosa",
-   "field": "bytes",
-   "prev": 62428,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/xiaosa",
    "field": "sites",
    "prev": 134,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/liucn-m",
-   "field": "bytes",
-   "prev": 57874,
    "cur": 0,
    "ratio": 1.0
   },
@@ -604,22 +324,8 @@
   },
   {
    "name": "sv/changqing",
-   "field": "bytes",
-   "prev": 24728,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/changqing",
    "field": "sites",
    "prev": 72,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/fenxiangzhe",
-   "field": "bytes",
-   "prev": 82982,
    "cur": 0,
    "ratio": 1.0
   },
@@ -632,22 +338,8 @@
   },
   {
    "name": "sv/lege-dj",
-   "field": "bytes",
-   "prev": 40179,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/lege-dj",
    "field": "sites",
    "prev": 41,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/fongmi-z",
-   "field": "bytes",
-   "prev": 18344,
    "cur": 0,
    "ratio": 1.0
   },
@@ -660,22 +352,8 @@
   },
   {
    "name": "sv/tianwei",
-   "field": "bytes",
-   "prev": 51247,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/tianwei",
    "field": "sites",
    "prev": 97,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/tiantiankaixin",
-   "field": "bytes",
-   "prev": 65314,
    "cur": 0,
    "ratio": 1.0
   },
@@ -688,22 +366,8 @@
   },
   {
    "name": "sv/xiangyaqing",
-   "field": "bytes",
-   "prev": 33880,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/xiangyaqing",
    "field": "sites",
    "prev": 55,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/baipiao",
-   "field": "bytes",
-   "prev": 4631,
    "cur": 0,
    "ratio": 1.0
   },
@@ -716,22 +380,8 @@
   },
   {
    "name": "sv/xiquyinyue",
-   "field": "bytes",
-   "prev": 13737,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "sv/xiquyinyue",
    "field": "sites",
    "prev": 10,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "shiguang/svip",
-   "field": "bytes",
-   "prev": 108346,
    "cur": 0,
    "ratio": 1.0
   },
@@ -743,41 +393,6 @@
    "ratio": 1.0
   },
   {
-   "name": "cluntop/bb",
-   "field": "bytes",
-   "prev": 2829,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "cluntop/yt",
-   "field": "bytes",
-   "prev": 233,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "nxppru/XYQ",
-   "field": "sites",
-   "prev": 49,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "bocai/x4pro",
-   "field": "bytes",
-   "prev": 84605,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "bocai/update",
-   "field": "bytes",
-   "prev": 84605,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
    "name": "xuy132-tv",
    "field": "bytes",
    "prev": 262370,
@@ -785,30 +400,9 @@
    "ratio": 1.0
   },
   {
-   "name": "yoursmile66-tvbox",
-   "field": "bytes",
-   "prev": 114941,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "ibert-fmml",
-   "field": "bytes",
-   "prev": 26772,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
    "name": "iptv0610-xp",
    "field": "bytes",
    "prev": 158526,
-   "cur": 0,
-   "ratio": 1.0
-  },
-  {
-   "name": "xisohi-china-iptv",
-   "field": "bytes",
-   "prev": 131447,
    "cur": 0,
    "ratio": 1.0
   },
@@ -827,25 +421,18 @@
    "ratio": 1.0
   },
   {
+   "name": "auto/85-99s",
+   "field": "sites",
+   "prev": 99,
+   "cur": 0,
+   "ratio": 1.0
+  },
+  {
    "name": "auto/103-77s",
    "field": "bytes",
    "prev": 48,
    "cur": 0,
    "ratio": 1.0
-  },
-  {
-   "name": "auto/203-15s",
-   "field": "bytes",
-   "prev": 14191,
-   "cur": 21862,
-   "ratio": 0.54
-  },
-  {
-   "name": "auto/203-15s",
-   "field": "sites",
-   "prev": 16,
-   "cur": 60,
-   "ratio": 2.75
   },
   {
    "name": "auto/235-34s",
@@ -876,5 +463,5 @@
    "ratio": 1.0
   }
  ],
- "checked_at": "2026-12-15 15:46:50"
+ "checked_at": "2026-12-16 07:05:22"
 }
