@@ -1,14 +1,14 @@
 {
- "timestamp": "2026-12-15T04:26:47+08:00",
+ "timestamp": "2026-12-15T05:28:05+08:00",
  "fix_mode": false,
- "total_sites": 14854,
- "issue_count": 970,
+ "total_sites": 15259,
+ "issue_count": 982,
  "broken_ref_count": 0,
- "pass_rate": 93.47,
+ "pass_rate": 93.56,
  "ref_fail_rate": 0.0,
  "ref_total_checked": 3563,
  "issue_kinds": {
-  "ad_removed": 409,
+  "ad_removed": 421,
   "empty_name": 6,
   "type_out_of_range": 549,
   "missing_type": 6
@@ -21,17 +21,17 @@
  },
  "per_file": {
   "tvbox.json": {
-   "sites": 5053,
-   "issues": 329,
+   "sites": 5188,
+   "issues": 333,
    "broken_refs": 0
   },
   "vod.json": {
-   "sites": 5053,
-   "issues": 329,
+   "sites": 5188,
+   "issues": 333,
    "broken_refs": 0
   },
   "short.json": {
-   "sites": 306,
+   "sites": 307,
    "issues": 21,
    "broken_refs": 0
   },
@@ -41,8 +41,8 @@
    "broken_refs": 0
   },
   "stores/app.json": {
-   "sites": 21,
-   "issues": 1,
+   "sites": 156,
+   "issues": 5,
    "broken_refs": 0
   },
   "stores/pan.json": {
@@ -51,7 +51,7 @@
    "broken_refs": 0
   },
   "stores/csp.json": {
-   "sites": 3908,
+   "sites": 3907,
    "issues": 193,
    "broken_refs": 0
   }

@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-15 11:52:17 +08:00",
+ "generated_at": "2026-12-15 12:53:11 +08:00",
  "summary": {
   "interfaces_total": 494,
-  "interfaces_usable": 347,
-  "interfaces_full": 314,
+  "interfaces_usable": 350,
+  "interfaces_full": 317,
   "interfaces_partial": 24,
-  "interfaces_dead": 113,
-  "sites_total": 9511,
-  "sites_kept": 7632,
-  "sites_short": 306,
-  "sites_adult": 1132,
-  "sites_tested": 598,
-  "sites_tested_pass": 407,
+  "interfaces_dead": 110,
+  "sites_total": 9649,
+  "sites_kept": 7766,
+  "sites_short": 307,
+  "sites_adult": 1136,
+  "sites_tested": 734,
+  "sites_tested_pass": 420,
   "sites_removed": 598,
-  "sites_untested": 8913,
-  "sites_secondary_dedup": 1639,
+  "sites_untested": 8915,
+  "sites_secondary_dedup": 1648,
   "mirrors_skipped": 8,
   "adult_gate_sweep": {
    "note": "P0-2 红线对齐（2026-09-26）：写主产物前按门禁口径终扫，站点/直播命中重定向 adult.json，解析/顶层字符串命中剔除；词表事实源=state/vocab/categories.json（单一维护）",
-   "sites_redirected": 194,
+   "sites_redirected": 196,
    "lives_redirected": 68,
    "parses_dropped": 1
   },
   "lives": 745,
-  "parses": 172,
-  "deps_total": 5892,
-  "deps_collected": 2785,
+  "parses": 171,
+  "deps_total": 5908,
+  "deps_collected": 2801,
   "deps_rewritten": 3302,
   "deps_localized_candidates": 612,
   "deps_localized_ok": 64,
   "deps_localized_rewritten": 236,
   "deps_localized_kept": 1182,
-  "deps_api_endpoints_untouched": 1619
+  "deps_api_endpoints_untouched": 1618
  },
  "upstreams_health": {
   "note": "checks.json 的摘要镜像；disabled=连续不达标自动停用，blacklisted=手动黑名单",
@@ -41,13 +41,13 @@
    "min_bytes_m3u": 1024
   },
   "total": 417,
-  "ok": 370,
+  "ok": 373,
   "degraded": 0,
   "dead": 0,
-  "disabled": 23,
+  "disabled": 20,
   "blacklisted": 18,
   "disabled_now": [],
-  "snapshot_files": 371,
+  "snapshot_files": 374,
   "snapshot_pruned": []
  },
  "spider": {
@@ -57,33 +57,30 @@
  },
  "site_verdicts": {
   "note": "O3 站点验活历史记忆；连续 3 轮失败剔除，通过自动复位回捞",
-  "tracked": 3698,
+  "tracked": 3838,
   "removed": 1127
  },
  "site_speed": {
   "note": "check_ms = 取到有效配置内容的完整耗时（DNS+建连+正文读取），已并入 sites_probe.json 供 rank_sites 排序；adult.json 同源块内也按此升序",
-  "measured": 407,
+  "measured": 420,
   "p50_ms": 494,
   "probe_file": "probe/sites_probe.json"
  },
  "runtime": {
   "gh_mirrors": [
-   "https://ghproxy.felicity.land/",
-   "https://v6.gh-proxy.org/",
-   "https://github.boringhex.top/",
-   "https://api.gitproxy.dev/",
-   "https://git.820828.xyz/",
-   "https://gh.acmsz.top/",
-   "https://gh-proxy.com/",
-   "https://github.mayx.eu.org/",
-   "https://github.tbap.top/",
-   "https://githubproxy.cc/",
-   "https://gh.sixyin.com/",
-   "https://fastgit.cc/",
-   "https://github.cnxiaobai.com/",
    "https://gh.dpik.top/",
-   "https://proxy.vvvv.ee/",
-   "https://wget.la/"
+   "https://github.tbap.top/",
+   "https://gh.sixyin.com/",
+   "https://gh.acmsz.top/",
+   "https://git.820828.xyz/",
+   "https://gh-proxy.com/",
+   "https://v6.gh-proxy.org/",
+   "https://githubproxy.cc/",
+   "https://github.boringhex.top/",
+   "https://fastgit.cc/",
+   "https://ghproxy.felicity.land/",
+   "https://github.mayx.eu.org/",
+   "https://github.cnxiaobai.com/"
   ],
   "probe_interval_days": 7,
   "site_fail_limit": 3,
@@ -400,38 +397,42 @@
   },
   "upstreams_changed": [
    "xiaohuban/hb",
+   "lubin",
+   "ysc",
+   "awesome-zhuiju-free",
+   "vbskycn-iptv4",
    "hujingguang-cntv",
-   "auto/10-539s",
+   "auto/18-336s",
    "auto/42-170s",
-   "auto/203-15s",
+   "auto/218-109s",
    "auto/261-10s"
   ],
   "vod_deps": {
-   "total": 8899,
-   "ok": 8856,
-   "deleted_upstream": 43
+   "total": 8968,
+   "ok": 8920,
+   "deleted_upstream": 48
   },
   "vod_verify_active": true,
   "vod_dep_transitions": {
-   "new": 57,
-   "changed": 17,
+   "new": 63,
+   "changed": 11,
    "changed_recovered": 0,
    "restored": 0,
-   "unchanged": 30,
-   "deleted_upstream_kept": 9
+   "unchanged": 36,
+   "deleted_upstream_kept": 11
   }
  },
  "adult_clean": {
   "note": "2026-09-23 adult.json 生成逻辑优化：多信号分类 + 解析池清洗 + 上游归类",
   "parses_clean_stats": {
    "before": 793,
-   "after": 173,
+   "after": 172,
    "dropped_invalid": 37,
    "dropped_private": 10,
    "dropped_duplicate": 385,
-   "dropped_unreachable": 188,
-   "probe_alive": 167,
-   "probe_dead": 188,
+   "dropped_unreachable": 189,
+   "probe_alive": 166,
+   "probe_dead": 189,
    "safety_valve_triggered": false,
    "do_probe": true
   },
@@ -465,11 +466,11 @@
    "auto/217-118s": 1,
    "auto/218-109s": 2,
    "auto/220-85s": 50,
-   "auto/221-81s": 28,
+   "auto/221-81s": 27,
    "auto/228-53s": 1,
    "auto/246-21s": 7,
    "auto/253-15s": 4,
-   "auto/261-10s": 2
+   "auto/261-10s": 3
   },
   "adult_breakdown_by_origin": {
    "auto/1-814s": 487,
@@ -487,15 +488,15 @@
    "auto/197-17s": 4,
    "auto/215-294s": 4,
    "auto/217-118s": 1,
-   "auto/218-109s": 10,
+   "auto/218-109s": 11,
    "auto/220-85s": 54,
-   "auto/221-81s": 19,
+   "auto/221-81s": 18,
    "auto/223-72s": 1,
    "auto/226-62s": 1,
    "auto/228-53s": 1,
    "auto/253-15s": 4,
    "auto/259-10s": 1,
-   "auto/261-10s": 5,
+   "auto/261-10s": 9,
    "auto/278-3s": 1,
    "auto/36-211s": 1,
    "auto/37-211s": 90,
@@ -525,33 +526,33 @@
   "cctv": {
    "channels": 146,
    "urls": 312,
-   "input_urls": 3542,
+   "input_urls": 3538,
    "speed_tested": true,
    "slow_speed_urls": 195,
    "fallback_urls": 100
   },
   "weishi": {
    "channels": 114,
-   "urls": 223,
-   "input_urls": 3610,
+   "urls": 225,
+   "input_urls": 3612,
    "speed_tested": true,
-   "slow_speed_urls": 109,
-   "fallback_urls": 96
+   "slow_speed_urls": 108,
+   "fallback_urls": 99
   },
   "gangtai": {
-   "channels": 71,
-   "urls": 132,
+   "channels": 70,
+   "urls": 129,
    "input_urls": 945,
    "speed_tested": true,
-   "slow_speed_urls": 31,
+   "slow_speed_urls": 28,
    "fallback_urls": 100
   },
   "other": {
-   "channels": 294,
-   "urls": 412,
-   "input_urls": 10490,
+   "channels": 285,
+   "urls": 396,
+   "input_urls": 10491,
    "speed_tested": true,
-   "slow_speed_urls": 305,
+   "slow_speed_urls": 289,
    "fallback_urls": 101
   }
  },
@@ -559,16 +560,16 @@
   "note": "按接口类型拆分多仓：cms/app 按实测延迟升序；stores/duocang.json 为多仓入口（纯 urls 格式对齐社区标准，只含 CMS/蜘蛛两条代理线路）；子仓内部依赖引用一律本仓库路径（第三方静态依赖已落库 deps/localized/）",
   "counts": {
    "cms": 289,
-   "app": 21,
+   "app": 156,
    "pan": 224,
-   "csp": 3908
+   "csp": 3907
   },
-  "entry_mirror": "https://ghproxy.felicity.land",
-  "speed_tested": 310,
-  "speed_ok": 297,
+  "entry_mirror": "https://gh.dpik.top",
+  "speed_tested": 445,
+  "speed_ok": 397,
   "csp_searchable_filter": {
-   "total": 4213,
-   "kept": 3908,
+   "total": 4212,
+   "kept": 3907,
    "dropped": 305,
    "by_reason": {
     "site.searchable=0": 288,
@@ -578,86 +579,86 @@
   },
   "cms_speed_top10": [
    {
-    "name": "索尼资源",
+    "name": "非凡线路1",
+    "ms": 52
+   },
+   {
+    "name": "⚡ 非凡秒播 [1225ms]",
+    "ms": 53
+   },
+   {
+    "name": "非凡资源",
     "ms": 54
    },
    {
-    "name": "U酷",
-    "ms": 97
+    "name": "7-非凡",
+    "ms": 55
    },
    {
-    "name": "🐉┃索尼┃高清",
-    "ms": 113
+    "name": "火狐资源",
+    "ms": 58
    },
    {
     "name": "光速",
-    "ms": 115
+    "ms": 63
    },
    {
-    "name": "[137ms|zy] 🍊鸡坤",
-    "ms": 121
+    "name": "豪华资源",
+    "ms": 64
    },
    {
-    "name": "🎬金鹰点播",
-    "ms": 122
+    "name": "虎牙采集",
+    "ms": 66
    },
    {
-    "name": "🚀 U酷秒播 [171ms]",
-    "ms": 126
+    "name": "77-电影天堂*",
+    "ms": 68
    },
    {
-    "name": "🚀 百度秒播 [275ms]",
-    "ms": 129
-   },
-   {
-    "name": "🎬虎牙资源",
-    "ms": 131
-   },
-   {
-    "name": "[322ms|我的] U酷资源",
-    "ms": 131
+    "name": "非凡影视",
+    "ms": 70
    }
   ],
   "app_speed_top10": [
    {
-    "name": "公开直播 · 中文",
-    "ms": 37
+    "name": "4K小盒子",
+    "ms": 22
    },
    {
-    "name": "⚡ 淘片秒播 [461ms]",
-    "ms": 270
+    "name": "zj-小盒子多仓",
+    "ms": 27
+   },
+   {
+    "name": "zj-小盒子单仓",
+    "ms": 48
+   },
+   {
+    "name": "zj-独播库",
+    "ms": 63
+   },
+   {
+    "name": "zj-多多影视",
+    "ms": 71
+   },
+   {
+    "name": "zj-豆花电影网",
+    "ms": 81
+   },
+   {
+    "name": "公开直播 · 中文",
+    "ms": 88
+   },
+   {
+    "name": "zj-101Movies",
+    "ms": 88
+   },
+   {
+    "name": "zj-UU影视",
+    "ms": 93
    },
    {
     "name": "湿妹 | 采集",
-    "ms": 283
-   },
-   {
-    "name": "小乐｜星源",
-    "ms": 434
-   },
-   {
-    "name": "taopianapi_com",
-    "ms": 579
-   },
-   {
-    "name": "U酷资源",
-    "ms": 601
-   },
-   {
-    "name": "红牛资源",
-    "ms": 663
-   },
-   {
-    "name": "香奶 | 采集",
-    "ms": 694
-   },
-   {
-    "name": "*美少女",
-    "ms": 699
-   },
-   {
-    "name": "新浪资源",
-    "ms": 703
+    "ms": 108
    }
   ],
   "pan_sites": [
@@ -7508,13 +7509,6 @@
      "name": "油管 | Jar",
      "missing": [
       "lib/yt2.json"
-     ]
-    },
-    {
-     "key": "潇洒",
-     "name": "潇洒本地包",
-     "missing": [
-      "deps/localized/e75c40eb80-single.json"
      ]
     },
     {
@@ -21505,80 +21499,80 @@
   "note": "产物 sha256 指纹（前 12 位）与字节数",
   "items": {
    "tvbox.json": {
-    "bytes": 1897341,
-    "sha256": "105e64ca8c36"
+    "bytes": 1925115,
+    "sha256": "bc0dff99de7e"
    },
    "vod.json": {
-    "bytes": 1744068,
-    "sha256": "8f41d31abde3"
+    "bytes": 1772102,
+    "sha256": "91f3b37731be"
    },
    "live.json": {
     "bytes": 264,
     "sha256": "49a00f02c006"
    },
    "short.json": {
-    "bytes": 211899,
-    "sha256": "af107c472631"
+    "bytes": 212356,
+    "sha256": "38c7751b3484"
    },
    "adult.json": {
-    "bytes": 137038,
-    "sha256": "43f75bebab09"
+    "bytes": 139694,
+    "sha256": "2eac03e26fea"
    },
    "list.json": {
-    "bytes": 272780,
-    "sha256": "e54ce7a05d90"
+    "bytes": 273174,
+    "sha256": "19801762f1fa"
    },
    "status.json": {
-    "bytes": 538482,
-    "sha256": "bf28677e1f55"
+    "bytes": 538565,
+    "sha256": "f88e16dfb0ff"
    },
    "checks.json": {
-    "bytes": 248624,
-    "sha256": "0f5b09863485"
+    "bytes": 249018,
+    "sha256": "68be85fbbb5e"
    },
    "lives/live.txt": {
-    "bytes": 85635,
-    "sha256": "bedb30daf93a"
+    "bytes": 85034,
+    "sha256": "250f511bd86c"
    },
    "lives/live_cctv.txt": {
-    "bytes": 22240,
-    "sha256": "8b0f8023c448"
+    "bytes": 22848,
+    "sha256": "7cfaefa40eeb"
    },
    "lives/live_weishi.txt": {
-    "bytes": 19580,
-    "sha256": "26ba60d47773"
+    "bytes": 20137,
+    "sha256": "5b03a312c1a6"
    },
    "lives/live_gangtai.txt": {
-    "bytes": 9948,
-    "sha256": "83492ba4abca"
+    "bytes": 9628,
+    "sha256": "32dccce57bf6"
    },
    "lives/live_other.txt": {
-    "bytes": 33867,
-    "sha256": "f5a77d36fcea"
+    "bytes": 32421,
+    "sha256": "f083183b3e1c"
    },
    "stores/duocang.json": {
-    "bytes": 367,
-    "sha256": "aa5678929792"
+    "bytes": 347,
+    "sha256": "28332c00dbed"
    },
    "stores/cms.json": {
-    "bytes": 126882,
-    "sha256": "50688851f3c5"
+    "bytes": 127184,
+    "sha256": "95add3b09c83"
    },
    "stores/app.json": {
-    "bytes": 45146,
-    "sha256": "e63730cef734"
+    "bytes": 74034,
+    "sha256": "00e236df53b2"
    },
    "stores/pan.json": {
-    "bytes": 118706,
-    "sha256": "4d990fa9211b"
+    "bytes": 118118,
+    "sha256": "bdb68abe96ec"
    },
    "stores/csp.json": {
-    "bytes": 1428093,
-    "sha256": "81d9ef01ee13"
+    "bytes": 1414266,
+    "sha256": "d454fd3517e0"
    },
    "stores/pan_ck.json": {
-    "bytes": 2328,
-    "sha256": "c266087b6311"
+    "bytes": 2327,
+    "sha256": "19703c5e1c28"
    }
   }
  },
