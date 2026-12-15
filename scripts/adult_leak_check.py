@@ -273,13 +273,13 @@ def scan_zip(path, hits, wl=()):
                         txt = z.read(info).decode("utf-8", errors="replace")
                     except Exception:  # noqa: BLE001
                         continue
-                        try:
-                            doc = json.loads(txt)
-                        except Exception:  # noqa: BLE001
-                            continue
-                        sub = []
-                        scan_json_into(doc, os.path.basename(path) + "::" + nm, sub, wl)
-                        hits.extend(sub)
+                    try:
+                        doc = json.loads(txt)
+                    except Exception:  # noqa: BLE001
+                        continue
+                    sub = []
+                    scan_json_into(doc, os.path.basename(path) + "::" + nm, sub, wl)
+                    hits.extend(sub)
     except zipfile.BadZipFile as e:
         hits.append({"file": path, "where": "<zip>", "err": str(e)[:80]})
 
