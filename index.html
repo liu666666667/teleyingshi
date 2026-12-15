@@ -159,7 +159,7 @@ function files(c){
 function card(c){
   const x=CLIENTS[c];
   const items=files(c).map(f=>`<div class="card"><span class="tag">${esc(f.note)}</span><h3>${esc(f.label)} · <span id="cnt-${c}-${f.file.split("/").pop().replace(".json","")}">…</span></h3><code>${esc(url(f.file))}</code><div class="row"><button class="copy" data-copy="${esc(url(f.file))}">复制链接</button><a class="open" href="${esc(url(f.file))}" target="_blank" rel="noopener">打开</a></div></div>`).join("");
-  files(c).forEach(f=>{fetch(url(f.file)).then(r=>r.json()).then(d=>{const n=(d.sites||[]).length;const el=document.getElementById("cnt-"+c+"-"+f.file.split("/").pop().replace(".json",""));if(el&&n)el.textContent=n+" "+f.live;}).catch(()=>{});});
+  files(c).forEach(f=>{fetch("https://cdn.jsdelivr.net/gh/liu666666667/teleyingshi@main/"+f.file).then(r=>r.json()).then(d=>{const n=(d.sites||[]).length;const el=document.getElementById("cnt-"+c+"-"+f.file.split("/").pop().replace(".json",""));if(el&&n)el.textContent=n+" "+f.live;}).catch(()=>{});});
   return `<div class="pane ${c===active?"active":""}" id="pane-${c}"><div class="pane-head"><h2>${esc(x.name)}</h2><p>${esc(x.forms)}</p></div><div class="cards">${items}</div><p class="note">${esc(x.desc)}</p></div>`;
 }
 function render(){
