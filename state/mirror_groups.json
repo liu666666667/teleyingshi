@@ -1,15 +1,403 @@
 {
- "generated_at": "2026-12-15 05:23:41",
+ "generated_at": "2026-12-15 07:37:38",
  "source": "probe/sites_probe.json",
  "threshold": 0.8,
  "total_tol": 0.15,
  "note": "同片库镜像站分组；drop_keys 供合并阶段剔除（证据不足不合并）",
  "summary": {
-  "considered": 730,
-  "groups": 71,
-  "redundant": 627
+  "considered": 798,
+  "groups": 81,
+  "redundant": 671
  },
  "groups": [
+  {
+   "keep": {
+    "key": "tim_bfzy",
+    "name": "⚡ 暴风秒播 [498ms]",
+    "api": "http://bfzy1.tv/api.php/provide/vod/",
+    "level": "L2",
+    "total": 175353
+   },
+   "drops": [
+    {
+     "key": "cms_bfzy2",
+     "name": "暴风 · 资源",
+     "api": "https://bfzy2.tv/api.php/provide/vod/",
+     "level": "L2",
+     "total": 175353
+    },
+    {
+     "key": "cms_740e5d81",
+     "name": "暴风资源",
+     "api": "https://bfzyapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 175353
+    },
+    {
+     "key": "csp_xml_c07",
+     "name": "暴风资源",
+     "api": "https://app.bfzyapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 175353
+    },
+    {
+     "key": "cms_bfzy",
+     "name": "★暴风资源",
+     "api": "https://apibfzy.com/api.php/provide/vod/ac/detail",
+     "level": "L2",
+     "total": 175353
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.0
+   }
+  },
+  {
+   "keep": {
+    "key": "tim_ukzy",
+    "name": "🚀 U酷秒播 [171ms]",
+    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/",
+    "level": "L2",
+    "total": 61759
+   },
+   "drops": [
+    {
+     "key": "cms_6b89937e",
+     "name": "U酷资源",
+     "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 62146
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.006
+   }
+  },
+  {
+   "keep": {
+    "key": "tim_360zy",
+    "name": "⚡ 360秒播 [396ms]",
+    "api": "http://360zyzz.com/api.php/provide/vod/",
+    "level": "L3",
+    "total": 77064
+   },
+   "drops": [
+    {
+     "key": "cms_9acf6746",
+     "name": "360资源",
+     "api": "https://360zy5.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 77156
+    },
+    {
+     "key": "live056",
+     "name": "360资源6·com",
+     "api": "https://360zy6.com/api.php/provide/vod",
+     "level": "L2",
+     "total": 77156
+    },
+    {
+     "key": "cms_360zy2",
+     "name": "★360m3u8",
+     "api": "https://360zy.com/api.php/provide/vod/from/360zy/ac/detail",
+     "level": "L2",
+     "total": 77156
+    },
+    {
+     "key": "live051",
+     "name": "360资源8·com",
+     "api": "https://360zy8.com/api.php/provide/vod",
+     "level": "L2",
+     "total": 77156
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.001
+   }
+  },
+  {
+   "keep": {
+    "key": "caiji_5",
+    "name": "魔都资源",
+    "api": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
+    "level": "L3",
+    "total": 93378
+   },
+   "drops": [
+    {
+     "key": "cms_77791ef6",
+     "name": "魔都资源",
+     "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L3",
+     "total": 93378
+    },
+    {
+     "key": "cms_mdzy2",
+     "name": "★魔都m3u8",
+     "api": "https://www.mdzyapi.com/api.php/provide/vod/from/modum3u8/ac/detail",
+     "level": "L3",
+     "total": 93372
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.0
+   }
+  },
+  {
+   "keep": {
+    "key": "tim_lzi",
+    "name": "⚡ 量子秒播 [902ms]",
+    "api": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/",
+    "level": "L3",
+    "total": 168362
+   },
+   "drops": [
+    {
+     "key": "src10",
+     "name": "量子资源",
+     "api": "https://lzizy1.com/api.php/provide/vod",
+     "level": "L2",
+     "total": 168371
+    },
+    {
+     "key": "csp_xml_c02",
+     "name": "量子资源",
+     "api": "https://lzizy1.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 168371
+    },
+    {
+     "key": "cms_dytt",
+     "name": "★电影天堂",
+     "api": "https://api.dyttcj.com/api.php/provide/vod/at/json/ac/detail",
+     "level": "L2",
+     "total": 85607
+    },
+    {
+     "key": "cms_c8af26ef",
+     "name": "量子资源",
+     "api": "https://cj.lziapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 168371
+    },
+    {
+     "key": "s27",
+     "name": "🍀┃天堂┃资源",
+     "api": "https://api.dyttcj.com/api.php/provide/vod",
+     "level": "L2",
+     "total": 85607
+    },
+    {
+     "key": "d1_量子资源",
+     "name": "量子资源(切)",
+     "api": "http://cj.lziapi.com/api.php/provide/vod/",
+     "level": "L2",
+     "total": 168371
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.0
+   }
+  },
+  {
+   "keep": {
+    "key": "tim_tpzy",
+    "name": "⚡ 淘片秒播 [461ms]",
+    "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
+    "level": "L2",
+    "total": 96839
+   },
+   "drops": [
+    {
+     "key": "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
+     "name": "50-淘片",
+     "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "f333ebedb73901ca466a8ebc6aeab0da",
+     "name": "52-淘片",
+     "api": "https://taopianapi.com/cjapi/mc/vod/json/m3u8.html",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "f333ebedb73901ca466a8ebc6aeab0da",
+     "name": "52-淘片",
+     "api": "https://taopianapi.com/cjapi/mc/vod/json/m3u8.html",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
+     "name": "50-淘片",
+     "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "天涯",
+     "name": "天涯",
+     "api": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "taopianapi_com",
+     "name": "taopianapi_com",
+     "api": "https://tyue.cc.cd/?url=https%3A%2F%2Ftaopianapi.com%2Fcjapi%2Fmc%2Fvod%2Fjson.html",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "s08",
+     "name": "淘片资源",
+     "api": "http://taopianapi.com/cjapi/mc/vod/json?ac=detail&at=json",
+     "level": "L2",
+     "total": null
+    },
+    {
+     "key": "s08",
+     "name": "淘片资源",
+     "api": "http://taopianapi.com/cjapi/mc/vod/json?ac=detail&at=json",
+     "level": "L2",
+     "total": null
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20
+   }
+  },
+  {
+   "keep": {
+    "key": "cms_8d21a3f1",
+    "name": "飞飞资源",
+    "api": "https://ffzy5.tv/api.php/provide/vod/?ac=detail",
+    "level": "L2",
+    "total": 99602
+   },
+   "drops": [
+    {
+     "key": "csp_xml_c01",
+     "name": "非凡资源",
+     "api": "http://ffzy1.tv/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 99602
+    },
+    {
+     "key": "tim_ffzy",
+     "name": "⚡ 非凡秒播 [1225ms]",
+     "api": "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/",
+     "level": "L2",
+     "total": 99601
+    },
+    {
+     "key": "cms_ffzy2",
+     "name": "★非凡www",
+     "api": "https://www.ffzy.tv/api.php/provide/vod/ac/detail",
+     "level": "L2",
+     "total": 99602
+    },
+    {
+     "key": "site_1788302425440",
+     "name": "非凡",
+     "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
+     "level": "L2",
+     "total": 99602
+    },
+    {
+     "key": "cms_7b1d0936",
+     "name": "非凡资源",
+     "api": "https://cj.ffzyapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 99602
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.0
+   }
+  },
+  {
+   "keep": {
+    "key": "live034",
+    "name": "麒麟影音",
+    "api": "https://www.qlys.cc/api.php/provide/vod",
+    "level": "L3",
+    "total": 59758
+   },
+   "drops": [
+    {
+     "key": "cmsqlys",
+     "name": "cms_qlys",
+     "api": "https://qlys.cc/api.php/provide/vod",
+     "level": "L3",
+     "total": 59758
+    },
+    {
+     "key": "cms_qlys",
+     "name": "麒麟 · 影音",
+     "api": "https://www.qlys.cc/api.php/provide/vod/",
+     "level": "L2",
+     "total": 59758
+    },
+    {
+     "key": "cmsqlys",
+     "name": "cms_qlys",
+     "api": "https://qlys.cc/api.php/provide/vod",
+     "level": "L2",
+     "total": 59758
+    },
+    {
+     "key": "live034",
+     "name": "麒麟影音",
+     "api": "https://www.qlys.cc/api.php/provide/vod",
+     "level": "L2",
+     "total": 59758
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.0
+   }
+  },
+  {
+   "keep": {
+    "key": "mtzy5com-9196",
+    "name": "茅台",
+    "api": "https://mtzy5.com/api.php/provide/vod",
+    "level": "L1",
+    "total": 155049
+   },
+   "drops": [
+    {
+     "key": "tim_mtzy",
+     "name": "⚡ 茅台秒播 [2271ms]",
+     "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/",
+     "level": "L1",
+     "total": 154764
+    }
+   ],
+   "evidence": {
+    "jaccard": 1.0,
+    "overlap": 20,
+    "total_diff": 0.002
+   }
+  },
   {
    "keep": {
     "key": "cdn_dzzyapi_com_provide_vod",
@@ -624,8 +1012,7 @@
    ],
    "evidence": {
     "jaccard": 1.0,
-    "overlap": 20,
-    "total_diff": 0.0
+    "overlap": 20
    }
   },
   {
@@ -2201,20 +2588,6 @@
      "total": 92193
     },
     {
-     "key": "live051",
-     "name": "如意资源",
-     "api": "https://bycj.rytvapi.com/api.php/provide/vod",
-     "level": "L3",
-     "total": 92193
-    },
-    {
-     "key": "live051",
-     "name": "如意资源",
-     "api": "https://bycj.rytvapi.com/api.php/provide/vod",
-     "level": "L3",
-     "total": 92193
-    },
-    {
      "key": "ibox_ry",
      "name": "iBox·如意资源",
      "api": "https://cj.rytvapi.com/api.php/provide/vod/from/rym3u8/",
@@ -2640,108 +3013,6 @@
      "api": "https://aosikazy4.com/api.php/provide/vod/",
      "level": "L3",
      "total": 222762
-    }
-   ],
-   "evidence": {
-    "jaccard": 1.0,
-    "overlap": 20,
-    "total_diff": 0.0
-   }
-  },
-  {
-   "keep": {
-    "key": "live034",
-    "name": "麒麟影音",
-    "api": "https://www.qlys.cc/api.php/provide/vod",
-    "level": "L3",
-    "total": 59758
-   },
-   "drops": [
-    {
-     "key": "cmsqlys",
-     "name": "cms_qlys",
-     "api": "https://qlys.cc/api.php/provide/vod",
-     "level": "L3",
-     "total": 59758
-    },
-    {
-     "key": "cmsqlys",
-     "name": "cms_qlys",
-     "api": "https://qlys.cc/api.php/provide/vod",
-     "level": "L2",
-     "total": 59758
-    },
-    {
-     "key": "live034",
-     "name": "麒麟影音",
-     "api": "https://www.qlys.cc/api.php/provide/vod",
-     "level": "L2",
-     "total": 59758
-    }
-   ],
-   "evidence": {
-    "jaccard": 1.0,
-    "overlap": 20,
-    "total_diff": 0.0
-   }
-  },
-  {
-   "keep": {
-    "key": "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
-    "name": "50-淘片",
-    "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-    "level": "L2",
-    "total": null
-   },
-   "drops": [
-    {
-     "key": "f333ebedb73901ca466a8ebc6aeab0da",
-     "name": "52-淘片",
-     "api": "https://taopianapi.com/cjapi/mc/vod/json/m3u8.html",
-     "level": "L2",
-     "total": null
-    },
-    {
-     "key": "f333ebedb73901ca466a8ebc6aeab0da",
-     "name": "52-淘片",
-     "api": "https://taopianapi.com/cjapi/mc/vod/json/m3u8.html",
-     "level": "L2",
-     "total": null
-    },
-    {
-     "key": "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
-     "name": "50-淘片",
-     "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-     "level": "L2",
-     "total": null
-    },
-    {
-     "key": "天涯",
-     "name": "天涯",
-     "api": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
-     "level": "L2",
-     "total": null
-    },
-    {
-     "key": "taopianapi_com",
-     "name": "taopianapi_com",
-     "api": "https://tyue.cc.cd/?url=https%3A%2F%2Ftaopianapi.com%2Fcjapi%2Fmc%2Fvod%2Fjson.html",
-     "level": "L2",
-     "total": null
-    },
-    {
-     "key": "s08",
-     "name": "淘片资源",
-     "api": "http://taopianapi.com/cjapi/mc/vod/json?ac=detail&at=json",
-     "level": "L2",
-     "total": null
-    },
-    {
-     "key": "s08",
-     "name": "淘片资源",
-     "api": "http://taopianapi.com/cjapi/mc/vod/json?ac=detail&at=json",
-     "level": "L2",
-     "total": null
     }
    ],
    "evidence": {
@@ -3876,20 +4147,6 @@
      "total": 85584
     },
     {
-     "key": "live077",
-     "name": "电影天堂3·tv镜像",
-     "api": "https://dyttzy3.tv/api.php/provide/vod",
-     "level": "L2",
-     "total": 85584
-    },
-    {
-     "key": "live077",
-     "name": "电影天堂3·tv镜像",
-     "api": "https://dyttzy3.tv/api.php/provide/vod",
-     "level": "L2",
-     "total": 85584
-    },
-    {
      "key": "live079",
      "name": "电影天堂·www.dyttzy3",
      "api": "https://www.dyttzy3.tv/api.php/provide/vod",
@@ -3924,6 +4181,222 @@
     "jaccard": 0.905,
     "overlap": 19,
     "total_diff": 0.0
+   }
+  },
+  {
+   "keep": {
+    "key": "tim_hnzy",
+    "name": "⚡ 红牛秒播 [329ms]",
+    "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+    "level": "L3",
+    "total": 120391
+   },
+   "drops": [
+    {
+     "key": "cms_b76a940e",
+     "name": "红牛资源",
+     "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 120391
+    },
+    {
+     "key": "cms_bfe3ee93",
+     "name": "光速资源",
+     "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 120985
+    },
+    {
+     "key": "s994685",
+     "name": "红牛资源",
+     "api": "https://hongniuzy2.com/api.php/provide/vod/",
+     "level": "L2",
+     "total": 120391
+    },
+    {
+     "key": "tim_hhzy",
+     "name": "⚡ 火狐秒播 [372ms]",
+     "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/",
+     "level": "L2",
+     "total": 120075
+    },
+    {
+     "key": "hongniuzy2com-c32e",
+     "name": "红牛",
+     "api": "http://hongniuzy2.com/api.php/provide/vod",
+     "level": "L2",
+     "total": 120391
+    },
+    {
+     "key": "cms_hnzy",
+     "name": "★红牛m3u8",
+     "api": "https://www.hongniuzy2.com/api.php/provide/vod/ac/detail",
+     "level": "L2",
+     "total": 120391
+    },
+    {
+     "key": "b01",
+     "name": "豪华资源",
+     "api": "https://hhzyapi.com/api.php/provide/vod/",
+     "level": "L2",
+     "total": 120075
+    },
+    {
+     "key": "tim_xlzy",
+     "name": "⚡ 新浪秒播 [592ms]",
+     "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/from/xlm3u8/",
+     "level": "L2",
+     "total": 121017
+    },
+    {
+     "key": "cms_6ec3df1a",
+     "name": "金鹰资源",
+     "api": "https://jinyingzy.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 120970
+    },
+    {
+     "key": "cms_7ced0073",
+     "name": "豪华资源",
+     "api": "https://hhzyapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 120075
+    },
+    {
+     "key": "b02",
+     "name": "金鹰资源",
+     "api": "https://jinyingzy.com/api.php/provide/vod/",
+     "level": "L2",
+     "total": 120970
+    },
+    {
+     "key": "cms_ffbd9b46",
+     "name": "新浪资源",
+     "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 121017
+    },
+    {
+     "key": "cms_a93e240b",
+     "name": "速播资源",
+     "api": "https://subocaiji.com/api.php/provide/vod/?ac=detail",
+     "level": "L2",
+     "total": 120907
+    },
+    {
+     "key": "caiji_20",
+     "name": "速播资源(zy)",
+     "api": "https://www.subozy.com/api.php/provide/vod",
+     "level": "L2",
+     "total": 120907
+    },
+    {
+     "key": "tim_subo",
+     "name": "⚡ 速播秒播 [532ms]",
+     "api": "http://subocaiji.com/api.php/provide/vod/from/subm3u8/",
+     "level": "L2",
+     "total": 120907
+    }
+   ],
+   "evidence": {
+    "jaccard": 0.818,
+    "overlap": 18,
+    "total_diff": 0.008
+   }
+  },
+  {
+   "keep": {
+    "key": "cms_3a565658",
+    "name": "无尽资源",
+    "api": "https://api.wujinapi.com/api.php/provide/vod/?ac=detail",
+    "level": "L2",
+    "total": 127359
+   },
+   "drops": [
+    {
+     "key": "caiji_8",
+     "name": "无尽资源",
+     "api": "https://api.wujinapi.com/api.php/provide/vod/from/wjm3u8/at/json",
+     "level": "L2",
+     "total": 126292
+    },
+    {
+     "key": "caiji_18",
+     "name": "最大资源",
+     "api": "https://zuida.xyz/api.php/provide/vod",
+     "level": "L2",
+     "total": 127152
+    },
+    {
+     "key": "cms_de35b0af",
+     "name": "索尼资源",
+     "api": "https://suoniapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L1",
+     "total": 151194
+    },
+    {
+     "key": "cms_670db673",
+     "name": "丫丫资源",
+     "api": "https://cj.yayazy.net/api.php/provide/vod/?ac=detail",
+     "level": "L1",
+     "total": 125225
+    },
+    {
+     "key": "cms_ba51fa80",
+     "name": "牛牛资源",
+     "api": "https://api.niuniuzy.me/api.php/provide/vod/?ac=detail",
+     "level": "L1",
+     "total": 127153
+    },
+    {
+     "key": "apiniuniuzyme-512b",
+     "name": "牛牛",
+     "api": "https://api.niuniuzy.me/api.php/provide/vod",
+     "level": "L1",
+     "total": 127153
+    }
+   ],
+   "evidence": {
+    "functional_equiv": true,
+    "host_a": "zuida.xyz",
+    "host_b": "api.wujinapi.com"
+   }
+  },
+  {
+   "keep": {
+    "key": "cms_ef763a83",
+    "name": "百度云资源",
+    "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=detail",
+    "level": "L2",
+    "total": 50078
+   },
+   "drops": [
+    {
+     "key": "cms_bdzy",
+     "name": "★百度资源",
+     "api": "https://api.apibdzy.com/api.php/provide/vod/ac/detail",
+     "level": "L2",
+     "total": 50078
+    },
+    {
+     "key": "tim_kczy",
+     "name": "⚡ 快车秒播 [465ms]",
+     "api": "http://caiji.kuaichezy.org/api.php/provide/vod/",
+     "level": "L1",
+     "total": 128570
+    },
+    {
+     "key": "cms_5df75282",
+     "name": "闪电资源",
+     "api": "https://sdzyapi.com/api.php/provide/vod/?ac=detail",
+     "level": "L1",
+     "total": 126961
+    }
+   ],
+   "evidence": {
+    "functional_equiv": true,
+    "host_a": "api.apibdzy.com",
+    "host_b": "sdzyapi.com"
    }
   },
   {
@@ -4553,20 +5026,13 @@
   },
   {
    "keep": {
-    "key": "cms_diyi",
-    "name": "第一资源",
-    "api": "https://caiji.diyizy.net/api.php/provide/vod",
-    "level": "L3",
-    "total": 54846
+    "key": "s06",
+    "name": "最大资源",
+    "api": "https://api.zuidapi.com/api.php/provide/vod/json?ac=detail&at=json",
+    "level": "L2",
+    "total": 127075
    },
    "drops": [
-    {
-     "key": "s06",
-     "name": "最大资源",
-     "api": "https://api.zuidapi.com/api.php/provide/vod/json?ac=detail&at=json",
-     "level": "L2",
-     "total": 127075
-    },
     {
      "key": "apizuidapicom-a691",
      "name": "最大 (api.zuidapi.com 2)",
@@ -5537,6 +6003,65 @@
   }
  ],
  "drop_keys": [
+  "cms_b76a940e",
+  "cms_bfe3ee93",
+  "s994685",
+  "tim_hhzy",
+  "hongniuzy2com-c32e",
+  "cms_hnzy",
+  "b01",
+  "tim_xlzy",
+  "cms_6ec3df1a",
+  "cms_7ced0073",
+  "b02",
+  "cms_ffbd9b46",
+  "cms_a93e240b",
+  "caiji_20",
+  "tim_subo",
+  "caiji_8",
+  "caiji_18",
+  "cms_de35b0af",
+  "cms_670db673",
+  "cms_ba51fa80",
+  "apiniuniuzyme-512b",
+  "cms_bfzy2",
+  "cms_740e5d81",
+  "csp_xml_c07",
+  "cms_bfzy",
+  "cms_6b89937e",
+  "cms_9acf6746",
+  "live056",
+  "cms_360zy2",
+  "live051",
+  "cms_77791ef6",
+  "cms_mdzy2",
+  "cms_bdzy",
+  "tim_kczy",
+  "cms_5df75282",
+  "src10",
+  "csp_xml_c02",
+  "cms_dytt",
+  "cms_c8af26ef",
+  "s27",
+  "d1_量子资源",
+  "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
+  "f333ebedb73901ca466a8ebc6aeab0da",
+  "f333ebedb73901ca466a8ebc6aeab0da",
+  "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
+  "天涯",
+  "taopianapi_com",
+  "s08",
+  "s08",
+  "csp_xml_c01",
+  "tim_ffzy",
+  "cms_ffzy2",
+  "site_1788302425440",
+  "cms_7b1d0936",
+  "cmsqlys",
+  "cms_qlys",
+  "cmsqlys",
+  "live034",
+  "tim_mtzy",
   "cdn_dzzyapi_com_provide_vod",
   "cdn_dzzyapi_com",
   "cdn_dzzyapi_com",
@@ -5685,7 +6210,6 @@
   "api_maoyanapi_top",
   "cms12_apimaoyanapi",
   "pocket_304e2e6a898f6a58",
-  "s06",
   "apizuidapicom-a691",
   "api_apibdzy_com",
   "s15",
@@ -5785,8 +6309,6 @@
   "live078",
   "live076",
   "live079",
-  "live077",
-  "live077",
   "live079",
   "PG_索尼资源",
   "PG_索尼资源",
@@ -5984,8 +6506,6 @@
   "7e324c0872c13fd329e818c33a659046",
   "如意采集资源",
   "rytvapi",
-  "live051",
-  "live051",
   "ibox_ry",
   "如意影视11",
   "如意影视11",
@@ -6038,16 +6558,6 @@
   "aosikazy",
   "奥斯卡-2",
   "360一伊影视",
-  "cmsqlys",
-  "cmsqlys",
-  "live034",
-  "f333ebedb73901ca466a8ebc6aeab0da",
-  "f333ebedb73901ca466a8ebc6aeab0da",
-  "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
-  "天涯",
-  "taopianapi_com",
-  "s08",
-  "s08",
   "mujiziyuan00",
   "muji",
   "muji",

@@ -1,88 +1,23 @@
 {
- "generated_at": "2026-12-15T05:27:36",
+ "generated_at": "2026-12-15T07:41:51",
  "is_baseline": false,
  "vod": {
-  "total": 8739,
+  "total": 8741,
   "summary": {
-   "healthy": 269,
-   "degraded": 1684,
-   "unknown": 6353,
-   "dead": 433
+   "healthy": 279,
+   "degraded": 1742,
+   "unknown": 6168,
+   "dead": 552
   },
   "new": [
    {
-    "key": "4K小盒子",
-    "name": "4K小盒子",
+    "key": "处女采集",
+    "name": "处女",
     "health": "unknown"
    },
    {
-    "key": "zj-4k影视",
-    "name": "zj-4k影视",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-4k观影",
-    "name": "zj-4k观影",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-片库",
-    "name": "zj-片库",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-磁力狗",
-    "name": "zj-磁力狗",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-FongMi 影视",
-    "name": "zj-FongMi 影视",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-无名",
-    "name": "zj-无名",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-伦理接口",
-    "name": "zj-伦理接口",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-拾光多仓",
-    "name": "zj-拾光多仓",
-    "health": "unknown"
-   },
-   {
-    "key": "王二小",
-    "name": "王二小",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-挺好分享多仓",
-    "name": "zj-挺好分享多仓",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-摸鱼儿",
-    "name": "zj-摸鱼儿",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-影仓",
-    "name": "zj-影仓",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-101Movies",
-    "name": "zj-101Movies",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-66 大片网",
-    "name": "zj-66 大片网",
+    "key": "女优库",
+    "name": "[瑟]女优库",
     "health": "unknown"
    }
   ],
@@ -272,7 +207,7 @@
    }
   ],
   "counts": {
-   "new": 134,
+   "new": 2,
    "gone": 0,
    "down": 73,
    "recovered": 22
@@ -281,84 +216,18 @@
  "live": {
   "total": 1557,
   "summary": {
-   "degraded": 571,
-   "healthy": 517,
+   "degraded": 576,
+   "healthy": 512,
    "unknown": 426,
    "dead": 43
   },
   "counts": {
-   "new": 13,
+   "new": 0,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
-  "new": [
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
-    "name": "央视卫视",
-    "health": "degraded"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
-    "name": "大吉直播",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
-    "name": "Summer-TV同款直播(iptv-api每日更新)",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
-    "name": "我的直播(自建·周更)",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
-    "name": "中文直播",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
-    "name": "IPTV默认",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
-    "name": "IPTV_IPv6",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
-    "name": "myIPTV_IPv4",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
-    "name": "myIPTV_IPv6",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-    "name": "范明明IPv6",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
-    "name": "YueChan直播",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
-    "name": "BigBigGrandG",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh.dpik.top/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-    "name": "Free-TV全球",
-    "health": "healthy"
-   }
-  ],
+  "new": [],
   "down": []
  }
 }

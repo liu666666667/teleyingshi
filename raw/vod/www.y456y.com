@@ -462,7 +462,7 @@
       "searchable": 1,
       "ext": {
         "site": [
-          "https://sidhub.cc",
+          "https://seedog.cc",
           "https://seeduck.cc",
           "https://hubdog.cc"
         ]
