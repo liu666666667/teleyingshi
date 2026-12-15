@@ -87,7 +87,7 @@ class BuildDistTest(unittest.TestCase):
         full = json.load(open(os.path.join(r, "dist", "ecosystems", "tvbox",
                                            "video-full.json"), encoding="utf-8"))
         self.assertEqual([x["key"] for x in full["sites"]],
-                         ["c1", "g2", "g3", "d2", "a", "c", "d", "f"])
+                         ["c1", "g2", "g3", "d2", "a", "d", "f", "g1", "d1"])
         fres = rep.get("full") or {}
         self.assertEqual(fres["before"], 4)
         self.assertIn({"key": "g1", "form": "csp", "reason": "probe_C1"}, fres["dropped"])
