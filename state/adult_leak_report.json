@@ -21,7 +21,7 @@
   },
   {
    "file": "tvbox.json",
-   "where": "/sites[3298]/ext",
+   "where": "/sites[3302]/ext",
    "kind": "guarded",
    "value": "7lj763gg0939795l0264j881k412jji0g0k6980k98j36973020k0ll6lk184k400h9k4jgh8312j18i",
    "rule": "porn_kw:1024"
@@ -42,7 +42,7 @@
   },
   {
    "file": "vod.json",
-   "where": "/sites[3298]/ext",
+   "where": "/sites[3302]/ext",
    "kind": "guarded",
    "value": "7lj763gg0939795l0264j881k412jji0g0k6980k98j36973020k0ll6lk184k400h9k4jgh8312j18i",
    "rule": "porn_kw:1024"
@@ -63,7 +63,7 @@
   },
   {
    "file": "stores/csp.json",
-   "where": "/sites[2231]/ext",
+   "where": "/sites[2235]/ext",
    "kind": "guarded",
    "value": "7lj763gg0939795l0264j881k412jji0g0k6980k98j36973020k0ll6lk184k400h9k4jgh8312j18i",
    "rule": "porn_kw:1024"
@@ -98,14 +98,14 @@
   },
   {
    "file": "tvbox-latest.zip::tvbox.json",
-   "where": "/sites[2764]/ext",
+   "where": "/sites[2768]/ext",
    "kind": "guarded",
    "value": "7lj763gg0939795l0264j881k412jji0g0k6980k98j36973020k0ll6lk184k400h9k4jgh8312j18i",
    "rule": "porn_kw:1024"
   },
   {
    "file": "tvbox-latest.zip::manifest.json",
-   "where": "/entries[446]/sha256",
+   "where": "/entries[445]/sha256",
    "kind": "guarded",
    "value": "f45dee6e49fc536272707e8b489d5a090d8d1eb05db2f07396455cf31024f863",
    "rule": "porn_kw:1024"
@@ -126,7 +126,7 @@
   },
   {
    "file": "exports/all.json",
-   "where": "/sites[3298]/ext",
+   "where": "/sites[3302]/ext",
    "kind": "guarded",
    "value": "7lj763gg0939795l0264j881k412jji0g0k6980k98j36973020k0ll6lk184k400h9k4jgh8312j18i",
    "rule": "porn_kw:1024"

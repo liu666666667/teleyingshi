@@ -197638,5 +197638,37 @@
   "last_error": "HTTP 404",
   "next_retry_at": "2026-12-17 00:00:39",
   "dead": false
+ },
+ "wex/newwex|https://proxy.api.030101.xyz/https://omds.zzong6599.workers.dev/live.m3u": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-15 02:05:58",
+  "last_fail_at": "2026-12-15 02:05:58",
+  "last_error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>",
+  "next_retry_at": "2026-12-17 02:05:58",
+  "dead": false
+ },
+ "wex/newwex|https://live.445569.xyz/live.m3u": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-15 02:05:58",
+  "last_fail_at": "2026-12-15 02:05:58",
+  "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "next_retry_at": "2026-12-17 02:05:58",
+  "dead": false
+ },
+ "wex/newwex|https://jsnz.pages.dev/live.m3u": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-15 02:05:58",
+  "last_fail_at": "2026-12-15 02:05:58",
+  "last_error": "HTTP 401",
+  "next_retry_at": "2026-12-17 02:05:58",
+  "dead": false
+ },
+ "wex/newwex|https://tv.711933.xyz/iptv.m3u": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-15 02:05:58",
+  "last_fail_at": "2026-12-15 02:05:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-17 02:05:58",
+  "dead": false
  }
 }

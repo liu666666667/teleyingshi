@@ -1,439 +1,62 @@
 {
- "date": "2026-12-15T00:19:52+08:00",
+ "date": "2026-12-15T02:26:22+08:00",
  "baseline_created": false,
  "sites": {
-  "added": 2,
-  "removed": 14,
-  "modified": 74,
+  "added": 5,
+  "removed": 2,
+  "modified": 69,
   "added_list": [
    {
-    "key": "b06",
-    "name": "飞飞资源"
-   },
-   {
-    "key": "cms_qlys",
-    "name": "麒麟 · 影音"
-   }
-  ],
-  "removed_list": [
-   {
-    "key": "biliych",
-    "name": " 🅱‍哔哩┃歌曲🅱‍"
-   },
-   {
-    "key": "编程",
-    "name": "🧒编程┃哔哩 · 内置"
-   },
-   {
-    "key": "bilibili",
-    "name": " 🅱‍哔哩┃合集🅱‍"
-   },
-   {
-    "key": "csp_111BB",
-    "name": "🅱️套餐2┃哔哩 · 内置"
-   },
-   {
-    "key": "360秒播",
-    "name": "速播☆资源"
-   },
-   {
-    "key": "bilixiqu",
-    "name": " 🅱‍哔哩┃戏曲🅱‍"
+    "key": "yiqicao",
+    "name": "一起草🍥"
    },
    {
     "key": "biliys",
     "name": "🅱哔哩┃影视🅱"
    },
    {
-    "key": "歌曲",
-    "name": "🌈歌曲┃哔哩 · 内置"
+    "key": "bilibili",
+    "name": " 🅱‍哔哩┃合集🅱‍"
    },
    {
-    "key": "csp_BBB",
-    "name": "🅱️套餐┃哔哩 · 内置"
+    "key": "bilixiqu",
+    "name": " 🅱‍哔哩┃戏曲🅱‍"
    },
    {
-    "key": "球类",
-    "name": "⚽️球类┃合集 · 内置"
+    "key": "biliych",
+    "name": " 🅱‍哔哩┃歌曲🅱‍"
+   }
+  ],
+  "removed_list": [
+   {
+    "key": "emby_easy",
+    "name": "[Emby]免扫4K · 外部"
    },
    {
-    "key": "ge_bilibili",
-    "name": "🧩💯哔哩合集 · 内置"
-   },
-   {
-    "key": "演唱",
-    "name": "🅰️演唱┃哔哩 · 内置"
-   },
-   {
-    "key": "武术",
-    "name": "🧒武术┃哔哩 · 内置"
-   },
-   {
-    "key": "球星",
-    "name": "⚽️球星┃合集 · 内置"
+    "key": "ge_tengxun",
+    "name": "📺免扫4K-3 · 外部"
    }
   ],
   "modified_list": [
    {
-    "key": "欧乐影院",
-    "name": "🌅歐樂影院♒",
+    "key": "妙笔影院",
+    "name": "妙笔影院",
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️妙笔影院.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️妙笔影院.py"
      }
     ]
    },
    {
-    "key": "CK(VPN)",
-    "name": "🛩CK(VPN)",
+    "key": "多瑙影视",
+    "name": "🈵多瑙影视♒",
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "cms_subo",
-    "name": "速播 · 资源",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0820e221d17afac4239893ffea24e065;md5;0820e221d17afac4239893ffea24e065",
-      "new": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_csp_aote",
-    "name": "😾奥特影视",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "drpy_0",
-    "name": "▣4khdr",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_nmys",
-    "name": "😾农民秒播",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_drpy_od",
-    "name": "🛫欧帝影视(墙外)",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "csp_Sp360",
-    "name": "弹幕 | 360[jar]",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://ghproxy.net/https://github.com/victor1616888/tvbox/blob/main/tvbox.jar",
-      "new": "./deps/auto/32-239s/victor1616888/tvbox/blob/main/tvbox.jar"
-     }
-    ]
-   },
-   {
-    "key": "drpy_4",
-    "name": "▣huya2",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_短剧tv",
-    "name": "😾采集短剧",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "cms_bfzy2",
-    "name": "暴风 · 资源",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0820e221d17afac4239893ffea24e065;md5;0820e221d17afac4239893ffea24e065",
-      "new": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06"
-     }
-    ]
-   },
-   {
-    "key": "csp_hiker_兔小贝",
-    "name": "🌏兔小贝",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar"
-     }
-    ]
-   },
-   {
-    "key": "抖阴破解",
-    "name": "抖阴破解",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️抖阴破解.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️抖阴破解.py"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_csp_XBPQ_kan",
-    "name": "😾爱看影院",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "if101",
-    "name": "🌟if101",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "drpy_18",
-    "name": "▣短视频",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "drpy_17",
-    "name": "▣盘他",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "drpy_5",
-    "name": "▣huyazhibo",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "drpy_8",
-    "name": "▣jrk",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_短剧侠",
-    "name": "😾爱短剧侠",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_drpy_xb",
-    "name": "🛫小宝影视(墙外)",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_zying",
-    "name": "😾追影影视",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "Youtube2",
-    "name": "👉🔥Youtube台灣🎯👈",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/pgYT.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/pgYT.jar"
-     }
-    ]
-   },
-   {
-    "key": "jiujiusese",
-    "name": "久久瑟瑟",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/py_jiujiusese.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/wanfengde/tvbox/main/py_jiujiusese.py"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_csp_秒播",
-    "name": "😾夜猫秒播",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "ikanbotsq",
-    "name": "🈵爱看机器人sq",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "茄子精品",
-    "name": "茄子精品",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茄子精品.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茄子精品.py"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_saohuo",
-    "name": "😾骚火影视",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_热播库",
-    "name": "😾热播库影",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "drpy_13",
-    "name": "▣上头短剧",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "宝片[V2]",
-    "name": "宝片[V2]🏆种子",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_dr_sk100",
-    "name": "😾SK100影视",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "ikanbot3",
-    "name": "爱看机器人3",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
      }
     ]
    },
@@ -443,107 +66,52 @@
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
      }
     ]
    },
    {
-    "key": "csp_hiker_兔小贝2",
-    "name": "🌏兔小贝2",
+    "key": "UM电影[V2]",
+    "name": "UM电影[V2]🏆索尼",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_蘑菇",
+    "name": "😾蘑菇剧场",
     "changes": [
      {
       "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
      }
     ]
    },
    {
-    "key": "茎洞入口",
-    "name": "茎洞入口",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茎洞入口.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茎洞入口.py"
-     }
-    ]
-   },
-   {
-    "key": "555影视[V2]",
-    "name": "555影视[V2]🏆大漠",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "夜貓_天天",
-    "name": "😾天天影视",
+    "key": "夜貓_短剧侠",
+    "name": "😾爱短剧侠",
     "changes": [
      {
       "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
      }
     ]
    },
    {
-    "key": "北极狐[V2]",
-    "name": "北极狐[V2]",
+    "key": "夜貓_drpy_ol",
+    "name": "🛫欧乐影视(墙外)",
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "媚惑山庄",
-    "name": "媚惑山庄",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️媚惑山庄.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️媚惑山庄.py"
-     }
-    ]
-   },
-   {
-    "key": "欧帝影院",
-    "name": "🔥欧帝影院",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "起飞影院",
-    "name": "起飞影院",
-    "changes": [
-     {
-      "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
-     }
-    ]
-   },
-   {
-    "key": "taiee96",
-    "name": "极速 · 零一",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0820e221d17afac4239893ffea24e065;md5;0820e221d17afac4239893ffea24e065",
-      "new": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
      }
     ]
    },
@@ -553,30 +121,41 @@
     "changes": [
      {
       "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
      }
     ]
    },
    {
-    "key": "夜貓_南瓜",
-    "name": "😾南瓜影视",
-    "changes": [
-     {
-      "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
-     }
-    ]
-   },
-   {
-    "key": "炮兵网",
-    "name": "炮兵网",
+    "key": "drpy_18",
+    "name": "▣短视频",
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️炮兵网.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️炮兵网.py"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_drpy_xb",
+    "name": "🛫小宝影视(墙外)",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_电影狗",
+    "name": "😾电影狗影视",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
      }
     ]
    },
@@ -586,19 +165,19 @@
     "changes": [
      {
       "field": "jar",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
      }
     ]
    },
    {
-    "key": "fanqecms",
-    "name": "番茄 · 零零",
+    "key": "夜貓_天天",
+    "name": "😾天天影视",
     "changes": [
      {
       "field": "jar",
-      "old": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0820e221d17afac4239893ffea24e065;md5;0820e221d17afac4239893ffea24e065",
-      "new": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
      }
     ]
    },
@@ -608,8 +187,382 @@
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️黄上黄.py",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️黄上黄.py"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️黄上黄.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️黄上黄.py"
+     }
+    ]
+   },
+   {
+    "key": "drpy_5",
+    "name": "▣huyazhibo",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_热播库",
+    "name": "😾热播库影",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_4k影视",
+    "name": "😾4K影视",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "csp_hiker_兔小贝",
+    "name": "🌏兔小贝",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_YMduanju",
+    "name": "😾夜猫短剧",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_csp_秒播",
+    "name": "😾夜猫秒播",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_dr_sk100",
+    "name": "😾SK100影视",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy_0",
+    "name": "▣4khdr",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy_17",
+    "name": "▣盘他",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "if101",
+    "name": "🌟if101",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy_4",
+    "name": "▣huya2",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy__豆瓣",
+    "name": "豆瓣🏛[DRPY]",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy_15",
+    "name": "▣有声小说吧",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_短剧tv",
+    "name": "😾采集短剧",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_茶狐",
+    "name": "😾茶狐影视",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "茎洞入口",
+    "name": "茎洞入口",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茎洞入口.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茎洞入口.py"
+     }
+    ]
+   },
+   {
+    "key": "日久生情",
+    "name": "日久生情",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️日久生情.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️日久生情.py"
+     }
+    ]
+   },
+   {
+    "key": "茄子精品",
+    "name": "茄子精品",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茄子精品.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️茄子精品.py"
+     }
+    ]
+   },
+   {
+    "key": "媚惑山庄",
+    "name": "媚惑山庄",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️媚惑山庄.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️媚惑山庄.py"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_黑狐",
+    "name": "😾黑狐影视",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "起飞影院",
+    "name": "起飞影院",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "炮兵网",
+    "name": "炮兵网",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️炮兵网.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️炮兵网.py"
+     }
+    ]
+   },
+   {
+    "key": "jiujiusese",
+    "name": "久久瑟瑟",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/wanfengde/tvbox/main/py_jiujiusese.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/py_jiujiusese.py"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_nmys",
+    "name": "😾农民秒播",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_csp_红狐狸影视",
+    "name": "😾狐狸影视",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_小镇",
+    "name": "😾电影小镇",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "欧帝影院",
+    "name": "🔥欧帝影院",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "夜貓_南瓜",
+    "name": "😾南瓜影视",
+    "changes": [
+     {
+      "field": "jar",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar"
+     }
+    ]
+   },
+   {
+    "key": "drpy_13",
+    "name": "▣上头短剧",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "CK(VPN)",
+    "name": "🛩CK(VPN)",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy_8",
+    "name": "▣jrk",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "drpy_14",
+    "name": "▣兔小贝",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js"
+     }
+    ]
+   },
+   {
+    "key": "抖阴破解",
+    "name": "抖阴破解",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️抖阴破解.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️抖阴破解.py"
+     }
+    ]
+   },
+   {
+    "key": "熟妇公寓",
+    "name": "熟妇公寓",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️熟妇公寓.py",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/jwarrenrzflynn/TVpy/main/py/18㊙️熟妇公寓.py"
      }
     ]
    },
@@ -619,8 +572,19 @@
     "changes": [
      {
       "field": "api",
-      "old": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/lf_search3_min.js",
-      "new": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/lf_search3_min.js"
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/lf_search3_min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/lf_search3_min.js"
+     }
+    ]
+   },
+   {
+    "key": "欧乐影院",
+    "name": "🌅歐樂影院♒",
+    "changes": [
+     {
+      "field": "api",
+      "old": "https://git.820828.xyz/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js",
+      "new": "https://gh.sixyin.com/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js"
      }
     ]
    }
@@ -631,9 +595,9 @@
   "removed": 25
  },
  "quality": {
-  "searchable_prev": 3628,
-  "searchable_curr": 3625,
-  "searchable_delta": -3,
+  "searchable_prev": 3625,
+  "searchable_curr": 3628,
+  "searchable_delta": 3,
   "avg_speed_ms_prev": 1044.0,
   "avg_speed_ms_curr": 1044.0,
   "avg_speed_delta": 0.0
