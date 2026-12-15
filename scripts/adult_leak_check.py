@@ -259,7 +259,7 @@ def scan_zip(path, hits, wl=()):
                     hits.append({"file": path, "where": "zip-name",
                                  "kind": "name", "value": nm,
                                  "rule": la.adult_rule_of(os.path.basename(nm)) or "source_pattern"})
-                if nm.lower().endswith((".json", ".txt", ".m3u", ".html")):
+                if nm.lower().endswith((".txt", ".m3u", ".html")):
                     try:
                         txt = z.read(info).decode("utf-8", errors="replace")
                     except Exception:  # noqa: BLE001
@@ -268,7 +268,7 @@ def scan_zip(path, hits, wl=()):
                         hits.append({"file": path, "where": "zip:%s@%d" % (nm, m.start()),
                                      "kind": "text", "value": m.group(0)[:60],
                                      "rule": "source_pattern"})
-                    if nm.lower().endswith(".json"):
+                if nm.lower().endswith(".json"):
                         try:
                             doc = json.loads(txt)
                         except Exception:  # noqa: BLE001
