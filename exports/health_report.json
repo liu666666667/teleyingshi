@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T02:26:22",
+ "generated_at": "2026-12-15T04:26:18",
  "is_baseline": false,
  "vod": {
-  "total": 8603,
+  "total": 8604,
   "summary": {
    "healthy": 269,
    "degraded": 1684,
-   "unknown": 6217,
+   "unknown": 6218,
    "dead": 433
   },
   "new": [
    {
-    "key": "yiqicao",
-    "name": "一起草🍥",
+    "key": "pigo",
+    "name": "🎧皮狗DJ站 · 外部",
     "health": "unknown"
    }
   ],
@@ -209,20 +209,66 @@
   }
  },
  "live": {
-  "total": 1535,
+  "total": 1544,
   "summary": {
-   "degraded": 571,
-   "healthy": 496,
-   "unknown": 426,
-   "dead": 42
+   "degraded": 576,
+   "healthy": 500,
+   "unknown": 425,
+   "dead": 43
   },
   "counts": {
-   "new": 0,
+   "new": 9,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
-  "new": [],
+  "new": [
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+    "name": "我的直播(自建·周更)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
+    "name": "中文直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+    "name": "IPTV_IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "name": "myIPTV_IPv4",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+    "name": "myIPTV_IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+    "name": "范明明IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+    "name": "YueChan直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+    "name": "BigBigGrandG",
+    "health": "healthy"
+   },
+   {
+    "key": "https://ghproxy.felicity.land/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "name": "Free-TV全球",
+    "health": "healthy"
+   }
+  ],
   "down": []
  }
 }
