@@ -149,16 +149,17 @@ function files(c){
     {label:"per-jar 分组索引",file:"catvod/index.json",note:"单站自带 jar 的分组配置"}
   ];
   return [
-    {label:"推荐版 · 4 站",file:c+"/video-recommended.json",note:"CMS：巨量/西瓜/大众/金鹰（均有分类+搜索；金鹰低码率）"},
-    {label:"全量版 · 149 站",file:c+"/video-full.json",note:"CMS 7 + DRPY 12 + Spider 130（能力参差）"},
-    {label:"1080P 备选池 · 6 站",file:c+"/video-1080p.json",note:"实测 1080P；池内按码率/起播排序"},
-    {label:"720P 备选池 · 7 站",file:c+"/video-720p.json",note:"实测 720P；CMS + CSP"},
-    {label:"SD 备选池 · 49 站",file:c+"/video-sd.json",note:"实测标清；含短剧/教育"}
+    {label:"推荐版",file:c+"/video-recommended.json",live:"站",note:"CMS：巨量/西瓜/大众/金鹰（均有分类+搜索）"},
+    {label:"全量版",file:c+"/video-full.json",live:"站",note:"CMS + DRPY + Spider（能力参差）"},
+    {label:"1080P 备选池",file:c+"/video-1080p.json",live:"站",note:"实测 1080P；池内按码率/起播排序"},
+    {label:"720P 备选池",file:c+"/video-720p.json",live:"站",note:"实测 720P；CMS + CSP"},
+    {label:"SD 备选池",file:c+"/video-sd.json",live:"站",note:"实测标清；含短剧/教育"}
   ];
 }
 function card(c){
   const x=CLIENTS[c];
-  const items=files(c).map(f=>`<div class="card"><span class="tag">${esc(f.note)}</span><h3>${esc(f.label)}</h3><code>${esc(url(f.file))}</code><div class="row"><button class="copy" data-copy="${esc(url(f.file))}">复制链接</button><a class="open" href="${esc(url(f.file))}" target="_blank" rel="noopener">打开</a></div></div>`).join("");
+  const items=files(c).map(f=>`<div class="card"><span class="tag">${esc(f.note)}</span><h3>${esc(f.label)} · <span id="cnt-${c}-${f.file.split("/").pop().replace(".json","")}">…</span></h3><code>${esc(url(f.file))}</code><div class="row"><button class="copy" data-copy="${esc(url(f.file))}">复制链接</button><a class="open" href="${esc(url(f.file))}" target="_blank" rel="noopener">打开</a></div></div>`).join("");
+  files(c).forEach(f=>{fetch(url(f.file)).then(r=>r.json()).then(d=>{const n=(d.sites||[]).length;const el=document.getElementById("cnt-"+c+"-"+f.file.split("/").pop().replace(".json",""));if(el&&n)el.textContent=n+" "+f.live;}).catch(()=>{});});
   return `<div class="pane ${c===active?"active":""}" id="pane-${c}"><div class="pane-head"><h2>${esc(x.name)}</h2><p>${esc(x.forms)}</p></div><div class="cards">${items}</div><p class="note">${esc(x.desc)}</p></div>`;
 }
 function render(){
