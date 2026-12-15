@@ -83,10 +83,11 @@ class BuildDistTest(unittest.TestCase):
         self.assertIn({"group": "p1080", "key": "c", "reason": "verdict_dead"}, rep["dropped"])
         idx = json.load(open(os.path.join(r, "dist", "ecosystems", "index.json"), encoding="utf-8"))
         self.assertEqual(idx["clients"]["tvbox"]["counts"],
-                         {"recommended": 2, "full": 4, "q1080": 1, "q720": 2, "qsd": 1})
+                         {"recommended": 2, "full": 9, "q1080": 1, "q720": 2, "qsd": 1})
         full = json.load(open(os.path.join(r, "dist", "ecosystems", "tvbox",
                                            "video-full.json"), encoding="utf-8"))
-        self.assertEqual([x["key"] for x in full["sites"]], ["c1", "g2", "g3", "d2"])
+        self.assertEqual([x["key"] for x in full["sites"]],
+                         ["c1", "g2", "g3", "d2", "a", "c", "d", "f"])
         fres = rep.get("full") or {}
         self.assertEqual(fres["before"], 4)
         self.assertIn({"key": "g1", "form": "csp", "reason": "probe_C1"}, fres["dropped"])
