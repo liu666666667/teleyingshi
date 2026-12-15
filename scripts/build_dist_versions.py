@@ -66,6 +66,8 @@ def rebuild_full(root, tv_sites, verdicts, sites_by_key):
         else:
             kept.append(normalize_site(site))
     have = {s.get("key") for s in kept}
+    # CMS 候补配额改为 tvbox.json 全集 CMS 数：活的新站（含 zj-）全进产物
+    quota["cms"] = max(quota["cms"], sum(1 for s in tv_sites if form_of(s) == "cms"))
     added = []
     # 同形态候补
     csp_cands = sorted([x for x in csp_probe.values() if x.get("level") in ("C5", "C4", "C3")],
