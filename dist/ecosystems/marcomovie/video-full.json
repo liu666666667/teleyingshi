@@ -2114,6 +2114,15 @@
    "group": "综合-采集站"
   },
   {
+   "key": "最大",
+   "name": "最大(切)",
+   "type": 0,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/at/xml",
+   "searchable": 1,
+   "changeable": 1,
+   "group": "综合-采集站"
+  },
+  {
    "key": "黑色影视",
    "name": "💞黑色影视💞",
    "type": 1,
@@ -2123,12 +2132,13 @@
    "searchable": 1
   },
   {
-   "key": "最大",
-   "name": "最大(切)",
+   "key": "金鷹网",
+   "name": "🌕金鷹jyz",
    "type": 0,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/at/xml",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
    "searchable": 1,
-   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
    "group": "综合-采集站"
   },
   {
@@ -2149,16 +2159,6 @@
    "key": "鸡坤-2",
    "type": 1,
    "name": "[137ms|zy] 🍊鸡坤",
-   "group": "综合-采集站"
-  },
-  {
-   "key": "金鷹网",
-   "name": "🌕金鷹jyz",
-   "type": 0,
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
    "group": "综合-采集站"
   },
   {
@@ -2219,6 +2219,24 @@
    "group": "综合-采集站"
   },
   {
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "key": "3a565658ffb7ec926e61756240866e64",
+   "name": "30-无尽",
+   "type": 1,
+   "group": "综合-采集站",
+   "searchable": 1
+  },
+  {
+   "key": "豪华",
+   "name": "🌅豪华hh",
+   "type": 0,
+   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/xml",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
    "key": "tim_lzi",
    "name": "⚡ 量子秒播 [902ms]",
    "type": 1,
@@ -2255,12 +2273,15 @@
    "group": "综合-采集站"
   },
   {
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "key": "3a565658ffb7ec926e61756240866e64",
-   "name": "30-无尽",
+   "key": "cdn_dzzyapi_com",
+   "name": "cdn_dzzyapi_com",
    "type": 1,
-   "group": "综合-采集站",
-   "searchable": 1
+   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fcdn.dzzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "group": "综合-采集站"
   },
   {
    "key": "鲨鱼资源",
@@ -2270,16 +2291,6 @@
    "changeable": 1,
    "group": "综合-采集站",
    "searchable": 1
-  },
-  {
-   "key": "豪华",
-   "name": "🌅豪华hh",
-   "type": 0,
-   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/xml",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
   },
   {
    "key": "鲨鱼影视",
@@ -2298,17 +2309,6 @@
    "ext": "proxy",
    "group": "综合-采集站",
    "searchable": 1
-  },
-  {
-   "key": "cdn_dzzyapi_com",
-   "name": "cdn_dzzyapi_com",
-   "type": 1,
-   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fcdn.dzzyapi.com%2Fapi.php%2Fprovide%2Fvod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "group": "综合-采集站"
   },
   {
    "key": "暴风资源2",
@@ -2372,25 +2372,6 @@
    "group": "综合-采集站"
   },
   {
-   "key": "精品资源站",
-   "name": "精品 | 采集",
-   "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod/",
-   "ext": "proxy",
-   "group": "综合-采集站",
-   "searchable": 1
-  },
-  {
-   "searchable": 1,
-   "search": 1,
-   "quickSearch": 1,
-   "api": "https://www.jingpinx.com//api.php/provide/vod/",
-   "key": "精品",
-   "type": 1,
-   "name": "[137ms|zy] 🍊精品🪜",
-   "group": "综合-采集站"
-  },
-  {
    "key": "caiji_8",
    "name": "无尽资源",
    "type": 1,
@@ -2398,17 +2379,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "fqzyme-3689",
-   "name": "番茄",
-   "type": 1,
-   "api": "https://fqzy.me/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "",
    "group": "综合-采集站"
   },
   {
@@ -2448,13 +2418,33 @@
    "group": "综合-采集站"
   },
   {
-   "key": "fqzy资源",
-   "name": "💞国产资源💞",
+   "key": "精品资源站",
+   "name": "精品 | 采集",
    "type": 1,
-   "api": "https://fqzy.me//api.php/provide/vod/?ac=list",
-   "quickSearch": 1,
+   "api": "https://www.jingpinx.com/api.php/provide/vod/",
+   "ext": "proxy",
+   "group": "综合-采集站",
+   "searchable": 1
+  },
+  {
    "searchable": 1,
-   "filterable": 0,
+   "search": 1,
+   "quickSearch": 1,
+   "api": "https://www.jingpinx.com//api.php/provide/vod/",
+   "key": "精品",
+   "type": 1,
+   "name": "[137ms|zy] 🍊精品🪜",
+   "group": "综合-采集站"
+  },
+  {
+   "key": "fqzyme-3689",
+   "name": "番茄",
+   "type": 1,
+   "api": "https://fqzy.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "",
    "group": "综合-采集站"
   },
   {
@@ -2520,6 +2510,16 @@
    "filterable": 1,
    "changeable": 1,
    "ext": "https://wujinzy.com",
+   "group": "综合-采集站"
+  },
+  {
+   "key": "fqzy资源",
+   "name": "💞国产资源💞",
+   "type": 1,
+   "api": "https://fqzy.me//api.php/provide/vod/?ac=list",
+   "quickSearch": 1,
+   "searchable": 1,
+   "filterable": 0,
    "group": "综合-采集站"
   },
   {
@@ -2654,6 +2654,16 @@
    "group": "综合-采集站"
   },
   {
+   "key": "site_1788070701483",
+   "name": "电影天堂",
+   "type": 0,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
    "key": "魔都",
    "name": "🥇💢魔都✨",
    "type": 0,
@@ -2671,6 +2681,33 @@
    "group": "综合-采集站"
   },
   {
+   "key": "a红牛资源",
+   "name": "🐂红牛┃采集",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "changeable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "港澳剧",
+    "日剧",
+    "欧美剧",
+    "台湾剧",
+    "泰剧",
+    "韩剧",
+    "纪录片",
+    "动漫电影"
+   ],
+   "group": "综合-采集站"
+  },
+  {
    "key": "xiaoji",
    "name": "小鸡┃采集",
    "type": 1,
@@ -2681,24 +2718,12 @@
    "group": "综合-采集站"
   },
   {
-   "key": "非凡网",
-   "name": "🔥非凡ff",
-   "type": 0,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "site_1788070701483",
-   "name": "电影天堂",
-   "type": 0,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
+   "api": "http://ffzy3.tv/api.php/provide/vod/",
+   "key": "73b5c89acc8a7c24118857fc514e9218",
+   "name": "6-非凡",
+   "type": 1,
+   "group": "综合-采集站",
+   "searchable": 1
   },
   {
    "key": "tim_bfzy",
@@ -2763,87 +2788,10 @@
    "group": "综合-采集站"
   },
   {
-   "key": "a红牛资源",
-   "name": "🐂红牛┃采集",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "港澳剧",
-    "日剧",
-    "欧美剧",
-    "台湾剧",
-    "泰剧",
-    "韩剧",
-    "纪录片",
-    "动漫电影"
-   ],
-   "group": "综合-采集站"
-  },
-  {
-   "api": "http://ffzy3.tv/api.php/provide/vod/",
-   "key": "73b5c89acc8a7c24118857fc514e9218",
-   "name": "6-非凡",
-   "type": 1,
-   "group": "综合-采集站",
-   "searchable": 1
-  },
-  {
-   "key": "app_bfzyapi_com",
-   "name": "app_bfzyapi_com",
-   "type": 1,
-   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fapp.bfzyapi.com%2Fapi.php%2Fprovide%2Fvod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "cms_bfzy2",
-   "name": "暴风 · 资源",
-   "type": 1,
-   "api": "https://bfzy2.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "jar": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06",
-   "group": "综合-采集站"
-  },
-  {
-   "key": "cms_77791ef6",
-   "name": "魔都资源",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "s03",
-   "name": "360资源",
-   "type": 1,
-   "api": "https://360zyzz.com/api.php/provide/vod?ac=detail&at=json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "bfzy",
-   "name": "暴风资源",
-   "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+   "key": "非凡网",
+   "name": "🔥非凡ff",
+   "type": 0,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -2871,6 +2819,48 @@
    "group": "综合-采集站"
   },
   {
+   "key": "app_bfzyapi_com",
+   "name": "app_bfzyapi_com",
+   "type": 1,
+   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fapp.bfzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "cms_77791ef6",
+   "name": "魔都资源",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=detail",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "cms_bfzy2",
+   "name": "暴风 · 资源",
+   "type": 1,
+   "api": "https://bfzy2.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06",
+   "group": "综合-采集站"
+  },
+  {
+   "key": "s03",
+   "name": "360资源",
+   "type": 1,
+   "api": "https://360zyzz.com/api.php/provide/vod?ac=detail&at=json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
    "key": "ffzy",
    "name": "非凡影视",
    "type": 1,
@@ -2881,41 +2871,22 @@
    "group": "综合-采集站"
   },
   {
-   "key": "cms_740e5d81",
-   "name": "暴风资源",
-   "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod/?ac=detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "d1_量子资源",
-   "name": "量子资源(切)",
-   "type": 1,
-   "api": "http://cj.lziapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "cms_mdzy2",
-   "name": "★魔都m3u8",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/from/modum3u8/ac/detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "group": "综合-采集站"
-  },
-  {
    "api": "http://ffzy5.tv/api.php/provide/vod/",
    "key": "c175280641d5263f0d0d9cbfab0162c3",
    "name": "13-非凡",
    "type": 1,
    "group": "综合-采集站",
    "searchable": 1
+  },
+  {
+   "key": "bfzy",
+   "name": "暴风资源",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
   },
   {
    "key": "csp_xml_光速",
@@ -2990,13 +2961,32 @@
    "group": "综合-采集站"
   },
   {
-   "key": "live012",
-   "name": "暴风资源2",
+   "key": "cms_740e5d81",
+   "name": "暴风资源",
    "type": 1,
-   "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
+   "api": "https://bfzyapi.com/api.php/provide/vod/?ac=detail",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "d1_量子资源",
+   "name": "量子资源(切)",
+   "type": 1,
+   "api": "http://cj.lziapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "cms_mdzy2",
+   "name": "★魔都m3u8",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/from/modum3u8/ac/detail",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
    "group": "综合-采集站"
   },
   {
@@ -3033,6 +3023,46 @@
    "group": "综合-采集站"
   },
   {
+   "key": "jinyingzy.com",
+   "name": "🎬金鹰点播",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "cms_b76a940e",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=detail",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "s23",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod?ac=detail&at=json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "live012",
+   "name": "暴风资源2",
+   "type": 1,
+   "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
    "key": "如意影视11",
    "name": "如意影视",
    "api": "http://cj.rycjapi.com/api.php/provide/vod",
@@ -3043,16 +3073,6 @@
    "quick": 0,
    "group": "综合-采集站",
    "searchable": 1
-  },
-  {
-   "key": "cms_c8af26ef",
-   "name": "量子资源",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/?ac=detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
   },
   {
    "key": "量子m3u8資源",
@@ -3081,30 +3101,10 @@
    "group": "综合-采集站"
   },
   {
-   "key": "jinyingzy.com",
-   "name": "🎬金鹰点播",
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "key": "cms_c8af26ef",
+   "name": "量子资源",
    "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "cms_b76a940e",
-   "name": "红牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "s23",
-   "name": "红牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod?ac=detail&at=json",
+   "api": "https://cj.lziapi.com/api.php/provide/vod/?ac=detail",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -3191,23 +3191,12 @@
    "group": "综合-采集站"
   },
   {
-   "key": "cms_bfzy",
-   "name": "★暴风资源",
-   "type": 1,
-   "api": "https://apibfzy.com/api.php/provide/vod/ac/detail",
+   "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+   "key": "a758bb61ad33c8750290eb6483cb5fd5",
+   "name": "77-电影天堂*",
+   "quickSearch": 0,
    "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "apibfzy_com",
-   "name": "APIBFZY资源",
    "type": 1,
-   "api": "https://apibfzy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
    "group": "综合-采集站"
   },
   {
@@ -3244,15 +3233,6 @@
    "searchable": 1
   },
   {
-   "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
-   "key": "a758bb61ad33c8750290eb6483cb5fd5",
-   "name": "77-电影天堂*",
-   "quickSearch": 0,
-   "searchable": 1,
-   "type": 1,
-   "group": "综合-采集站"
-  },
-  {
    "key": "红牛",
    "name": "🏆红牛hn",
    "type": 0,
@@ -3273,23 +3253,23 @@
    "group": "综合-采集站"
   },
   {
-   "key": "moduzy",
-   "name": "魔都影视",
-   "api": "https://www.moduzy.com/api.php/provide/vod",
+   "key": "cms_bfzy",
+   "name": "★暴风资源",
    "type": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod/ac/detail",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
+   "changeable": 0,
    "group": "综合-采集站"
   },
   {
-   "key": "如意采集资源",
-   "name": "如意｜采集",
+   "key": "apibfzy_com",
+   "name": "APIBFZY资源",
    "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/at/json/",
-   "playerType": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod",
    "searchable": 1,
-   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
    "group": "综合-采集站"
   },
   {
@@ -3389,14 +3369,6 @@
    "group": "综合-采集站"
   },
   {
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-   "key": "7e324c0872c13fd329e818c33a659046",
-   "name": "10-如意",
-   "type": 1,
-   "group": "综合-采集站",
-   "searchable": 1
-  },
-  {
    "key": "tim_hhzy",
    "name": "⚡ 火狐秒播 [372ms]",
    "type": 1,
@@ -3445,14 +3417,32 @@
    "searchable": 1
   },
   {
-   "key": "量子资源",
-   "name": "🌼量子┃影视🌼",
+   "key": "moduzy",
+   "name": "魔都影视",
+   "api": "https://www.moduzy.com/api.php/provide/vod",
    "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0,
+   "filterable": 1,
    "group": "综合-采集站"
+  },
+  {
+   "key": "如意采集资源",
+   "name": "如意｜采集",
+   "type": 1,
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/at/json/",
+   "playerType": 1,
+   "searchable": 1,
+   "changeable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "key": "7e324c0872c13fd329e818c33a659046",
+   "name": "10-如意",
+   "type": 1,
+   "group": "综合-采集站",
+   "searchable": 1
   },
   {
    "key": "site_mwek7dk983bmn",
@@ -3473,20 +3463,20 @@
    "searchable": 1
   },
   {
-   "key": "live077",
-   "name": "厂长采集",
+   "key": "dyttzy",
+   "name": "电影天堂",
    "type": 1,
-   "api": "https://api.changzhang.tv/api.php/provide/vod",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "group": "综合-采集站"
   },
   {
-   "key": "dyttzy",
-   "name": "电影天堂",
+   "key": "live077",
+   "name": "厂长采集",
    "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://api.changzhang.tv/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -3500,6 +3490,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "量子资源",
+   "name": "🌼量子┃影视🌼",
+   "type": 1,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
    "group": "综合-采集站"
   },
   {
@@ -3547,13 +3547,13 @@
    "group": "综合-采集站"
   },
   {
-   "key": "ibox_ry",
-   "name": "iBox·如意资源",
+   "key": "ukzy",
+   "name": "优酷资源",
    "type": 1,
-   "api": "https://cj.rytvapi.com/api.php/provide/vod/from/rym3u8/",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
+   "filterable": 0,
    "group": "综合-采集站"
   },
   {
@@ -3564,16 +3564,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "ukzy",
-   "name": "优酷资源",
-   "type": 1,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
    "group": "综合-采集站"
   },
   {
@@ -3607,10 +3597,10 @@
    "group": "综合-采集站"
   },
   {
-   "key": "s27",
-   "name": "🍀┃天堂┃资源",
+   "key": "ibox_ry",
+   "name": "iBox·如意资源",
    "type": 1,
-   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "api": "https://cj.rytvapi.com/api.php/provide/vod/from/rym3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -3623,6 +3613,25 @@
    "api": "https://api.1080zyku.com/api.php/provide/vod/?ac=detail",
    "searchable": 1,
    "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "s27",
+   "name": "🍀┃天堂┃资源",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "sbe0af2",
+   "name": "小肥羊的点播台",
+   "type": 1,
+   "api": "https://caiji.mgzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
    "filterable": 1,
    "group": "综合-采集站"
   },
@@ -3641,15 +3650,6 @@
    },
    "group": "综合-采集站",
    "searchable": 1
-  },
-  {
-   "key": "sbe0af2",
-   "name": "小肥羊的点播台",
-   "type": 1,
-   "api": "https://caiji.mgzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
   },
   {
    "api": "http://ffzy4.tv/api.php/provide/vod/",
@@ -3700,6 +3700,26 @@
    "group": "综合-采集站"
   },
   {
+   "key": "U酷網",
+   "name": "🏆U酷",
+   "type": 1,
+   "api": "https://api.ukuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "cms_6b89937e",
+   "name": "U酷资源",
+   "type": 1,
+   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=detail",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
    "key": "s14",
    "name": "虎牙资源",
    "type": 1,
@@ -3746,15 +3766,6 @@
    "group": "综合-采集站"
   },
   {
-   "key": "iQIYI采集网",
-   "name": "iQIYI｜采集",
-   "type": 1,
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "group": "综合-采集站"
-  },
-  {
    "key": "cms_ffbd9b46",
    "name": "新浪资源",
    "type": 1,
@@ -3782,17 +3793,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "bhziyuancom-9ae9",
-   "name": "百花",
-   "type": 1,
-   "api": "https://bhziyuan.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "",
    "group": "综合-采集站"
   },
   {
@@ -3832,33 +3832,32 @@
    "group": "综合-采集站"
   },
   {
-   "key": "U酷網",
-   "name": "🏆U酷",
+   "key": "bhziyuancom-9ae9",
+   "name": "百花",
    "type": 1,
-   "api": "https://api.ukuapi.com/api.php/provide/vod/",
+   "api": "https://bhziyuan.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "ext": "",
    "group": "综合-采集站"
   },
   {
-   "key": "cms_6b89937e",
-   "name": "U酷资源",
+   "key": "iQIYI采集网",
+   "name": "iQIYI｜采集",
    "type": 1,
-   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=detail",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
    "group": "综合-采集站"
   },
   {
-   "key": "cms_a93e240b",
-   "name": "速播资源",
-   "type": 1,
-   "api": "https://subocaiji.com/api.php/provide/vod/?ac=detail",
+   "key": "U酷资源-2",
+   "name": "[322ms|我的] U酷资源",
+   "type": 0,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
    "group": "综合-采集站"
   },
   {
@@ -3869,6 +3868,16 @@
    "changeable": 1,
    "group": "综合-采集站",
    "searchable": 1
+  },
+  {
+   "key": "cms_a93e240b",
+   "name": "速播资源",
+   "type": 1,
+   "api": "https://subocaiji.com/api.php/provide/vod/?ac=detail",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
   },
   {
    "key": "caiji_20",
@@ -3963,53 +3972,6 @@
    "group": "综合-采集站"
   },
   {
-   "key": "U酷资源-2",
-   "name": "[322ms|我的] U酷资源",
-   "type": 0,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
-   "searchable": 1,
-   "quickSearch": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-   "key": "acd47931ed9a83e500f70bbb7c5c0c2b",
-   "name": "54-奇艺",
-   "type": 1,
-   "group": "综合-采集站",
-   "searchable": 1
-  },
-  {
-   "key": "muji",
-   "name": "母鸡资源",
-   "type": 1,
-   "api": "https://mujiziyuan07.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "cms_8d21a3f1",
-   "name": "飞飞资源",
-   "type": 1,
-   "api": "https://ffzy5.tv/api.php/provide/vod/?ac=detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "e743537b66dc4d8932f3a3800fdb7477",
-   "name": "37-豪华",
-   "api": "https://www.haohuazy.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
    "key": "yzzyCMS",
    "name": "👭优质资源👭",
    "type": 1,
@@ -4023,26 +3985,6 @@
    "name": "🔥優質zyk",
    "type": 0,
    "api": "https://api.1080zyku.com/inc/api.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "csp_xml_非凡资源-2",
-   "name": "[367ms|直播] 🐝非凡资源",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
-   "playUrl": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "s20",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/json/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -4085,14 +4027,41 @@
    "group": "综合-采集站"
   },
   {
-   "key": "cms_subo",
-   "name": "速播 · 资源",
+   "key": "cms_8d21a3f1",
+   "name": "飞飞资源",
    "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod/",
+   "api": "https://ffzy5.tv/api.php/provide/vod/?ac=detail",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06",
+   "group": "综合-采集站"
+  },
+  {
+   "key": "e743537b66dc4d8932f3a3800fdb7477",
+   "name": "37-豪华",
+   "api": "https://www.haohuazy.com/api.php/provide/vod/",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+   "key": "acd47931ed9a83e500f70bbb7c5c0c2b",
+   "name": "54-奇艺",
+   "type": 1,
+   "group": "综合-采集站",
+   "searchable": 1
+  },
+  {
+   "key": "muji",
+   "name": "母鸡资源",
+   "type": 1,
+   "api": "https://mujiziyuan07.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
    "group": "综合-采集站"
   },
   {
@@ -4143,13 +4112,34 @@
    "group": "综合-采集站"
   },
   {
-   "key": "site_1788420456236",
-   "name": "爱奇艺",
-   "type": 0,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "key": "csp_xml_非凡资源-2",
+   "name": "[367ms|直播] 🐝非凡资源",
+   "type": 1,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
+   "playUrl": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "s20",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/json/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "cms_subo",
+   "name": "速播 · 资源",
+   "type": 1,
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://files.zohopublic.com.cn/public/workdrive-public/download/gd5ic01b6d4922692401eac6018178d033d06",
    "group": "综合-采集站"
   },
   {
@@ -4214,13 +4204,13 @@
    "group": "综合-采集站"
   },
   {
-   "key": "site_1788302425440",
-   "name": "非凡",
-   "type": 0,
-   "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
+   "key": "cms_bdzy",
+   "name": "★百度资源",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/ac/detail",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
+   "changeable": 0,
    "group": "综合-采集站"
   },
   {
@@ -4234,10 +4224,20 @@
    "group": "综合-采集站"
   },
   {
-   "key": "iqiyi",
-   "name": "iqiyi资源",
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
-   "type": 1,
+   "key": "site_1788420456236",
+   "name": "爱奇艺",
+   "type": 0,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "site_1788302425440",
+   "name": "非凡",
+   "type": 0,
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -4255,59 +4255,19 @@
    "group": "综合-采集站"
   },
   {
-   "key": "cms_bdzy",
-   "name": "★百度资源",
+   "key": "cms_ef763a83",
+   "name": "百度云资源",
    "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/ac/detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "site_1788023706071",
-   "name": "非凡",
-   "type": 0,
-   "api": "http://api.ffzyapi.com/api.php/provide/vod/from/feifan/at/xml/",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=detail",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "group": "综合-采集站"
   },
   {
-   "key": "iqyzy",
-   "name": "爱奇艺资源",
-   "type": 1,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "ffzy2",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "csp_xml_c01",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "http://ffzy1.tv/api.php/provide/vod/?ac=detail",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "1080zyk4.com",
-   "name": "🎬优质资源",
-   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "key": "iqiyi",
+   "name": "iqiyi资源",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
    "type": 1,
    "searchable": 1,
    "quickSearch": 1,
@@ -4349,13 +4309,53 @@
    "group": "综合-采集站"
   },
   {
-   "key": "cms_ef763a83",
-   "name": "百度云资源",
+   "key": "1080zyk4.com",
+   "name": "🎬优质资源",
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
    "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=detail",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "site_1788023706071",
+   "name": "非凡",
+   "type": 0,
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/from/feifan/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "ffzy2",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "csp_xml_c01",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "http://ffzy1.tv/api.php/provide/vod/?ac=detail",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-采集站"
+  },
+  {
+   "key": "iqyzy",
+   "name": "爱奇艺资源",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
    "group": "综合-采集站"
   },
   {
@@ -4369,20 +4369,20 @@
    "group": "综合-采集站"
   },
   {
-   "key": "非凡影视-2",
-   "name": "[590ms|5] 非凡影视",
-   "type": 0,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "key": "live079",
+   "name": "电影天堂·www.dyttzy3",
+   "type": 1,
+   "api": "https://www.dyttzy3.tv/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "group": "综合-采集站"
   },
   {
-   "key": "live079",
-   "name": "电影天堂·www.dyttzy3",
-   "type": 1,
-   "api": "https://www.dyttzy3.tv/api.php/provide/vod",
+   "key": "非凡影视-2",
+   "name": "[590ms|5] 非凡影视",
+   "type": 0,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -5431,35 +5431,6 @@
    "group": "综合-采集站"
   },
   {
-   "key": "Wwzy",
-   "name": "如意┃资源",
-   "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "国产剧",
-    "国产动漫",
-    "大陆综艺",
-    "港台综艺",
-    "香港剧",
-    "台湾剧",
-    "日本剧",
-    "欧美剧",
-    "泰国剧",
-    "日本动漫",
-    "日本综艺",
-    "综艺频道",
-    "新马泰综艺",
-    "纪录片",
-    "科幻片",
-    "喜剧片",
-    "战争片"
-   ],
-   "group": "综合-采集站"
-  },
-  {
    "key": "suonizy",
    "name": "索尼资源",
    "type": 1,
@@ -5487,6 +5458,35 @@
     "综艺",
     "短剧",
     "记录片"
+   ],
+   "group": "综合-采集站"
+  },
+  {
+   "key": "Wwzy",
+   "name": "如意┃资源",
+   "type": 1,
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "国产剧",
+    "国产动漫",
+    "大陆综艺",
+    "港台综艺",
+    "香港剧",
+    "台湾剧",
+    "日本剧",
+    "欧美剧",
+    "泰国剧",
+    "日本动漫",
+    "日本综艺",
+    "综艺频道",
+    "新马泰综艺",
+    "纪录片",
+    "科幻片",
+    "喜剧片",
+    "战争片"
    ],
    "group": "综合-采集站"
   },
