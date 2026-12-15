@@ -269,6 +269,10 @@ def scan_zip(path, hits, wl=()):
                                      "kind": "text", "value": m.group(0)[:60],
                                      "rule": "source_pattern"})
                 if nm.lower().endswith(".json"):
+                    try:
+                        txt = z.read(info).decode("utf-8", errors="replace")
+                    except Exception:  # noqa: BLE001
+                        continue
                         try:
                             doc = json.loads(txt)
                         except Exception:  # noqa: BLE001
