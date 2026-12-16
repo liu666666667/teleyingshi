@@ -156,10 +156,11 @@ function files(c){
     {label:"SD 备选池",file:c+"/video-sd.json",live:"站",note:"实测标清；含短剧/教育"}
   ];
 }
+let COUNTS={};
 function card(c){
   const x=CLIENTS[c];
-  const items=files(c).map(f=>`<div class="card"><span class="tag">${esc(f.note)}</span><h3>${esc(f.label)} · <span id="cnt-${c}-${f.file.split("/").pop().replace(".json","")}">${({"video-recommended": 4, "video-full": 391, "video-1080p": 4, "video-720p": 4, "video-sd": 49})[f.file.split("/").pop().replace(".json","")]||"?"} ${f.live}</span></h3><code>${esc(url(f.file))}</code><div class="row"><button class="copy" data-copy="${esc(url(f.file))}">复制链接</button><a class="open" href="${esc(url(f.file))}" target="_blank" rel="noopener">打开</a></div></div>`).join("");
-  files(c).forEach(f=>{const k=f.file.split("/").pop().replace(".json","");const el=document.getElementById("cnt-"+c+"-"+k);if(el){el.textContent=({"video-recommended": 4, "video-full": 391, "video-1080p": 4, "video-720p": 4, "video-sd": 49}[k]||"?")+" "+f.live;fetch("https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+f.file).then(r=>r.json()).then(d=>{const n=(d.sites||[]).length;if(n)el.textContent=n+" "+f.live;}).catch(()=>{});}});
+  const items=files(c).map(f=>`<div class="card"><span class="tag">${esc(f.note)}</span><h3>${esc(f.label)} · <span id="cnt-${c}-${f.file.split("/").pop().replace(".json","")}">${COUNTS[c+"-"+f.file.split("/").pop().replace(".json","")]||"?"} ${f.live}</span></h3><code>${esc(url(f.file))}</code><div class="row"><button class="copy" data-copy="${esc(url(f.file))}">复制链接</button><a class="open" href="${esc(url(f.file))}" target="_blank" rel="noopener">打开</a></div></div>`).join("");
+  files(c).forEach(f=>{const k=f.file.split("/").pop().replace(".json","");const el=document.getElementById("cnt-"+c+"-"+k);if(el){el.textContent=(COUNTS[c+"-"+k]||"?")+" "+f.live;fetch("https://raw.githubusercontent.com/liu666666667/teleyingshi/main/"+f.file).then(r=>r.json()).then(d=>{const n=(d.sites||[]).length;if(n)el.textContent=n+" "+f.live;}).catch(()=>{});}});
   return `<div class="pane ${c===active?"active":""}" id="pane-${c}"><div class="pane-head"><h2>${esc(x.name)}</h2><p>${esc(x.forms)}</p></div><div class="cards">${items}</div><p class="note">${esc(x.desc)}</p></div>`;
 }
 function render(){
@@ -183,7 +184,12 @@ function bind(){
     render();
   });
 }
-render();
+fetch(SITE+"dist/ecosystems/index.json").then(r=>r.json()).then(d=>{
+  const cmap={"video-recommended":"recommended","video-full":"full","video-1080p":"q1080","video-720p":"q720","video-sd":"qsd"};
+  for(const cl in (d.clients||{})){const cnt=(d.clients[cl].counts)||{};
+    for(const fk in cmap){COUNTS[cl+"-"+fk]=cnt[cmap[fk]];}}
+  render();
+}).catch(()=>render());
 fetch(SITE+"state/mirror_ranking.json").then(r=>r.ok?r.json():null).then(d=>{
   const rounds=(d&&d.rounds)||[];const top=rounds.length?rounds[rounds.length-1]:null;
   const p=(top&&(top.first||(top.ranking&&top.ranking[0]&&top.ranking[0].prefix)))||"";
