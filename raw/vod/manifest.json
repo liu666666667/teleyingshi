@@ -4995,7 +4995,7 @@
   "last_checked": "2026-12-15",
   "ledger": null,
   "path": "1~6691be",
-  "sha256": "6dbe97b12a392706b5f50dbae0fca34d464a673c747c9ff1ad00acb9beeee922",
+  "sha256": "1672fc8569c9e9867ed6cf19d057d7083823b75258d7f3f6ce588e9c252b848b",
   "size": 19169,
   "status": "ok",
   "url": "http://124.71.19.220/c/1"
@@ -17586,6 +17586,8 @@
   "url": "https://www.252035.xyz/z/FongMi.json"
  },
  "sv/iqinu": {
+  "deleted_at": "2026-12-15",
+  "deleted_reason": "HTTP 520",
   "first_seen": "2026-12-13",
   "last_changed": "2026-12-13",
   "last_checked": "2026-12-15",
@@ -17594,7 +17596,7 @@
   "recovered_at": "2026-12-14",
   "sha256": "4284d960a04a18e673cb0ca468ec047a429e47f6cc7fa7ef38b20d9dfe78277b",
   "size": 46286,
-  "status": "ok",
+  "status": "deleted_upstream",
   "url": "https://box.iqinu.com/"
  },
  "sv/lege-dj": {
