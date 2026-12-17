@@ -20,6 +20,67 @@
       "type": 0,
       "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv6.m3u",
       "playerType": 1
+    },
+    {
+      "name": "Guovin•iptv",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Guovin%E2%80%A2iptv",
+      "playerType": 1
+    },
+    {
+      "name": "电视直播•ipv4",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E2%80%A2ipv4",
+      "playerType": 1
+    },
+    {
+      "name": "范明明•ipv6",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
+      "playerType": 1
+    },
+    {
+      "name": "范明明•itv",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2itv",
+      "playerType": 1
+    },
+    {
+      "name": "综合",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%BB%BC%E5%90%88",
+      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "playerType": 2
+    },
+    {
+      "name": "Kimentanm",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Kimentanm",
+      "playerType": 2
+    },
+    {
+      "name": "虎牙一起看",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%99%8E%E7%89%99%E4%B8%80%E8%B5%B7%E7%9C%8B",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
+    },
+    {
+      "name": "斗鱼一起看",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E6%96%97%E9%B1%BC%E4%B8%80%E8%B5%B7%E7%9C%8B",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
+    },
+    {
+      "name": "YY轮播",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/YY%E8%BD%AE%E6%92%AD",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
     }
   ],
   "sites": [
@@ -49,28 +110,37 @@
       "changeable": 0
     },
     {
-      "key": "影视 • 360",
-      "name": "影视 • 360",
+      "key": "360",
+      "name": "360",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "火速 | 采集",
-      "name": "火速",
+      "key": "麒麟┃影音",
+      "name": "麒麟 · 影音",
       "type": 1,
-      "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+      "api": "https://www.qlys.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "嘿嘿 | 采集",
-      "name": "嘿嘿",
+      "key": "🌼如意┃影视🌼",
+      "name": "如意 · 影视🌼",
       "type": 1,
-      "api": "https://api.heiapi.cc/api.php/provide/vod/",
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "鸡坤 | 采集",
+      "name": "鸡坤",
+      "type": 1,
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -80,15 +150,6 @@
       "name": "大奶子",
       "type": 1,
       "api": "https://apidanaizi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "采集视频3",
-      "name": "采集视频3",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0

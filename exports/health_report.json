@@ -1,92 +1,153 @@
 {
- "generated_at": "2026-12-17T01:16:22",
+ "generated_at": "2026-12-17T23:13:37",
  "is_baseline": false,
  "vod": {
-  "total": 8388,
+  "total": 7879,
   "summary": {
-   "healthy": 275,
-   "degraded": 1736,
-   "unknown": 5825,
+   "healthy": 271,
+   "degraded": 1735,
+   "unknown": 5321,
    "dead": 552
   },
   "new": [
    {
-    "key": "Glimmer-WangPu",
-    "name": "[瑟]网曝盘-G",
+    "key": "Baiduzy",
+    "name": "[影视]百度资源",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-ArchiveFashion",
-    "name": "[写真]Archive时尚-G",
+    "key": "ReelshortsDuanju",
+    "name": "[短剧]Reel短剧库",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Coverr",
-    "name": "[写真]Coverr人像-G",
+    "key": "Glimmer-Ruyi",
+    "name": "[短剧]如意短剧-G",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-DMZipai",
-    "name": "[写真]Dailymotion自拍-G",
+    "key": "Hongguo",
+    "name": "[短剧]红果短剧",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Videezy",
-    "name": "[写真]Videezy人像-G",
+    "key": "HongniuDuanju",
+    "name": "[短剧]红牛短剧",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-WikiFashion",
-    "name": "[写真]维基时尚视频-G",
+    "key": "Glimmer-Tiyu",
+    "name": "[体育]Dailymotion体育-G",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-LibriVox",
-    "name": "[听书]LibriVox-G",
+    "key": "Glimmer-GiriGiri",
+    "name": "[动漫]GiriGiri动漫-G",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-WikiPics",
-    "name": "[图集]维基图集-G",
+    "key": "Senfun",
+    "name": "[动漫]森之屋动漫",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Novel",
-    "name": "[小说]公版小说-G",
+    "key": "Xgcartoon",
+    "name": "[动漫]西瓜卡通",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-4KMovie",
-    "name": "[影视]4K电影-G",
+    "key": "Fengche",
+    "name": "[动漫]风车动漫",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Archive",
-    "name": "[影视]Archive影视-G",
+    "key": "Glimmer-Digitalbook",
+    "name": "[听书]Digitalbook-G",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Anime",
-    "name": "[影视]动漫-G",
+    "key": "YouTubeReal",
+    "name": "[影视]YouTube真",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Bilibili",
-    "name": "[影视]哔哩哔哩-G",
+    "key": "Sohu",
+    "name": "[影视]搜狐视频",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-TVDrama",
-    "name": "[影视]电视剧-G",
+    "key": "Nibayy",
+    "name": "[影视]泥巴影院",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-Doc",
-    "name": "[影视]纪录片-G",
+    "key": "Glimmer-BDZY",
+    "name": "[影视]百度资源-G",
     "health": "unknown"
    }
   ],
-  "gone": [],
+  "gone": [
+   {
+    "key": "cms_28b71138",
+    "name": "49资源"
+   },
+   {
+    "key": "cms_d2abb123",
+    "name": "OK资源"
+   },
+   {
+    "key": "hpp_anfuns",
+    "name": "anfuns"
+   },
+   {
+    "key": "hpp_hdmoli",
+    "name": "hdmoli"
+   },
+   {
+    "key": "刺桐资源",
+    "name": "⭐️刺桐┃采集"
+   },
+   {
+    "key": "cms_ace7d025",
+    "name": "乐视资源"
+   },
+   {
+    "key": "cms_442b5962",
+    "name": "九月资源"
+   },
+   {
+    "key": "cms_8ce56231",
+    "name": "享看资源"
+   },
+   {
+    "key": "hpp_wwgz",
+    "name": "农民影视"
+   },
+   {
+    "key": "cms_fdbc5671",
+    "name": "华为资源"
+   },
+   {
+    "key": "cms_1a05b72e",
+    "name": "卧龙资源"
+   },
+   {
+    "key": "csp_xml_c06",
+    "name": "可可资源"
+   },
+   {
+    "key": "hpp_aowu",
+    "name": "嗷呜动漫"
+   },
+   {
+    "key": "csp_xml_c03",
+    "name": "四九资源"
+   },
+   {
+    "key": "hpp_tiantian",
+    "name": "天天影视"
+   }
+  ],
   "down": [
    {
     "key": "иӮҘзҢ«",
@@ -272,41 +333,31 @@
    }
   ],
   "counts": {
-   "new": 28,
-   "gone": 0,
+   "new": 34,
+   "gone": 266,
    "down": 74,
    "recovered": 22
   }
  },
  "live": {
-  "total": 1592,
+  "total": 1593,
   "summary": {
-   "degraded": 578,
-   "healthy": 539,
-   "unknown": 430,
-   "dead": 45
+   "degraded": 583,
+   "healthy": 530,
+   "unknown": 434,
+   "dead": 46
   },
   "counts": {
-   "new": 3,
+   "new": 1,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
   "new": [
    {
-    "key": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Guovin%E2%80%A2iptv",
-    "name": "Guovin•iptv",
-    "health": "dead"
-   },
-   {
-    "key": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E2%80%A2ipv4",
-    "name": "电视直播•ipv4",
-    "health": "dead"
-   },
-   {
-    "key": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2itv",
-    "name": "范明明•itv",
-    "health": "dead"
+    "key": "https://github.tbap.top/https://raw.githubusercontent.com/jhzone/TVbox/main/result.txt",
+    "name": "软件小哥哥",
+    "health": "degraded"
    }
   ],
   "down": []

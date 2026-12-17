@@ -1,32 +1,32 @@
 # 更新日志
 
-时间：2026-12-17T01:16:22+08:00
+时间：2026-12-17T23:13:37+08:00
 
 ## 站点
 
 - 新增：46
-- 删除：7
-- 修改：93
+- 删除：9
+- 修改：119
 
 ### 新增源（前10）
 
-- `site_1787074438064` 新浪云
-- `Glimmer-SportsLive` [直播]全球体育-G
-- `Glimmer-DMZipai` [写真]Dailymotion自拍-G
-- `Glimmer-GangTai` [直播]港澳台直播-G
-- `csp_xml_非凡资源` ❤非凡资源
-- `Glimmer-WangPu` [瑟]网曝盘-G
-- `meiridasai` 每日大赛
-- `cms_鲸鱼资源_9` 鲸鱼资源┃采集
-- `site_1789643682508` 新浪
-- `site_1787074461775` 虎牙云
+- `PeekVids` [瑟]PeekVids
+- `Glimmer-Lvyou` [旅游]旅游视频-G
+- `HDZog` [瑟]HDZog
+- `麒麟影音19` 麒麟影音
+- `YouJizz` [瑟]YouJizz
+- `Glimmer-Digitalbook` [听书]Digitalbook-G
+- `Empflix` [瑟]Empflix
+- `Glimmer-Ruyi` [短剧]如意短剧-G
+- `cms_d76e6a4d` 极速资源
+- `caiji_4` 无水印资源
 
 ## 直播
 
-- 新增频道：24
-- 删除频道：24
+- 新增频道：26
+- 删除频道：25
 
 ## 质量
 
-- 可搜源：3668 → 3704（+36）
-- 平均延迟：877.2ms → 871.8ms（-5.4ms）
+- 可搜源：3704 → 3739（+35）
+- 平均延迟：871.8ms → 869.1ms（-2.7ms）
