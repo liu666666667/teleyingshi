@@ -488,6 +488,16 @@
    "url": "https://vip.nxflv.com/home/api?uid=701203&key=bltuyCEFKLTX013679&url="
   },
   {
+   "name": "leduo",
+   "type": 1,
+   "url": "https://api.ldjx.cc/wp-api/getvodurl.php?token=1001&vid=",
+   "ext": {
+    "flag": [
+     "leduo"
+    ]
+   }
+  },
+  {
    "name": "欢雨",
    "type": 1,
    "url": "http://www.youhuifuligou.com/json/?id=7&url=",
@@ -1307,11 +1317,6 @@
    "url": "https://h5.freejson.xyz/player/?url="
   },
   {
-   "name": "荣兴",
-   "type": 1,
-   "url": "http://jx.dygfsdy.com/home/api?type=ys&uid=129415&key=acdmoruwxCDEKPZ679&url="
-  },
-  {
    "name": "🐱30号",
    "type": 0,
    "url": "https://jx.kingtail.xyz/?url=",
@@ -1900,6 +1905,16 @@
    }
   },
   {
+   "name": "leduoweb",
+   "type": 0,
+   "url": "https://api.ldjx.cc/wp-api/ifrty.php?vid=",
+   "ext": {
+    "flag": [
+     "leduo"
+    ]
+   }
+  },
+  {
    "name": "阳途",
    "type": 1,
    "url": "http://hipyapi.lxj89.top/parse/api/阳途.js?url=",
@@ -2157,8 +2172,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-18-b1",
- "updated_at": "2026-12-18T06:41:31+08:00",
+ "version": "2026-12-19-b1",
+ "updated_at": "2026-12-19T06:38:32+08:00",
  "sites": [
   {
    "key": "Cat_聚合短剧",
@@ -2297,7 +2312,7 @@
     "分类": "抖音短剧$20#快手短剧$21#视频号短剧$22#热播短剧$23",
     "分类链接": "http://www.duanjutv.cc/vodtype/{cateId}-{catePg}.html;;m"
    },
-   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -2628,7 +2643,7 @@
     "分类url": "http://vip.zhuiying.cyou/index.php/vod/show/id/{cateId}/page/{catePg}/are/{are}/by/{by}/class/{class}/lang/{lang}/year/{year}.html",
     "分类": "電影$2#剧集$1#綜藝$3#動漫$4#短剧$20#體育$21"
    },
-   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -2911,21 +2926,6 @@
    "group": "短剧"
   },
   {
-   "key": "咖啡·短剧",
-   "name": "☕️咖啡┃弹幕短剧",
-   "type": 3,
-   "api": "csp_KaFeiDJ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "lang": "ds",
-   "genre": "短剧",
-   "ext": {
-    "danmu_api": "https://dm.211.li/nonay"
-   },
-   "group": "短剧"
-  },
-  {
    "key": "Aries不承担任何风险-影视大全3",
    "name": "♾️大全③┃影视",
    "type": 3,
@@ -3120,6 +3120,15 @@
    "group": "短剧"
   },
   {
+   "key": "七猫短剧",
+   "name": "七猫 • 短剧",
+   "type": 3,
+   "api": "csp_ShortQimao",
+   "genre": "shortdrama",
+   "group": "短剧",
+   "searchable": 1
+  },
+  {
    "key": "cy_hongguo_bak",
    "name": "初忆┃红果短剧2",
    "type": 3,
@@ -3130,6 +3139,24 @@
    "filterable": 1,
    "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
    "jar": "./deps/auto/67-126s/ys/jar/ctyl.jar"
+  },
+  {
+   "key": "围观短剧",
+   "name": "围观 • 短剧",
+   "type": 3,
+   "api": "csp_ShortWeiguan",
+   "genre": "shortdrama",
+   "group": "短剧",
+   "searchable": 1
+  },
+  {
+   "key": "好看短剧",
+   "name": "好看 • 短剧",
+   "type": 3,
+   "api": "csp_ShortHaokan",
+   "genre": "shortdrama",
+   "group": "短剧",
+   "searchable": 1
   },
   {
    "key": "好看短剧-2",
@@ -3624,22 +3651,6 @@
    "filterable": 1,
    "ext": "./deps/auto/70-121s/XYQHiker/%E7%9F%AD%E5%89%A7%E4%BA%94%E4%BA%94.json",
    "jar": "./deps/auto/70-121s/custom_spider.jar",
-   "group": "短剧"
-  },
-  {
-   "key": "GUOI·短剧",
-   "name": "🍒果果┃弹幕短剧",
-   "type": 3,
-   "api": "csp_HongGuo",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "lang": "ds",
-   "genre": "短剧",
-   "ext": {
-    "danmu": true,
-    "danmu_api": "https://dm.211.li/nonay"
-   },
    "group": "短剧"
   },
   {
@@ -4509,7 +4520,7 @@
    "name": "😾夜猫短剧",
    "type": 3,
    "api": "csp_YMduanju",
-   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -4531,7 +4542,7 @@
     "搜索url": "https://www.duanjuxia.cn/index.php/vod/search.html?wd={wd}",
     "分类url": "https://www.duanjuxia.cn/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/year/{year}/page/{catePg}.html"
    },
-   "jar": "https://github.tbap.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -5453,8 +5464,168 @@
    "group": "短剧"
   },
   {
+   "key": "ReelshortsDuanju",
+   "name": "[影视]Reel短剧库",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/reelshorts_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "xifan_duanju",
+   "name": "[影视]喜番短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/xifan_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "喜福短剧(1)",
+   "name": "[影视]喜福短剧(1)",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E5%96%9C%E7%A6%8F%E7%9F%AD%E5%89%A7%281%29.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "haokan_duanju",
+   "name": "[影视]好看短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/haokan_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "Glimmer-Ruyi",
+   "name": "[影视]如意短剧-G",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/tian881020/tvbox-config/main/py/ruyi_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "douyin_duanju",
+   "name": "[影视]抖音短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/douyin_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "xingxing_duanju",
+   "name": "[影视]星星短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/xingxing_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "xingya_duanju",
+   "name": "[影视]星芽短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/xingya_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "hema_juchang",
+   "name": "[影视]河马剧场",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/hema_juchang.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "DuanjuDaquanNew",
+   "name": "[影视]短剧大全",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/duanju_daquan.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "红果果",
+   "name": "[影视]红果果",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%BA%A2%E6%9E%9C%E6%9E%9C.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "Hongguo",
+   "name": "[影视]红果短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/hongguo.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "HongniuDuanju",
+   "name": "[影视]红牛短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/hongniu_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "红豆短剧",
+   "name": "[影视]红豆短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%BA%A2%E8%B1%86%E7%9F%AD%E5%89%A7.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "蚕驰短剧",
+   "name": "[影视]蚕驰短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%9A%95%E9%A9%B0%E7%9F%AD%E5%89%A7.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "xifan_west_duanju",
+   "name": "[影视]西饭短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/xifan_west_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
    "key": "51原创短剧",
-   "name": "[瑟]51原创短剧",
+   "name": "[成人]51原创短剧",
    "type": 3,
    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/51%E5%8E%9F%E5%88%9B%E7%9F%AD%E5%89%A7.py",
    "searchable": 1,
@@ -5464,7 +5635,7 @@
   },
   {
    "key": "91短剧",
-   "name": "[瑟]91短剧",
+   "name": "[成人]91短剧",
    "type": 3,
    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/91%E7%9F%AD%E5%89%A7.py",
    "searchable": 1,
@@ -5473,8 +5644,28 @@
    "group": "短剧"
   },
   {
+   "key": "短剧·涩涩·黄果 (1)",
+   "name": "[成人]短剧·涩涩·黄果 (1)",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%9F%AD%E5%89%A7%C2%B7%E6%B6%A9%E6%B6%A9%C2%B7%E9%BB%84%E6%9E%9C%20%281%29.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "聚合短剧_九合一",
+   "name": "[成人]聚合短剧_九合一",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7_%E4%B9%9D%E5%90%88%E4%B8%80.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
    "key": "黄瓜短剧",
-   "name": "[瑟]黄瓜短剧",
+   "name": "[成人]黄瓜短剧",
    "type": 3,
    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E9%BB%84%E7%93%9C%E7%9F%AD%E5%89%A7.py",
    "searchable": 1,
@@ -5484,7 +5675,7 @@
   },
   {
    "key": "[瑟]黄豆短剧",
-   "name": "[瑟]黄豆短剧",
+   "name": "[成人]黄豆短剧",
    "type": 3,
    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%5B%E7%91%9F%5D%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
    "searchable": 1,
@@ -5710,16 +5901,6 @@
    "group": "短剧"
   },
   {
-   "key": "ReelshortsDuanju",
-   "name": "[短剧]Reel短剧库",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/reelshorts_duanju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
    "key": "zpyp091",
    "name": "[短剧]一抖阁🔞",
    "type": 3,
@@ -5730,26 +5911,6 @@
    "group": "短剧"
   },
   {
-   "key": "喜福短剧(1)",
-   "name": "[短剧]喜福短剧(1)",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E5%96%9C%E7%A6%8F%E7%9F%AD%E5%89%A7%281%29.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "Glimmer-Ruyi",
-   "name": "[短剧]如意短剧-G",
-   "type": 3,
-   "api": "https://github.tbap.top/https://raw.githubusercontent.com/tian881020/tvbox-config/main/py/ruyi_duanju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
    "key": "zpyp092",
    "name": "[短剧]狂飙短剧🔞",
    "type": 3,
@@ -5757,76 +5918,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "group": "短剧"
-  },
-  {
-   "key": "短剧·涩涩·黄果 (1)",
-   "name": "[短剧]短剧·涩涩·黄果 (1)",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%9F%AD%E5%89%A7%C2%B7%E6%B6%A9%E6%B6%A9%C2%B7%E9%BB%84%E6%9E%9C%20%281%29.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "红果果",
-   "name": "[短剧]红果果",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%BA%A2%E6%9E%9C%E6%9E%9C.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "Hongguo",
-   "name": "[短剧]红果短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/hongguo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "HongniuDuanju",
-   "name": "[短剧]红牛短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/hongniu_duanju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "红豆短剧",
-   "name": "[短剧]红豆短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%BA%A2%E8%B1%86%E7%9F%AD%E5%89%A7.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "聚合短剧_九合一",
-   "name": "[短剧]聚合短剧_九合一",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7_%E4%B9%9D%E5%90%88%E4%B8%80.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
-   "key": "蚕驰短剧",
-   "name": "[短剧]蚕驰短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%9A%95%E9%A9%B0%E7%9F%AD%E5%89%A7.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
    "group": "短剧"
   },
   {
@@ -5843,7 +5934,7 @@
    "key": "drpy_13",
    "name": "▣上头短剧",
    "type": 3,
-   "api": "https://github.tbap.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
    "ext": "./deps/auto/112-69s/vod/FTY/%E4%B8%8A%E5%A4%B4%E7%9F%AD%E5%89%A7.js",
    "searchable": 1,
    "quickSearch": 1,

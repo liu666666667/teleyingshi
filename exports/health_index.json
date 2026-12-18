@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T23:13:30",
- "total": 5198,
+ "generated_at": "2026-12-18T23:08:10",
+ "total": 5212,
  "summary": {
-  "degraded": 1526,
-  "healthy": 163,
-  "unknown": 3079,
+  "degraded": 1541,
+  "healthy": 167,
+  "unknown": 3074,
   "dead": 430
  },
  "items": {
@@ -169,18 +169,18 @@
    "_level": "L3",
    "_source": null
   },
-  "金鹰影视e": {
-   "_health": "healthy",
-   "_checked_at": "2026-12-09T04:13:43",
-   "_latency_ms": 1273,
-   "_level": "L3",
-   "_source": null
-  },
   "s06": {
    "_health": "degraded",
    "_checked_at": "2026-12-14T10:26:56",
    "_latency_ms": 35,
    "_level": "L2",
+   "_source": null
+  },
+  "金鹰影视e": {
+   "_health": "healthy",
+   "_checked_at": "2026-12-09T04:13:43",
+   "_latency_ms": 1273,
+   "_level": "L3",
    "_source": null
   },
   "tim_360zy": {
@@ -295,6 +295,13 @@
    "_level": "L3",
    "_source": null
   },
+  "caiji_5": {
+   "_health": "healthy",
+   "_checked_at": "2026-12-15T07:51:11",
+   "_latency_ms": 395,
+   "_level": "L3",
+   "_source": null
+  },
   "guangsu2": {
    "_health": "degraded",
    "_checked_at": "2026-12-09T04:13:43",
@@ -323,6 +330,13 @@
    "_level": "L2",
    "_source": null
   },
+  "api_43": {
+   "_health": "degraded",
+   "_checked_at": "2026-12-09T04:13:43",
+   "_latency_ms": 644,
+   "_level": "L2",
+   "_source": null
+  },
   "xiaoji": {
    "_health": "healthy",
    "_checked_at": "2026-12-14T10:26:56",
@@ -341,13 +355,6 @@
    "_health": "degraded",
    "_checked_at": "2026-12-15T07:51:11",
    "_latency_ms": 376,
-   "_level": "L2",
-   "_source": null
-  },
-  "api_43": {
-   "_health": "degraded",
-   "_checked_at": "2026-12-09T04:13:43",
-   "_latency_ms": 644,
    "_level": "L2",
    "_source": null
   },
@@ -386,13 +393,6 @@
    "_level": "L2",
    "_source": null
   },
-  "cms_77791ef6": {
-   "_health": "healthy",
-   "_checked_at": "2026-12-15T07:51:11",
-   "_latency_ms": 419,
-   "_level": "L3",
-   "_source": null
-  },
   "s03": {
    "_health": "healthy",
    "_checked_at": "2026-12-14T10:26:56",
@@ -405,13 +405,6 @@
    "_checked_at": "2026-12-14T10:26:56",
    "_latency_ms": 101,
    "_level": "L2",
-   "_source": null
-  },
-  "0be92695deec6ee83ef66a6fca1e88e4": {
-   "_health": "healthy",
-   "_checked_at": "2026-09-28T02:06:31",
-   "_latency_ms": 425,
-   "_level": "L3",
    "_source": null
   },
   "c175280641d5263f0d0d9cbfab0162c3": {
@@ -428,11 +421,11 @@
    "_level": "L2",
    "_source": null
   },
-  "csp_xml_光速": {
-   "_health": "degraded",
-   "_checked_at": "2026-12-11T09:48:54",
-   "_latency_ms": 9211,
-   "_level": "L2",
+  "0be92695deec6ee83ef66a6fca1e88e4": {
+   "_health": "healthy",
+   "_checked_at": "2026-09-28T02:06:31",
+   "_latency_ms": 425,
+   "_level": "L3",
    "_source": null
   },
   "www_huyaapi_com": {
@@ -461,13 +454,6 @@
    "_checked_at": "2026-12-09T04:13:43",
    "_latency_ms": 848,
    "_level": "L2",
-   "_source": null
-  },
-  "cms_mdzy2": {
-   "_health": "healthy",
-   "_checked_at": "2026-12-15T07:51:11",
-   "_latency_ms": 466,
-   "_level": "L3",
    "_source": null
   },
   "新浪影视": {
@@ -701,6 +687,13 @@
    "_level": "L2",
    "_source": null
   },
+  "site_1787074753306": {
+   "_health": "degraded",
+   "_checked_at": "2026-12-09T04:13:43",
+   "_latency_ms": 941,
+   "_level": "L2",
+   "_source": null
+  },
   "U酷網": {
    "_health": "degraded",
    "_checked_at": "2026-12-14T10:26:56",
@@ -740,13 +733,6 @@
    "_health": "degraded",
    "_checked_at": "2026-12-14T10:26:56",
    "_latency_ms": 346,
-   "_level": "L2",
-   "_source": null
-  },
-  "site_1787074753306": {
-   "_health": "degraded",
-   "_checked_at": "2026-12-09T04:13:43",
-   "_latency_ms": 941,
    "_level": "L2",
    "_source": null
   },
@@ -827,17 +813,17 @@
    "_level": "L2",
    "_source": null
   },
-  "site_1787075480731": {
-   "_health": "degraded",
-   "_checked_at": "2026-12-09T04:13:43",
-   "_latency_ms": 889,
-   "_level": "L2",
-   "_source": null
-  },
   "suboziyuannet-3b5c": {
    "_health": "degraded",
    "_checked_at": "2026-12-14T10:26:56",
    "_latency_ms": 570,
+   "_level": "L2",
+   "_source": null
+  },
+  "site_1787075480731": {
+   "_health": "degraded",
+   "_checked_at": "2026-12-09T04:13:43",
+   "_latency_ms": 889,
    "_level": "L2",
    "_source": null
   },
@@ -1079,13 +1065,6 @@
    "_level": "L2",
    "_source": null
   },
-  "奥斯卡": {
-   "_health": "healthy",
-   "_checked_at": "2026-12-14T10:26:56",
-   "_latency_ms": 903,
-   "_level": "L3",
-   "_source": null
-  },
   "drpy_js_豆瓣-8": {
    "_health": "degraded",
    "_checked_at": "2026-12-14T10:26:56",
@@ -1100,6 +1079,13 @@
    "_level": "L3",
    "_source": null
   },
+  "live054": {
+   "_health": "degraded",
+   "_checked_at": "2026-12-14T10:26:56",
+   "_latency_ms": 918,
+   "_level": "L2",
+   "_source": null
+  },
   "aosikazy": {
    "_health": "healthy",
    "_checked_at": "2026-12-14T10:26:56",
@@ -1112,13 +1098,6 @@
    "_checked_at": "2026-12-15T23:43:21",
    "_latency_ms": 1352,
    "_level": "L3",
-   "_source": null
-  },
-  "live054": {
-   "_health": "degraded",
-   "_checked_at": "2026-12-14T10:26:56",
-   "_latency_ms": 918,
-   "_level": "L2",
    "_source": null
   },
   "live050": {
@@ -1324,6 +1303,13 @@
    "_level": null,
    "_source": null
   },
+  "jszy": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-11T09:48:54",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "apiguangsuapicom-c3dd": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T10:26:56",
@@ -1348,13 +1334,6 @@
   "cms_鲸鱼资源_9": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T10:26:56",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "jszy": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-11T09:48:54",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1408,16 +1387,16 @@
    "_level": null,
    "_source": null
   },
-  "b06": {
+  "b07": {
    "_health": "unknown",
-   "_checked_at": "2026-12-13T13:16:57",
+   "_checked_at": "2026-12-18T22:43:56",
    "_latency_ms": null,
    "_level": null,
    "_source": null
   },
-  "caiji_24": {
+  "caiji_25": {
    "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
+   "_checked_at": "2026-12-18T22:43:56",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1429,13 +1408,6 @@
    "_level": null,
    "_source": null
   },
-  "caiji_16": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "d1_闪电资源": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T14:36:43",
@@ -1443,16 +1415,30 @@
    "_level": null,
    "_source": null
   },
-  "caiji_11": {
+  "caiji_16": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T11:09:40",
    "_latency_ms": null,
    "_level": null,
    "_source": null
   },
-  "caiji_4": {
+  "b03": {
    "_health": "unknown",
-   "_checked_at": "2026-12-17T22:47:37",
+   "_checked_at": "2026-12-18T22:43:56",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "caiji_13": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-18T22:43:56",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "caiji_11": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-14T11:09:40",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1471,20 +1457,6 @@
    "_level": null,
    "_source": null
   },
-  "caiji_15": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "caiji_9": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "cms_apiapibdzycom": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T14:36:43",
@@ -1492,9 +1464,16 @@
    "_level": null,
    "_source": null
   },
-  "caiji_3": {
+  "caiji_4": {
    "_health": "unknown",
-   "_checked_at": "2026-12-15T23:43:21",
+   "_checked_at": "2026-12-17T22:47:37",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "caiji_10": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-14T11:09:40",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1504,6 +1483,20 @@
    "_checked_at": "2026-09-28T02:06:31",
    "_latency_ms": 1054,
    "_level": "L2",
+   "_source": null
+  },
+  "caiji_19": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-18T22:43:56",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "caiji_2": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-15T23:43:21",
+   "_latency_ms": null,
+   "_level": null,
    "_source": null
   },
   "d1_索尼": {
@@ -1527,9 +1520,9 @@
    "_level": null,
    "_source": null
   },
-  "caiji_10": {
+  "caiji_12": {
    "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
+   "_checked_at": "2026-12-18T22:43:56",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1569,6 +1562,13 @@
    "_level": null,
    "_source": null
   },
+  "live033": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-13T08:34:28",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "csp_xml_索尼资源": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T10:26:56",
@@ -1579,6 +1579,13 @@
   "itv_07": {
    "_health": "unknown",
    "_checked_at": "2026-12-15T23:43:21",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "caiji_15": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-14T11:09:40",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1604,6 +1611,13 @@
    "_level": "L0",
    "_source": null
   },
+  "caiji_17": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-14T11:09:40",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "pt": {
    "_health": "dead",
    "_checked_at": "2026-09-28T02:06:31",
@@ -1614,13 +1628,6 @@
   "夜貓_飞马影视": {
    "_health": "unknown",
    "_checked_at": "2026-09-30T01:53:05",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "tv_back-023_量子资源": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-15T23:43:21",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1660,25 +1667,11 @@
    "_level": null,
    "_source": null
   },
-  "caiji_17": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "mgyy": {
    "_health": "dead",
    "_checked_at": "2026-09-28T02:06:31",
    "_latency_ms": null,
    "_level": "L0",
-   "_source": null
-  },
-  "live047": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-10T10:00:21",
-   "_latency_ms": null,
-   "_level": null,
    "_source": null
   },
   "cms_huyazy": {
@@ -1695,6 +1688,13 @@
    "_level": null,
    "_source": null
   },
+  "live047": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-10T10:00:21",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "apimaoyanapitop-d965": {
    "_health": "unknown",
    "_checked_at": "2026-12-14T10:26:56",
@@ -1707,6 +1707,13 @@
    "_checked_at": "2026-12-14T11:09:40",
    "_latency_ms": null,
    "_level": "L0",
+   "_source": null
+  },
+  "caiji_21": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-18T22:43:56",
+   "_latency_ms": null,
+   "_level": null,
    "_source": null
   },
   "奇迹资源": {
@@ -1730,13 +1737,6 @@
    "_level": "C2",
    "_source": null
   },
-  "caiji_14": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-14T11:09:40",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "cms_lovedan_net": {
    "_health": "unknown",
    "_checked_at": "2026-12-08T13:03:31",
@@ -1758,6 +1758,20 @@
    "_level": null,
    "_source": null
   },
+  "live058": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-18T22:43:56",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "live049": {
+   "_health": "unknown",
+   "_checked_at": "2026-12-10T10:00:21",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "itv_05": {
    "_health": "unknown",
    "_checked_at": "2026-12-15T23:43:21",
@@ -1772,16 +1786,9 @@
    "_level": null,
    "_source": null
   },
-  "live049": {
+  "处女采集": {
    "_health": "unknown",
-   "_checked_at": "2026-12-10T10:00:21",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "麒麟影音19": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-17T22:47:37",
+   "_checked_at": "2026-12-15T23:43:21",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -1803,13 +1810,6 @@
   "裤佬爬虫影视": {
    "_health": "unknown",
    "_checked_at": "2026-12-13T13:16:57",
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "处女采集": {
-   "_health": "unknown",
-   "_checked_at": "2026-12-15T23:43:21",
    "_latency_ms": null,
    "_level": null,
    "_source": null
@@ -3186,13 +3186,6 @@
    "_level": null,
    "_source": null
   },
-  "mtq": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "KaiFan": {
    "_health": "unknown",
    "_checked_at": null,
@@ -3289,13 +3282,6 @@
    "_checked_at": "2026-10-02 12:15:33",
    "_latency_ms": 132,
    "_level": "C2",
-   "_source": null
-  },
-  "AppV7_Fz": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
    "_source": null
   },
   "gying": {
@@ -4068,6 +4054,13 @@
    "_level": "C1",
    "_source": null
   },
+  "即刻": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 324,
+   "_level": "C2",
+   "_source": null
+  },
   "csp_biubiu_厂长资源-蓝光": {
    "_health": "dead",
    "_checked_at": "2026-10-02 12:15:33",
@@ -4311,6 +4304,13 @@
    "_checked_at": "2026-10-02 12:15:33",
    "_latency_ms": 2385,
    "_level": "C4",
+   "_source": null
+  },
+  "蓝鹰": {
+   "_health": "healthy",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 790,
+   "_level": "C3",
    "_source": null
   },
   "葫芦": {
@@ -4738,6 +4738,13 @@
    "_checked_at": "2026-09-30 07:17:48",
    "_latency_ms": 372,
    "_level": null,
+   "_source": null
+  },
+  "布布": {
+   "_health": "healthy",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 2855,
+   "_level": "C5",
    "_source": null
   },
   "csp_XBPQ_wanda": {
@@ -8455,6 +8462,13 @@
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
+   "_source": null
+  },
+  "博看听书": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 1372,
+   "_level": "C2",
    "_source": null
   },
   "csp_CZSPP": {
@@ -12524,6 +12538,13 @@
    "_level": null,
    "_source": null
   },
+  "mtq": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "苹果-3": {
    "_health": "unknown",
    "_checked_at": "2026-09-30 07:17:48",
@@ -12986,6 +13007,13 @@
    "_level": "C1",
    "_source": null
   },
+  "NiuFan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "素白白弹幕版": {
    "_health": "unknown",
    "_checked_at": null,
@@ -13337,6 +13365,13 @@
    "_source": null
   },
   "小红弹幕版": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "AppV7_Fz": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -14232,6 +14267,13 @@
    "_level": null,
    "_source": null
   },
+  "AiZj": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "AppV7_Zjdr": {
    "_health": "unknown",
    "_checked_at": null,
@@ -14944,6 +14986,13 @@
    "_checked_at": "2026-09-29 00:34:23",
    "_latency_ms": null,
    "_level": null,
+   "_source": null
+  },
+  "咖啡": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 1286,
+   "_level": "C2",
    "_source": null
   },
   "再来": {
@@ -15800,6 +15849,13 @@
    "_level": null,
    "_source": null
   },
+  "赏月": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "路飞影视": {
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -16255,6 +16311,13 @@
    "_level": null,
    "_source": null
   },
+  "稀饭": {
+   "_health": "unknown",
+   "_checked_at": "2026-09-29 00:34:23",
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "双黄": {
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -16640,6 +16703,13 @@
    "_level": null,
    "_source": null
   },
+  "养生堂": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 30962,
+   "_level": "C2",
+   "_source": null
+  },
   "cy_about": {
    "_health": "unknown",
    "_checked_at": null,
@@ -16738,6 +16808,13 @@
    "_level": "C1",
    "_source": null
   },
+  "戏曲多多": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 331,
+   "_level": "C2",
+   "_source": null
+  },
   "push_agent-4": {
    "_health": "unknown",
    "_checked_at": "2026-10-02 12:15:33",
@@ -16785,6 +16862,13 @@
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
+   "_source": null
+  },
+  "瓜子体育": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 66110,
+   "_level": "C2",
    "_source": null
   },
   "Guazi": {
@@ -16899,6 +16983,13 @@
    "_level": "C0",
    "_source": null
   },
+  "蜻蜓FM": {
+   "_health": "unknown",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": null,
+   "_level": "C?",
+   "_source": null
+  },
   "csp_xpath_kuqimv": {
    "_health": "unknown",
    "_checked_at": null,
@@ -16931,6 +17022,13 @@
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
    "_latency_ms": 30357,
+   "_level": "C2",
+   "_source": null
+  },
+  "飞球体育": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 805,
    "_level": "C2",
    "_source": null
   },
@@ -18383,6 +18481,13 @@
    "_level": "C3",
    "_source": null
   },
+  "快映": {
+   "_health": "healthy",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 3351,
+   "_level": "C3",
+   "_source": null
+  },
   "海绵-2": {
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -18969,6 +19074,13 @@
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
+   "_source": null
+  },
+  "爱盼": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 121700,
+   "_level": "C1",
    "_source": null
   },
   "cloudLJ": {
@@ -20259,6 +20371,13 @@
    "_level": "C1",
    "_source": null
   },
+  "kulao_wangpan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "csp_xBPQ_看戏影视": {
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
@@ -20777,6 +20896,13 @@
    "_level": null,
    "_source": null
   },
+  "push_agent1": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "Xunlei8": {
    "_health": "unknown",
    "_checked_at": "2026-09-29 00:34:23",
@@ -21029,10 +21155,24 @@
    "_level": "C1",
    "_source": null
   },
+  "123云盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 309,
+   "_level": "C1",
+   "_source": null
+  },
   "csp_Alist": {
    "_health": "degraded",
    "_checked_at": "2026-10-02 12:15:33",
    "_latency_ms": 8,
+   "_level": "C1",
+   "_source": null
+  },
+  "UC网盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 66,
    "_level": "C1",
    "_source": null
   },
@@ -21057,11 +21197,53 @@
    "_level": null,
    "_source": null
   },
+  "光鸭云盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 463,
+   "_level": "C1",
+   "_source": null
+  },
+  "天翼云盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 385,
+   "_level": "C2",
+   "_source": null
+  },
+  "夸克网盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 67,
+   "_level": "C1",
+   "_source": null
+  },
+  "百度网盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 30313,
+   "_level": "C1",
+   "_source": null
+  },
   "Upso": {
    "_health": "dead",
    "_checked_at": "2026-10-02 12:15:33",
    "_latency_ms": 74,
    "_level": "C0",
+   "_source": null
+  },
+  "迅雷云盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 30687,
+   "_level": "C1",
+   "_source": null
+  },
+  "阿里云盘": {
+   "_health": "degraded",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 71,
+   "_level": "C1",
    "_source": null
   },
   "AliYunPan": {
@@ -21211,20 +21393,6 @@
    "_level": "P4",
    "_source": null
   },
-  "Baiduzy": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-WangPu": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "二小免登录夸克": {
    "_health": "unknown",
    "_checked_at": null,
@@ -21239,14 +21407,14 @@
    "_level": null,
    "_source": null
   },
-  "杏色吧": {
+  "玩偶免登录夸克": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
    "_source": null
   },
-  "玩偶免登录夸克": {
+  "Baiduzy": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -21827,13 +21995,6 @@
    "_level": null,
    "_source": null
   },
-  "咖啡·短剧": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "Aries不承担任何风险-影视大全3": {
    "_health": "unknown",
    "_checked_at": null,
@@ -21876,11 +22037,32 @@
    "_level": "C1",
    "_source": null
   },
+  "七猫短剧": {
+   "_health": "healthy",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 1988,
+   "_level": "C5",
+   "_source": null
+  },
   "cy_hongguo_bak": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
+   "_source": null
+  },
+  "围观短剧": {
+   "_health": "healthy",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 1184,
+   "_level": "C5",
+   "_source": null
+  },
+  "好看短剧": {
+   "_health": "healthy",
+   "_checked_at": "2026-10-02 12:15:33",
+   "_latency_ms": 31435,
+   "_level": "C5",
    "_source": null
   },
   "好看短剧-2": {
@@ -22080,13 +22262,6 @@
    "_source": null
   },
   "csp_XYQHiker_短剧五五": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "GUOI·短剧": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -22772,6 +22947,118 @@
    "_level": null,
    "_source": null
   },
+  "ReelshortsDuanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "xifan_duanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "喜福短剧(1)": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "haokan_duanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Ruyi": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "douyin_duanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "xingxing_duanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "xingya_duanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "hema_juchang": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "DuanjuDaquanNew": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "红果果": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Hongguo": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "HongniuDuanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "红豆短剧": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "蚕驰短剧": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "xifan_west_duanju": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "51原创短剧": {
    "_health": "unknown",
    "_checked_at": null,
@@ -22780,6 +23067,20 @@
    "_source": null
   },
   "91短剧": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "短剧·涩涩·黄果 (1)": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "聚合短剧_九合一": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -22968,13 +23269,6 @@
    "_level": null,
    "_source": null
   },
-  "ReelshortsDuanju": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "zpyp091": {
    "_health": "unknown",
    "_checked_at": null,
@@ -22982,70 +23276,7 @@
    "_level": null,
    "_source": null
   },
-  "喜福短剧(1)": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Ruyi": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "zpyp092": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "短剧·涩涩·黄果 (1)": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "红果果": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Hongguo": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "HongniuDuanju": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "红豆短剧": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "聚合短剧_九合一": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "蚕驰短剧": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -24732,55 +24963,6 @@
    "_level": null,
    "_source": null
   },
-  "Glimmer-Tiyu": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-ArchiveFashion": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Coverr": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-DMZipai": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Videezy": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-WikiFashion": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-GiriGiri": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "zpyp073": {
    "_health": "unknown",
    "_checked_at": null,
@@ -24802,13 +24984,6 @@
    "_level": null,
    "_source": null
   },
-  "Senfun": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "zpyp078": {
    "_health": "unknown",
    "_checked_at": null,
@@ -24816,21 +24991,7 @@
    "_level": null,
    "_source": null
   },
-  "Xgcartoon": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "zpyp080": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Fengche": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -24858,7 +25019,14 @@
    "_level": null,
    "_source": null
   },
-  "ximalaya": {
+  "Glimmer-Novel": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "tingyou": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -24873,20 +25041,6 @@
    "_source": null
   },
   "悦听": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-WikiPics": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Novel": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -25887,14 +26041,14 @@
    "_level": null,
    "_source": null
   },
-  "51视频": {
+  "6v": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
    "_source": null
   },
-  "6v": {
+  "age_anime": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -25908,6 +26062,20 @@
    "_level": null,
    "_source": null
   },
+  "cn_cinema": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Tiyu": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "E佬苹果": {
    "_health": "unknown",
    "_checked_at": null,
@@ -25915,7 +26083,35 @@
    "_level": null,
    "_source": null
   },
-  "YouTube": {
+  "Glimmer-GiriGiri": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-IPTV": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "live_tv": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Mixkit": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-WPNews": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -25936,7 +26132,7 @@
    "_level": null,
    "_source": null
   },
-  "jp98": {
+  "Glimmer-M3U": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -25978,6 +26174,27 @@
    "_level": null,
    "_source": null
   },
+  "tudao": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-SportsLive": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-NewsLive": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "Glimmer-Anime": {
    "_health": "unknown",
    "_checked_at": null,
@@ -25986,6 +26203,34 @@
    "_source": null
   },
   "努努影院": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "beidou": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Xinwen": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "huashi": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "keke": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26006,6 +26251,13 @@
    "_level": null,
    "_source": null
   },
+  "bilibili_live": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "多瑙影院": {
    "_health": "unknown",
    "_checked_at": null,
@@ -26020,6 +26272,55 @@
    "_level": null,
    "_source": null
   },
+  "dami_xingqiu": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "央卫点播带4k": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "央卫点播无4k": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-CCTV": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "央视频直播-yangshipin": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "naifei_gongchang": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "haopian_yanxuan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "Sohu": {
    "_health": "unknown",
    "_checked_at": null,
@@ -26027,14 +26328,35 @@
    "_level": null,
    "_source": null
   },
-  "撸一天": {
+  "Glimmer-Lvyou": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
    "_source": null
   },
-  "杏吧资源-xingbazy": {
+  "zuida_ziyuan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Senfun": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "yinghua_ziyuan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "juzhi_app": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26048,7 +26370,7 @@
    "_level": null,
    "_source": null
   },
-  "每日大赛": {
+  "dushe_yingshi": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26062,7 +26384,42 @@
    "_level": null,
    "_source": null
   },
-  "熊猫秒播": {
+  "Glimmer-GangTai": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "aigua": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "aizhan_dongman": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "duboku": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "maoyou_yingshi": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "guazi_yingshi": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26090,14 +26447,14 @@
    "_level": null,
    "_source": null
   },
-  "Kanhanju": {
+  "zhibo_dianshi": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
    "_level": null,
    "_source": null
   },
-  "神秘电影": {
+  "Kanhanju": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26125,7 +26482,56 @@
    "_level": null,
    "_source": null
   },
+  "shenshi_yingshi": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Jiaoyu": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "Glimmer-Variety": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "wangluo_zhibo": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Meishi": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "ChabeihuNew": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "chabeihu_tiger": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "JianpianNew": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26146,6 +26552,20 @@
    "_level": null,
    "_source": null
   },
+  "Xgcartoon": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "xigua_yingshi": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "采集聚合 (1)": {
    "_health": "unknown",
    "_checked_at": null,
@@ -26153,7 +26573,7 @@
    "_level": null,
    "_source": null
   },
-  "鉴黄师_v5": {
+  "afu_yingshi": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26167,7 +26587,35 @@
    "_level": null,
    "_source": null
   },
+  "feifan_zy": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "Glimmer-Feifan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "hanxiaoquan": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Fengche": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "fandazi": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26181,56 +26629,7 @@
    "_level": null,
    "_source": null
   },
-  "鲍鱼盒子": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "麦田影院": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Podcast": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Jiaoyu": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-WPNews": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Xinwen": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Lvyou": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Mixkit": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26300,202 +26699,6 @@
    "_level": null,
    "_source": null
   },
-  "Glimmer-123AV": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "[瑟]618": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "DrTuber": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Empflix": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Erome": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "HClips": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "HDZog": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "PeekVids": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "RedTube": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-RedTube": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-SexVid": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "TNAFlix": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "ThisVid": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Thumbzilla": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Tube8": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-XBabe": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "XFreeHD": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "XNXX": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "XNXX2": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Xozilla": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "YouJizz": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "[瑟]YouTube": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-YouWu": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "久久爽爽": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "啪啪啦": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "女优库": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-女优库": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "好色猫": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "py_163": {
    "_health": "unknown",
    "_checked_at": null,
@@ -26510,49 +26713,7 @@
    "_level": null,
    "_source": null
   },
-  "Glimmer-MeiRiDaSai": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "py_165": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "皇后TV": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "[瑟]神秘电影": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "色剧场": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "黄油AV": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Radio": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26601,91 +26762,7 @@
    "_level": null,
    "_source": null
   },
-  "Glimmer-IPTV": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-M3U": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-SportsLive": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-NewsLive": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "央卫点播带4k": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "央卫点播无4k": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-CCTV": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "央视频直播-yangshipin": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-GangTai": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "电视直播1-tvlive (1)": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "百年直播": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "py_191": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Glimmer-Meishi": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -26755,7 +26832,77 @@
    "_level": null,
    "_source": null
   },
+  "djuu_music": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "mv_music": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "Glimmer-ccMixter": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "ximalaya": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Radio": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Glimmer-Podcast": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "aiting_music": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "wangyiyun_yinyue": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "juhe_yinyue": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "kuwo_music": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "kugou_music": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -27393,55 +27540,6 @@
    "_source": null
   },
   "3498217529714509078": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "дё–з•Ңеҗ¬д№Ұ": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "еҸҜеҸҜеҪұи§Ҷ": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "еӨ®и§ҶPY": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "жһҒеҪұ": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "ж–°еҪұи§Ҷ": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "Easy-EmbyJS": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "VIPе…”": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -28484,6 +28582,13 @@
    "_level": null,
    "_source": null
   },
+  "新影视": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "zpyp526": {
    "_health": "unknown",
    "_checked_at": null,
@@ -29031,6 +29136,13 @@
    "_source": null
   },
   "xifan_dm": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "Easy-EmbyJS": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,
@@ -29639,6 +29751,13 @@
    "_level": null,
    "_source": null
   },
+  "画世界": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
   "13枫叶音乐": {
    "_health": "degraded",
    "_checked_at": "2026-10-02 10:21:21",
@@ -29700,6 +29819,20 @@
    "_checked_at": "2026-10-01 12:12:45",
    "_latency_ms": null,
    "_level": "P0",
+   "_source": null
+  },
+  "kulao_yule": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "kulao_caiji": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
    "_source": null
   },
   "UVodPHP": {
@@ -32131,13 +32264,6 @@
    "_level": null,
    "_source": null
   },
-  "ge_WexAiGuaZi": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
   "py_DianYingTanTang": {
    "_health": "unknown",
    "_checked_at": "2026-10-01 14:49:34",
@@ -32745,41 +32871,6 @@
    "_checked_at": "2026-10-02 10:21:21",
    "_latency_ms": 18,
    "_level": "P4",
-   "_source": null
-  },
-  "зҲұеҘҮиүәи§Ҷйў‘": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "иҠ’жһңи§Ҷйў‘": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "е“”е“©е“”е“©": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "и…ҫи®Ҝи§Ҷйў‘": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
-   "_source": null
-  },
-  "дјҳй…·и§Ҷйў‘": {
-   "_health": "unknown",
-   "_checked_at": null,
-   "_latency_ms": null,
-   "_level": null,
    "_source": null
   },
   "4k-2": {
@@ -33903,6 +33994,13 @@
    "_source": null
   },
   "KUlao永乐JS": {
+   "_health": "unknown",
+   "_checked_at": null,
+   "_latency_ms": null,
+   "_level": null,
+   "_source": null
+  },
+  "爱奇艺视频": {
    "_health": "unknown",
    "_checked_at": null,
    "_latency_ms": null,

@@ -1,12 +1,12 @@
 {
  "live": {
   "deleted_upstream_kept": 0,
-  "published_urls": 8111,
+  "published_urls": 8115,
   "raw_dir": "raw/live",
   "side": "live",
   "sources": [
    {
-    "dropped": 998,
+    "dropped": 1010,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
@@ -21,11 +21,11 @@
       "url": "http://tv.scjyhd.com:4022/udp/239.93.0.184:5140"
      }
     ],
-    "kept": 994,
-    "kept_ratio": 0.499,
+    "kept": 985,
+    "kept_ratio": 0.4937,
     "source": "3377-iptv",
     "status": "ok",
-    "urls": 1992
+    "urls": 1995
    },
    {
     "dropped": 412,
@@ -50,26 +50,26 @@
     "urls": 482
    },
    {
-    "dropped": 1226,
+    "dropped": 1160,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
-      "url": "http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv1hd"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
      },
      {
       "group": "📺央视频道",
-      "url": "http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv1hd"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
      },
      {
       "group": "📺央视频道",
       "url": "http://45.192.97.170:8880/play/265867.m3u8"
      }
     ],
-    "kept": 1840,
-    "kept_ratio": 0.6001,
+    "kept": 1884,
+    "kept_ratio": 0.6189,
     "source": "bruce0422-iptv",
     "status": "ok",
-    "urls": 3066
+    "urls": 3044
    },
    {
     "dropped": 36,
@@ -94,7 +94,7 @@
     "urls": 58
    },
    {
-    "dropped": 4415,
+    "dropped": 4045,
     "dropped_sample": [
      {
       "group": "更新时间",
@@ -109,11 +109,11 @@
       "url": "http://cdn5.163189.xyz/163189/cctv1"
      }
     ],
-    "kept": 765,
-    "kept_ratio": 0.1477,
+    "kept": 929,
+    "kept_ratio": 0.1868,
     "source": "ccsh-iptv",
     "status": "ok",
-    "urls": 5180
+    "urls": 4974
    },
    {
     "dropped": 91,
@@ -145,12 +145,12 @@
       "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8"
      },
      {
-      "group": "☘️广东频道",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub"
-     },
-     {
       "group": "☘️重庆频道",
       "url": "http://live.wanyuannews.com/wytv/hd/live.m3u8?zsicd"
+     },
+     {
+      "group": "☘️江苏频道",
+      "url": "http://p2hs.vzan.com/720020/432453820030502236/live.m3u8"
      }
     ],
     "kept": 457,
@@ -160,12 +160,8 @@
     "urls": 468
    },
    {
-    "dropped": 94,
+    "dropped": 93,
     "dropped_sample": [
-     {
-      "group": "📺央视频道",
-      "url": "http://69.30.245.50/live/cctv2.m3u8"
-     },
      {
       "group": "📺央视频道",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd"
@@ -173,16 +169,20 @@
      {
       "group": "📺央视频道",
       "url": "http://fn.gcl.de5.net:5908/gsh950428/624878271"
+     },
+     {
+      "group": "📺央视频道",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k"
      }
     ],
-    "kept": 952,
-    "kept_ratio": 0.9101,
+    "kept": 953,
+    "kept_ratio": 0.9111,
     "source": "guovin-release",
     "status": "ok",
     "urls": 1046
    },
    {
-    "dropped": 42,
+    "dropped": 44,
     "dropped_sample": [
      {
       "group": "湖南台",
@@ -190,7 +190,7 @@
      },
      {
       "group": "湖南台",
-      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0m"
+      "url": "http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0m"
      },
      {
       "group": "湖南台",
@@ -198,10 +198,10 @@
      }
     ],
     "kept": 18,
-    "kept_ratio": 0.3,
+    "kept_ratio": 0.2903,
     "source": "hujingguang-cntv",
     "status": "ok",
-    "urls": 60
+    "urls": 62
    },
    {
     "dropped": 161,
@@ -248,7 +248,7 @@
     "urls": 96
    },
    {
-    "dropped": 528,
+    "dropped": 530,
     "dropped_sample": [
      {
       "group": "🦧温馨提示",
@@ -263,14 +263,14 @@
       "url": "https://icloud.ifanr.pp.ua/温馨提示.mp4"
      }
     ],
-    "kept": 350,
-    "kept_ratio": 0.3986,
+    "kept": 359,
+    "kept_ratio": 0.4038,
     "source": "itcoffe-itv",
     "status": "ok",
-    "urls": 878
+    "urls": 889
    },
    {
-    "dropped": 805,
+    "dropped": 806,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
@@ -285,14 +285,14 @@
       "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=a484293b0e6036fb053179bdffaf7127&txTime=18e0d9e3c22"
      }
     ],
-    "kept": 569,
-    "kept_ratio": 0.4141,
+    "kept": 568,
+    "kept_ratio": 0.4134,
     "source": "juntv-main",
     "status": "ok",
     "urls": 1374
    },
    {
-    "dropped": 5788,
+    "dropped": 5805,
     "dropped_sample": [
      {
       "group": "更新时间",
@@ -304,17 +304,17 @@
      },
      {
       "group": "更新时间",
-      "url": "http://vd3.bdstatic.com/mda-jfghscj8datutink/mda-jfghscj8datutink.mp4?playlist=%5B%22hd%22%2C%22sc%22%5D"
+      "url": "https://cloud.video.taobao.com//play/u/57349687/p/1/e/6/t/1/239805200933.mp4"
      }
     ],
-    "kept": 1540,
-    "kept_ratio": 0.2102,
+    "kept": 1544,
+    "kept_ratio": 0.2101,
     "source": "kimwang-bbxx365lite",
     "status": "ok",
-    "urls": 7328
+    "urls": 7349
    },
    {
-    "dropped": 286,
+    "dropped": 287,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
@@ -329,15 +329,19 @@
       "url": "http://www.freetv.top/migu/624878396.m3u8?migutoken=3adcad950884d4ecc6c6967edee9c162189a1e09480eb5c29b369864aeedaed43c3f951d7eb6c32d86baac49792aacb3264b8f074e74"
      }
     ],
-    "kept": 2142,
-    "kept_ratio": 0.8822,
+    "kept": 2141,
+    "kept_ratio": 0.8818,
     "source": "kshao123-tv",
     "status": "ok",
     "urls": 2428
    },
    {
-    "dropped": 23,
+    "dropped": 24,
     "dropped_sample": [
+     {
+      "group": "China",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub"
+     },
      {
       "group": "China",
       "url": "http://113.64.146.48:1688/hls/4/index.m3u8"
@@ -345,17 +349,13 @@
      {
       "group": "China",
       "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8"
-     },
-     {
-      "group": "China",
-      "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8"
      }
     ],
-    "kept": 17,
-    "kept_ratio": 0.425,
+    "kept": 18,
+    "kept_ratio": 0.4286,
     "source": "romaxa55-cn",
     "status": "ok",
-    "urls": 40
+    "urls": 42
    },
    {
     "dropped": 72,
@@ -380,8 +380,12 @@
     "urls": 330
    },
    {
-    "dropped": 100,
+    "dropped": 104,
     "dropped_sample": [
+     {
+      "group": "央视频道",
+      "url": "http://gmxw.7766.org:808/hls/91/index.m3u8"
+     },
      {
       "group": "央视频道",
       "url": "http://gmxw.7766.org:808/hls/93/index.m3u8"
@@ -389,17 +393,13 @@
      {
       "group": "央视频道",
       "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4"
-     },
-     {
-      "group": "卫视频道",
-      "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
      }
     ],
-    "kept": 231,
-    "kept_ratio": 0.6979,
+    "kept": 223,
+    "kept_ratio": 0.682,
     "source": "vbskycn-iptv4",
     "status": "ok",
-    "urls": 331
+    "urls": 327
    },
    {
     "dropped": 974,
@@ -490,7 +490,7 @@
     "urls": 96
    },
    {
-    "dropped": 106,
+    "dropped": 105,
     "dropped_sample": [
      {
       "group": "地方频道",
@@ -505,18 +505,18 @@
       "url": "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      }
     ],
-    "kept": 204,
-    "kept_ratio": 0.6581,
+    "kept": 213,
+    "kept_ratio": 0.6698,
     "source": "zhi35-iptv",
     "status": "ok",
-    "urls": 310
+    "urls": 318
    }
   ],
   "summary": {
    "note": "dropped 去向 = 探活死链剔除/分组筛选（live-prune 独立职能），审计只定位来源",
-   "raw_urls_dropped": 17375,
-   "raw_urls_in_published": 10845,
-   "raw_urls_total": 28220
+   "raw_urls_dropped": 16977,
+   "raw_urls_in_published": 11058,
+   "raw_urls_total": 28035
   }
  },
  "vod": {
@@ -546,10 +546,10 @@
    "feishu-sync/live~21be28.m3u",
    "feishu-sync/live~567db9.m3u",
    "feishu-sync/api~5efcc9.php",
-   "feishu-sync/api~330425.php",
    "feishu-sync/lib/drpy-core-lite.min.js",
    "feishu-sync/live~ce9772.m3u",
    "feishu-sync/zh/2243.php",
+   "feishu-sync/cctv~f670af.php",
    "hajimi/kstore/cj/cjjh.php",
    "hajimi/kstore/cj/cjjh~3f4673.php",
    "hajimi/kstore/api.php",
@@ -588,10 +588,10 @@
    "wex/newwex/live~748fb3.m3u"
   ],
   "deleted_upstream_protected": 19,
-  "deps_entries": 14701,
+  "deps_entries": 14763,
   "ledger_dir": "raw-vod",
-  "manifest_entries": 9432,
-  "match": 7852,
+  "manifest_entries": 9576,
+  "match": 7911,
   "mismatch": [
    "auto/14-387s/api/xml.php",
    "auto/21-387s/api/xml.php",
@@ -606,6 +606,7 @@
    "auto/261-10s/gh/wanfengde/tvbox@main/py_yiqicao.py",
    "auto/32-239s/victor1616888/tvbox/blob/main/tvbox.jar",
    "auto/47-161s/lib/drpy2.min.js",
+   "auto/56-142s/box/tms/lib/cheerio.min.js",
    "auto/83-103s/lib/drpy2.min.js",
    "feishu-sync/api.php",
    "feishu-sync/js/drpy2.min.js",
@@ -616,10 +617,12 @@
    "feishu-sync/heads/main/模板.js",
    "feishu-sync/output/result.m3u",
    "feishu-sync/iptv.txt",
+   "feishu-sync/live-cn.m3u8",
    "feishu-sync/lives/chinese.m3u",
    "feishu-sync/result.txt",
    "feishu-sync/best_sorted.m3u",
    "feishu-sync/api/xml.php",
+   "franksun/cks2026/ls125781003/tbapi1/raw/main/XS/spider.jar",
    "hajimi/kstore/api.php",
    "wex/newwex/api.php",
    "wex/newwex/vip/jar/zb.php",
@@ -671,6 +674,20 @@
    "auto/112-69s/vod/FTY/jrk~6b9983.js",
    "auto/112-69s/vod/FTY/gbk~3c2db2.js",
    "auto/112-69s/vod/FTY/模板~8f269a.js",
+   "auto/112-69s/vod/FTY/%E4%B8%8A%E5%A4%B4%E7%9F%AD%E5%89%A7~310c1e.js",
+   "auto/112-69s/vod/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D~c7ca83.js",
+   "auto/112-69s/vod/FTY/%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E5%90%A7~7276e6.js",
+   "auto/112-69s/vod/FTY/%E7%9B%98%E4%BB%96~3aa9f2.js",
+   "auto/112-69s/vod/FTY/%E7%9F%AD%E8%A7%86%E9%A2%91~22ab8f.js",
+   "auto/112-69s/vod/FTY/%E9%85%B7%E5%A5%87MV~31a32b.js",
+   "auto/112-69s/vod/FTY/4khdr~a5ca52.js",
+   "auto/112-69s/vod/FTY/drpy2.min~75da85.js",
+   "auto/112-69s/vod/FTY/huya2~d4b8f3.js",
+   "auto/112-69s/vod/FTY/huyazhibo~caee82.js",
+   "auto/112-69s/vod/FTY/jp1~60a90a.js",
+   "auto/112-69s/vod/FTY/jrk~c1cff7.js",
+   "auto/112-69s/vod/FTY/gbk~74655c.js",
+   "auto/112-69s/vod/FTY/模板~0028bd.js",
    "auto/112-69s/vod/FTY/%E4%B8%8A%E5%A4%B4%E7%9F%AD%E5%89%A7~822d7a.js",
    "auto/112-69s/vod/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D~315419.js",
    "auto/112-69s/vod/FTY/%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E5%90%A7~e98518.js",
@@ -832,6 +849,7 @@
    "auto/148-47s/jar/大卫.jar",
    "auto/15-390s/search.php",
    "auto/15-390s/js/drpy~ac0427.js",
+   "auto/15-390s/js/drpy~43e10e.js",
    "auto/15-390s/js/drpy~a164d6.js",
    "auto/15-390s/js/drpy~295926.js",
    "auto/15-390s/js/drpy~71b534.js",
@@ -895,6 +913,36 @@
    "auto/217-453s/lib/jsruntime~433889.js",
    "auto/217-453s/lib/rulekit~3d40fb.js",
    "auto/217-453s/lib/模板~259415.js",
+   "auto/218-109s/py/archiveorg~c97362.py",
+   "auto/218-109s/py/bdzy~9d3528.py",
+   "auto/218-109s/py/bilibili~43941c.py",
+   "auto/218-109s/py/ccmixter~0179e5.py",
+   "auto/218-109s/py/dianshiju_hongniu~f7fb2b.py",
+   "auto/218-109s/py/dianying_4k~10ae14.py",
+   "auto/218-109s/py/digitalbook~294c40.py",
+   "auto/218-109s/py/dongman_modu~66edda.py",
+   "auto/218-109s/py/feifan~f37207.py",
+   "auto/218-109s/py/gangtaizhibo~71edbb.py",
+   "auto/218-109s/py/girigiri_dongman~f7d483.py",
+   "auto/218-109s/py/gutendex~88e199.py",
+   "auto/218-109s/py/iptvorg~82b10d.py",
+   "auto/218-109s/py/jilupian_wsy~ba91f0.py",
+   "auto/218-109s/py/librivox~58a04a.py",
+   "auto/218-109s/py/lvyou_shipin~23635a.py",
+   "auto/218-109s/py/m3udingyue~ee2d85.py",
+   "auto/218-109s/py/meishi_zhibo~d41671.py",
+   "auto/218-109s/py/mixkit_youxi~403cdb.py",
+   "auto/218-109s/py/podcast~8f511e.py",
+   "auto/218-109s/py/radiobrowser~1da48d.py",
+   "auto/218-109s/py/ruyi_duanju~288cad.py",
+   "auto/218-109s/py/tiyushipin~df545c.py",
+   "auto/218-109s/py/tiyuzhibo~6d91e0.py",
+   "auto/218-109s/py/weiji_jiaoyu~c4d513.py",
+   "auto/218-109s/py/wordpressnews~bf5977.py",
+   "auto/218-109s/py/xinwenshipin~1f1a4c.py",
+   "auto/218-109s/py/xinwenzhibo~73bdcf.py",
+   "auto/218-109s/py/yangshiweishi~75dad9.py",
+   "auto/218-109s/py/zongyi_wsy~f73e31.py",
    "auto/218-109s/py/%E5%A5%B3%E4%BC%98%E5%BA%93~6998e2.py",
    "auto/218-109s/py/redtube~971657.py",
    "auto/218-109s/py/sexvid~cf4f15.py",
@@ -948,6 +996,16 @@
    "auto/220-85s/py/18㊙️茄子精品~af7531.py",
    "auto/220-85s/py/18㊙️茎洞入口~9aaae2.py",
    "auto/220-85s/py/18㊙️黄上黄~8ef0e6.py",
+   "auto/220-85s/py/18㊙️万物复苏~ce11b2.py",
+   "auto/220-85s/py/18㊙️妙笔影院~4cd01e.py",
+   "auto/220-85s/py/18㊙️媚惑山庄~7d30ba.py",
+   "auto/220-85s/py/18㊙️抖阴破解~bfc18c.py",
+   "auto/220-85s/py/18㊙️日久生情~ff6a7f.py",
+   "auto/220-85s/py/18㊙️炮兵网~33706a.py",
+   "auto/220-85s/py/18㊙️熟妇公寓~7076df.py",
+   "auto/220-85s/py/18㊙️茄子精品~b39cc8.py",
+   "auto/220-85s/py/18㊙️茎洞入口~24d306.py",
+   "auto/220-85s/py/18㊙️黄上黄~049bf7.py",
    "auto/220-85s/py/18㊙️万物复苏~712597.py",
    "auto/220-85s/py/18㊙️妙笔影院~b34636.py",
    "auto/220-85s/py/18㊙️媚惑山庄~96bcbf.py",
@@ -1462,6 +1520,15 @@
    "auto/259-10s/spiders/batch_20260915/spider_%E7%A7%8B%E9%9C%9E%E5%BD%B1%E9%99%A2~7db272.py",
    "auto/259-10s/spiders/batch_20260915/spider_%E8%89%B2%E4%B8%AD%E8%89%B2%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91~ffccb0.py",
    "auto/259-10s/spiders/batch_20260915/spider_cmkuuzbpj7hair~f95ac2.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E5%A4%9C%E6%99%9A%E5%B0%8F%E6%A0%91%E6%9E%97~55dc18.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E5%A5%B3%E8%8F%A9%E8%90%A8X%E5%8D%9A%E4%B8%BB%E7%B2%BE%E9%80%89%E7%94%BB%E5%BB%8A~9aaae4.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E6%97%A5%E4%B9%85%E7%94%9F%E6%83%85~ac9ce0.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E6%B7%B1%E6%B6%B2%E4%BC%A0%E5%AA%92~707d25.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E7%82%AE%E5%85%B5%E7%BD%91~f091b6.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E7%86%9F%E5%A6%87%E5%85%AC%E5%AF%93~34a07d.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E7%A7%8B%E9%9C%9E%E5%BD%B1%E9%99%A2~5f120d.py",
+   "auto/259-10s/spiders/batch_20260915/spider_%E8%89%B2%E4%B8%AD%E8%89%B2%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91~2efe90.py",
+   "auto/259-10s/spiders/batch_20260915/spider_cmkuuzbpj7hair~709302.py",
    "auto/259-10s/spiders/batch_20260915/spider_%E5%A4%9C%E6%99%9A%E5%B0%8F%E6%A0%91%E6%9E%97~314bc8.py",
    "auto/259-10s/spiders/batch_20260915/spider_%E5%A5%B3%E8%8F%A9%E8%90%A8X%E5%8D%9A%E4%B8%BB%E7%B2%BE%E9%80%89%E7%94%BB%E5%BB%8A~ef5311.py",
    "auto/259-10s/spiders/batch_20260915/spider_%E6%97%A5%E4%B9%85%E7%94%9F%E6%83%85~25157d.py",
@@ -1791,6 +1858,23 @@
    "feishu-sync/lib/drpy-core-lite.min~f12f63.js",
    "feishu-sync/lib/drpy-core-lite.min~df158b.js",
    "feishu-sync/heads/main/drpy2.min~ad7872.js",
+   "feishu-sync/heads/master/output/user_result~e42390.m3u",
+   "feishu-sync/live-cn~9eadec.m3u8",
+   "feishu-sync/Gather~01beea.m3u",
+   "feishu-sync/playlist~31e0c4.m3u8",
+   "feishu-sync/output/ipv4/result~a9199b.m3u",
+   "feishu-sync/output/ipv6/result~254e9e.m3u",
+   "feishu-sync/output/result~471846.m3u",
+   "feishu-sync/lives/chinese~57114b.m3u",
+   "feishu-sync/live~d3f550.m3u",
+   "feishu-sync/IPTV~3a0978.m3u",
+   "feishu-sync/best_sorted~a40922.m3u",
+   "feishu-sync/tv/m3u/ipv6~868848.m3u",
+   "feishu-sync/result~1e37bc.txt",
+   "feishu-sync/heads/main/ipv4~5c92d3.m3u",
+   "feishu-sync/heads/main/ipv6~e29bcc.m3u",
+   "feishu-sync/output/all_merged~c538ba.m3u",
+   "feishu-sync/best_sorted~d09231.m3u",
    "feishu-sync/live-cn~c29f24.m3u8",
    "feishu-sync/Gather~9957d5.m3u",
    "feishu-sync/playlist~d2207f.m3u8",
@@ -1876,6 +1960,7 @@
    "feishu-sync/index.php",
    "feishu-sync/live~ce9772.m3u",
    "feishu-sync/cctv~f670af.php",
+   "franksun/cks2026/ls125781003/tbapi1/raw/main/XS/spider~ae3638.jar",
    "franksun/cks2026/ls125781003/tbapi1/raw/main/XS/spider~f497cf.jar",
    "franksun/cks2026/ls125781003/tbapi1/raw/main/XS/spider~afa9b9.jar",
    "franksun/cks2026/ls125781003/tbapi1/raw/main/XS/spider~d269a9.jar",
