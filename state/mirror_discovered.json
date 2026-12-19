@@ -1,5 +1,5 @@
 {
- "scanned_at": 1797633423.728284,
+ "scanned_at": 1797717057.402503,
  "queries": {
   "github": [
    "gh-proxy",
@@ -14,5 +14,12 @@
   ]
  },
  "list_urls": [],
- "hosts": {}
+ "hosts": {
+  "your-worker.workers.dev": 8,
+  "ghp.example.com": 4,
+  "gh-proxy.com": 2,
+  "gh-proxy.gdpicp.top": 2,
+  "api.gitproxy.dev": 2,
+  "ghfast.top": 1
+ }
 }
