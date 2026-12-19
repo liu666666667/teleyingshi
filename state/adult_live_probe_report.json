@@ -1,13 +1,13 @@
 {
-  "ts": "2026-12-13T12:37:27Z",
-  "duration_s": 2044.6,
+  "ts": "2026-12-19T08:45:41Z",
+  "duration_s": 2060.8,
   "files": 36,
   "urls": 58519,
-  "alive": 58519,
-  "dead": 0,
-  "unverifiable_kept": 35353,
-  "alive_rate": 1.0,
-  "removed_lines": 0,
+  "alive": 58516,
+  "dead": 3,
+  "unverifiable_kept": 35365,
+  "alive_rate": 0.9999,
+  "removed_lines": 6,
   "removed_files": [],
   "lives_pruned": 0,
   "channels_json": {
@@ -382,11 +382,11 @@
     },
     "cdn.adultiptv.net": {
       "total": 67,
-      "alive": 32,
+      "alive": 53,
       "codes": {
-        "0": 35,
-        "200": 17,
-        "206": 15
+        "206": 27,
+        "200": 26,
+        "0": 14
       }
     },
     "cdns.jp-primehome.com:8000": {
@@ -591,8 +591,7 @@
       "total": 24,
       "alive": 24,
       "codes": {
-        "200": 14,
-        "206": 10
+        "206": 24
       }
     },
     "47b61.cdnedge.live": {
@@ -604,9 +603,9 @@
     },
     "59ec5453559f0.streamlock.net": {
       "total": 2,
-      "alive": 0,
+      "alive": 2,
       "codes": {
-        "0": 2
+        "206": 2
       }
     },
     "5ee7c2b857b7f.streamlock.net": {
@@ -657,14 +656,14 @@
       "total": 1,
       "alive": 1,
       "codes": {
-        "200": 1
+        "206": 1
       }
     },
     "askzybf.com": {
       "total": 42,
-      "alive": 42,
+      "alive": 0,
       "codes": {
-        "200": 42
+        "0": 42
       }
     },
     "askzybfvideo.com": {
@@ -849,8 +848,7 @@
       "total": 5,
       "alive": 5,
       "codes": {
-        "200": 3,
-        "206": 2
+        "206": 5
       }
     },
     "e2fa6.cdnedge.live": {
@@ -871,10 +869,10 @@
     },
     "fc.maa1804.com": {
       "total": 122,
-      "alive": 7,
+      "alive": 20,
       "codes": {
-        "0": 115,
-        "200": 7
+        "0": 102,
+        "200": 20
       }
     },
     "fc.maa1808.com": {
@@ -974,16 +972,16 @@
       "total": 2,
       "alive": 2,
       "codes": {
-        "200": 1,
-        "206": 1
+        "206": 1,
+        "200": 1
       }
     },
     "lbbf9.com": {
       "total": 29,
       "alive": 29,
       "codes": {
-        "200": 24,
-        "206": 5
+        "206": 17,
+        "200": 12
       }
     },
     "live.redtraffic.net": {
@@ -1324,8 +1322,7 @@
       "total": 21,
       "alive": 21,
       "codes": {
-        "206": 11,
-        "200": 10
+        "200": 21
       }
     },
     "v.kdou5.com": {
@@ -1449,18 +1446,18 @@
     },
     "vip1.fhbf9.com": {
       "total": 8,
-      "alive": 0,
+      "alive": 8,
       "codes": {
-        "0": 8
+        "206": 6,
+        "200": 2
       }
     },
     "vip1.slbfsl.com": {
       "total": 135,
-      "alive": 129,
+      "alive": 135,
       "codes": {
-        "200": 112,
-        "206": 17,
-        "0": 6
+        "200": 122,
+        "206": 13
       }
     },
     "vip2.bfbfhao.com": {
@@ -1474,47 +1471,45 @@
       "total": 12,
       "alive": 12,
       "codes": {
-        "200": 8,
-        "206": 4
+        "206": 12
       }
     },
     "vip2.slbfsl.com": {
       "total": 692,
       "alive": 692,
       "codes": {
-        "200": 642,
-        "206": 50
+        "200": 648,
+        "206": 44
       }
     },
     "vip3.lbbf9.com": {
       "total": 11,
       "alive": 11,
       "codes": {
-        "200": 10,
-        "206": 1
+        "206": 11
       }
     },
     "vip4.ddyunbo.com": {
       "total": 427,
-      "alive": 427,
+      "alive": 426,
       "codes": {
-        "200": 389,
-        "206": 38
+        "206": 426,
+        "404": 1
       }
     },
     "vip5.3sybf.com": {
       "total": 2,
       "alive": 2,
       "codes": {
-        "200": 1,
-        "206": 1
+        "206": 1,
+        "200": 1
       }
     },
     "vip5.ddyunbo.com": {
       "total": 2,
-      "alive": 2,
+      "alive": 0,
       "codes": {
-        "200": 2
+        "404": 2
       }
     },
     "vip6.3sybf.com": {
@@ -1542,7 +1537,8 @@
       "total": 11,
       "alive": 11,
       "codes": {
-        "200": 11
+        "200": 9,
+        "206": 2
       }
     },
     "vod.mycamtv.net": {
@@ -1561,10 +1557,9 @@
     },
     "vod3.ttbfp5.com": {
       "total": 470,
-      "alive": 20,
+      "alive": 0,
       "codes": {
-        "0": 450,
-        "206": 20
+        "0": 470
       }
     },
     "vod3.xiusebf3.com": {
@@ -1599,8 +1594,8 @@
       "total": 3,
       "alive": 3,
       "codes": {
-        "200": 2,
-        "206": 1
+        "206": 2,
+        "200": 1
       }
     },
     "xiusebf1.com": {
@@ -1689,8 +1684,8 @@
     },
     "cat18.txt": {
       "before": 573,
-      "after": 573,
-      "removed": 0
+      "after": 572,
+      "removed": 1
     },
     "cat19.txt": {
       "before": 3091,
@@ -1784,13 +1779,13 @@
     },
     "cat47.txt": {
       "before": 5604,
-      "after": 5604,
-      "removed": 0
+      "after": 5600,
+      "removed": 4
     },
     "cat48.txt": {
       "before": 8820,
-      "after": 8820,
-      "removed": 0
+      "after": 8819,
+      "removed": 1
     },
     "cat49.txt": {
       "before": 104,
