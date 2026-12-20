@@ -1,12 +1,12 @@
 {
- "audited_at": "2026-12-12",
+ "audited_at": "2026-12-20",
  "note": "画质池与推荐版的唯一事实源；由质量审计更新，daily 构建前做存活校验。/api 为实测时使用的接口，构建时覆盖进站点条目。",
  "recommended": [
   {
    "key": "巨量",
    "api": "https://api.juliang.live/api/provide/vod/",
    "name": "巨量",
-   "evidence": "audited 2026-12-12"
+   "evidence": "audited 2026-12-20"
   },
   {
    "key": "木吉资源",
@@ -28,6 +28,18 @@
   }
  ],
  "p1080": [
+  {
+   "key": "zuid",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "res": [
+    1920,
+    1080
+   ],
+   "bitrate_kbps": 2754,
+   "dl_kbps": 7749,
+   "duration_s": 7506.4,
+   "evidence": "audited 2026-12-20"
+  },
   {
    "key": "木吉资源",
    "api": "https://mujiziyuan00.com/api.php/provide/vod",
@@ -63,21 +75,21 @@
    "dl_kbps": 602,
    "duration_s": 2739,
    "evidence": "carried 2026-12-12"
-  },
-  {
-   "key": "yonghu_ffzyapi8_com",
-   "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
-   "res": [
-    1920,
-    1080
-   ],
-   "bitrate_kbps": 1834,
-   "dl_kbps": 1089,
-   "duration_s": 2660,
-   "evidence": "carried 2026-12-12"
   }
  ],
  "p720": [
+  {
+   "key": "3a565658ffb7ec926e61756240866e64",
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "res": [
+    1280,
+    720
+   ],
+   "bitrate_kbps": 1355,
+   "dl_kbps": 4100,
+   "duration_s": 7087.3,
+   "evidence": "audited 2026-12-20"
+  },
   {
    "key": "iQIYI采集网",
    "api": "https://www.iqiyizyapi.com/api.php/provide/vod/",
@@ -110,17 +122,6 @@
    ],
    "bitrate_kbps": 450,
    "dl_kbps": 489,
-   "evidence": "carried 2026-12-12"
-  },
-  {
-   "key": "k62f09e",
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "res": [
-    1280,
-    720
-   ],
-   "bitrate_kbps": 1076,
-   "dl_kbps": 858,
    "evidence": "carried 2026-12-12"
   }
  ]
