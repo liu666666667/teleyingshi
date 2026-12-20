@@ -478,6 +478,16 @@
    "url": "https://vip.nxflv.com/home/api?uid=701203&key=bltuyCEFKLTX013679&url="
   },
   {
+   "name": "leduo",
+   "type": 1,
+   "url": "https://api.ldjx.cc/wp-api/getvodurl.php?token=1001&vid=",
+   "ext": {
+    "flag": [
+     "leduo"
+    ]
+   }
+  },
+  {
    "name": "欢雨",
    "type": 1,
    "url": "http://www.youhuifuligou.com/json/?id=7&url=",
@@ -2157,8 +2167,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-20-b1",
- "updated_at": "2026-12-20T05:52:35+08:00",
+ "version": "2026-12-21-b1",
+ "updated_at": "2026-12-21T06:05:46+08:00",
  "sites": [
   {
    "key": "Cat_聚合短剧",
@@ -2297,7 +2307,7 @@
     "分类": "抖音短剧$20#快手短剧$21#视频号短剧$22#热播短剧$23",
     "分类链接": "http://www.duanjutv.cc/vodtype/{cateId}-{catePg}.html;;m"
    },
-   "jar": "https://api.gitproxy.dev/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -2628,7 +2638,7 @@
     "分类url": "http://vip.zhuiying.cyou/index.php/vod/show/id/{cateId}/page/{catePg}/are/{are}/by/{by}/class/{class}/lang/{lang}/year/{year}.html",
     "分类": "電影$2#剧集$1#綜藝$3#動漫$4#短剧$20#體育$21"
    },
-   "jar": "https://api.gitproxy.dev/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -4505,7 +4515,7 @@
    "name": "😾夜猫短剧",
    "type": 3,
    "api": "csp_YMduanju",
-   "jar": "https://api.gitproxy.dev/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -4527,7 +4537,7 @@
     "搜索url": "https://www.duanjuxia.cn/index.php/vod/search.html?wd={wd}",
     "分类url": "https://www.duanjuxia.cn/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/year/{year}/page/{catePg}.html"
    },
-   "jar": "https://api.gitproxy.dev/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -5479,6 +5489,16 @@
    "group": "短剧"
   },
   {
+   "key": "weiguan_duanju",
+   "name": "[影视]围观短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/weiguan_duanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
    "key": "haokan_duanju",
    "name": "[影视]好看短剧",
    "type": 3,
@@ -5919,7 +5939,7 @@
    "key": "drpy_13",
    "name": "▣上头短剧",
    "type": 3,
-   "api": "https://api.gitproxy.dev/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+   "api": "https://github.mayx.eu.org/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
    "ext": "./deps/auto/112-69s/vod/FTY/%E4%B8%8A%E5%A4%B4%E7%9F%AD%E5%89%A7.js",
    "searchable": 1,
    "quickSearch": 1,

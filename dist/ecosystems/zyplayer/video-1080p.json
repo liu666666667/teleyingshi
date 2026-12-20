@@ -1,8 +1,30 @@
 {
  "sites": [
   {
-   "key": "木吉资源",
+   "key": "zuid",
    "name": "1080P①",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "短剧",
+    "国产剧",
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "爱情片",
+    "纪录片",
+    "动画片",
+    "欧美剧",
+    "香港剧"
+   ],
+   "group": "综合-采集站"
+  },
+  {
+   "key": "木吉资源",
+   "name": "1080P②",
    "type": 1,
    "api": "https://mujiziyuan00.com/api.php/provide/vod",
    "searchable": 1,
@@ -12,7 +34,7 @@
   },
   {
    "key": "巨量",
-   "name": "1080P②",
+   "name": "1080P③",
    "type": 1,
    "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
@@ -22,19 +44,9 @@
   },
   {
    "key": "live012",
-   "name": "1080P③",
-   "type": 1,
-   "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "yonghu_ffzyapi8_com",
    "name": "1080P④",
    "type": 1,
-   "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
+   "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,

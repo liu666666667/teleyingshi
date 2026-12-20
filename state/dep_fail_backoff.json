@@ -52855,14 +52855,6 @@
   "next_retry_at": "2026-10-04 01:53:55",
   "dead": false
  },
- "feishu-sync|https://github.mayx.eu.org/https://raw.githubusercontent.com/yihad168/tv/refs/heads/main/tv.m3u": {
-  "fail_count": 2,
-  "first_fail_at": "2026-10-02 01:53:55",
-  "last_fail_at": "2026-10-09 01:17:51",
-  "last_error": "HTTP 404",
-  "next_retry_at": "2026-10-13 01:17:51",
-  "dead": false
- },
  "auto/5-390s|https://github.mxw.qzz.io/https://raw.githubusercontent.com/sqspot/tac/main/js/豆瓣.js": {
   "fail_count": 2,
   "first_fail_at": "2026-10-02 03:21:16",
@@ -148496,11 +148488,11 @@
   "dead": false
  },
  "auto/8-551s|https://raw.githubusercontent.com/Leingy/tvbox-config/main/libs/jar/Panda.jar": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-08 13:10:29",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 404",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/8-551s|https://raw.githubusercontent.com/Leingy/tvbox-config/main/libs/js/TVB云播.js": {
@@ -165824,19 +165816,19 @@
   "dead": false
  },
  "feishu-sync|http://live.example.com/cctv1.m3u8": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-11 09:55:13",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "feishu-sync|http://live.example.com/ws.m3u8": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-11 09:55:13",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/8-551s|https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/少儿教育.json": {
@@ -168960,11 +168952,11 @@
   "dead": false
  },
  "feishu-sync|https://yparse.jn1.cc/index.php?url=": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-12 03:29:03",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "content not js/jar/json (b'<!DOCTYPE html><html lan')",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/16-374s|http://mao.laigc.com/bc.jar": {
@@ -179824,11 +179816,11 @@
   "dead": false
  },
  "deepseek/8815wmz|https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/main/py/悦听吧.py": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 08:40:32",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 404",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "hajimi/kstore|https://pan.szfx.top/down.php/82192de86986cf1d3146ecdcf3b6dc7d.py": {
@@ -179840,11 +179832,11 @@
   "dead": false
  },
  "deepseek/8815wmz|https://raw.gitcode.com/2501_90909032/oooo/blobs/090afa22836ca90a8ae421e3e03a0a51a57bcbbc/261213.jar": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 08:40:32",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 418",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "jinying/wdjyys|https://catbox.n13.club/t4/heihu.php": {
@@ -180253,14 +180245,6 @@
   "last_fail_at": "2026-12-13 08:40:32",
   "last_error": "HTTP 404",
   "next_retry_at": "2026-12-15 08:40:32",
-  "dead": false
- },
- "auto/7-698s|http://jiduo.3116598.xyz/PHP/fytg.php": {
-  "fail_count": 2,
-  "first_fail_at": "2026-12-13 08:40:32",
-  "last_fail_at": "2026-12-15 23:48:51",
-  "last_error": "download hang (DNS?) after 15s",
-  "next_retry_at": "2026-12-19 23:48:51",
   "dead": false
  },
  "auto/70-106s|https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/Bil/软件教程.json": {
@@ -181912,11 +181896,11 @@
   "dead": false
  },
  "auto/14-400s|https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/js/drpy.js": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 13:22:49",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 404",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/10-471s|https://agit.ai/wzs1973/test/raw/branch/master/jar/XBiu.jar": {
@@ -181936,11 +181920,11 @@
   "dead": false
  },
  "auto/14-400s|https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/lib/drpy2.min.js": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 13:22:49",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 404",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/10-471s|https://agit.ai/wzs1973/test/raw/branch/master/XB/tvb云播.json": {
@@ -182168,11 +182152,11 @@
   "dead": false
  },
  "auto/33-219s|https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 13:22:49",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 451",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/41-182s|https://tangsan99999.github.io/jar/custom_spider.jar": {
@@ -184120,11 +184104,11 @@
   "dead": false
  },
  "auto/180-31s|https://rebozj.pro/type/id-.html?wd={wd}": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 13:22:49",
-  "last_fail_at": "2026-12-15 23:48:51",
-  "last_error": "content not js/jar/json (b'<!DOCTYPE html>\\r\\n<html>\\r')",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "download hang (DNS?) after 15s",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/217-295s|https://raw.githubusercontent.com/app/log": {
@@ -184152,19 +184136,19 @@
   "dead": false
  },
  "auto/182-29s|https://cnb.cool/sky-007/Fish/-/commit-assets/download/a49a168e7caae960d2012a199e763265eac46935/moyuer-fish07050818.jar": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 13:22:49",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "HTTP 404",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/180-31s|https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1704761840381/c(1).txt": {
-  "fail_count": 2,
+  "fail_count": 3,
   "first_fail_at": "2026-12-13 13:22:49",
-  "last_fail_at": "2026-12-15 23:48:51",
+  "last_fail_at": "2026-12-20 22:17:58",
   "last_error": "dep collect failed",
-  "next_retry_at": "2026-12-19 23:48:51",
+  "next_retry_at": "2026-12-28 22:17:58",
   "dead": false
  },
  "auto/219-272s|https://gh.sixyin.com/https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E7%88%B1%E7%9C%8B%E6%9C%BA%E5%99%A8%E4%BA%BA.py": {
@@ -198709,6 +198693,190 @@
   "last_fail_at": "2026-12-19 22:04:59",
   "last_error": "HTTP 404",
   "next_retry_at": "2026-12-21 22:04:59",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/lib/drpy2.min.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/豆瓣.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/youtube2.json": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/lib/lf_search3_min.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/pgYT.jar": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/欧乐影院.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/ikanbotsq.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/ck.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/欧帝影院2.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/小宝影院2.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/if101.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/宝片[V2].js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/欧帝影院.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/18哈2.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/UM电影[V2].js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/多瑙影视.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/南瓜影视.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/起飞影院.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/北极狐[V2].js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/555影视[V2].js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/15-390s|https://github.mayx.eu.org/https://raw.githubusercontent.com/sqspot/tac/main/js/ikanbot3.js": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
+  "dead": false
+ },
+ "auto/120-59s|https://github.mayx.eu.org/https://raw.githubusercontent.com/frxz751113/AAAAA/refs/heads/main/json/spider1.jar": {
+  "fail_count": 1,
+  "first_fail_at": "2026-12-20 22:17:58",
+  "last_fail_at": "2026-12-20 22:17:58",
+  "last_error": "HTTP 404",
+  "next_retry_at": "2026-12-22 22:17:58",
   "dead": false
  }
 }
