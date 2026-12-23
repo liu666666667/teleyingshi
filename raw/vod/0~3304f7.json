@@ -1,5 +1,5 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/29274aabc93ee5a8d371441eeecc9245.jpg;md5;f78e7f35f6e342f27de9e855799248bd",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "parses": [],
   "lives": [
@@ -100,44 +100,26 @@
       "filterable": 0
     },
     {
-      "key": "非凡资源",
-      "name": "非凡资源",
+      "key": "厂长┃二号",
+      "name": "厂长 · 二号",
       "type": 1,
-      "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.changzhang.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "非凡资源2",
-      "name": "非凡资源2",
+      "key": "优质┃采集",
+      "name": "优质",
       "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "大奶子 | 采集",
-      "name": "大奶子",
-      "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "鸡坤 | 采集",
-      "name": "鸡坤",
-      "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "点我切源",
-      "name": "片单 · <Fix夸父AI瓜子看球>",
+      "name": "片单 · <Fix所有>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -445,6 +427,15 @@
       "ext": {
         "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
       }
+    },
+    {
+      "key": "精品 | 采集",
+      "name": "精品",
+      "type": 1,
+      "api": "https://www.jingpinx.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ]
 }

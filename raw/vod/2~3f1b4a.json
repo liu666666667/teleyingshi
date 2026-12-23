@@ -320,10 +320,42 @@
       "playerType": 1
     },
     {
+      "name": "Guovin•iptv",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Guovin%E2%80%A2iptv",
+      "playerType": 1
+    },
+    {
+      "name": "电视直播•ipv4",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E2%80%A2ipv4",
+      "playerType": 1
+    },
+    {
+      "name": "范明明•ipv6",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
+      "playerType": 1
+    },
+    {
+      "name": "范明明•itv",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2itv",
+      "playerType": 1
+    },
+    {
       "name": "初秋语•综合",
       "type": 0,
       "url": "./list.txt",
       "playerType": 2,
+      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "Ray•综合",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Ray%E2%80%A2%E7%BB%BC%E5%90%88",
+      "playerType": 1,
       "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
@@ -335,12 +367,37 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
+      "name": "YuanHsing•油管",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/YuanHsing%E2%80%A2%E6%B2%B9%E7%AE%A1",
+      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "BMCH",
+      "type": "0",
+      "pass": true,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/BMCH",
+      "epg": "https://epg.v1.mk/json?ch={name}&date={date}",
+      "logo": "https://epg.v1.mk/logo/{name}.png"
+    },
+    {
       "name": "live",
       "type": 0,
       "url": "./tvlive.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "live",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/live",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
@@ -354,10 +411,87 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
+      "name": "zbds",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/zbds",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "cntv",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/cntv",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "中文",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E4%B8%AD%E6%96%87",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "范明明•ipv6",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
+      "playerType": 2,
+      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "YueChan•综合",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/YueChan%E2%80%A2%E7%BB%BC%E5%90%88",
+      "playerType": 1,
+      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
       "name": "初秋语•电台",
       "type": 0,
       "url": "./radio.txt",
       "playerType": 1
+    },
+    {
+      "name": "范明明•电台1",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2%E7%94%B5%E5%8F%B01",
+      "playerType": 1
+    },
+    {
+      "name": "范明明•电台2",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2%E7%94%B5%E5%8F%B02",
+      "playerType": 1
+    },
+    {
+      "name": "16万•MV",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/16%E4%B8%87%E2%80%A2MV"
+    },
+    {
+      "name": "V4聚合（卡顿请按左┃右键换线）",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/V4%E8%81%9A%E5%90%88%EF%BC%88%E5%8D%A1%E9%A1%BF%E8%AF%B7%E6%8C%89%E5%B7%A6%E2%94%83%E5%8F%B3%E9%94%AE%E6%8D%A2%E7%BA%BF%EF%BC%89",
+      "playerType": 2,
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+      "logo": "https://epg.v1.mk/logo/{name}.png"
+    },
+    {
+      "name": "V6范明明",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/V6%E8%8C%83%E6%98%8E%E6%98%8E",
+      "playerType": 2
     },
     {
       "name": "初秋语",
@@ -454,7 +588,25 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+    },
+    {
+      "key": "多多",
+      "name": "多多 • APP",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "host": "https://dduotv.com",
+        "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+        "dev": "com.web.player",
+        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+        "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+        "web-sign": "ddtvf65f3a83d8d9ad6f"
+      },
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "剧圈99",
@@ -469,7 +621,7 @@
         "buildNumber": "2002",
         "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "半日99",
@@ -484,7 +636,7 @@
         "buildNumber": "2001",
         "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "天堂",
@@ -505,7 +657,7 @@
         "version": "3.0.0.7",
         "decrypt": "1"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "苹果",
@@ -526,7 +678,7 @@
         "version": "1.0.0.3",
         "decrypt": "1"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "茉莉Get",
@@ -541,7 +693,7 @@
         "dataIv": "88689667dce61725",
         "ua": "ExoPlayerLib/2.18.1"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "搬运",
@@ -551,7 +703,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "指南",
@@ -566,7 +718,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "茉莉",
@@ -582,7 +734,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "即刻",
@@ -596,7 +748,7 @@
         "type": "list"
       },
       "timeout": 60,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "七猫短剧",
@@ -604,7 +756,7 @@
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "围观短剧",
@@ -612,14 +764,14 @@
       "type": 3,
       "api": "csp_ShortWeiguan",
       "genre": "shortdrama",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "独播影视",
       "name": "独播 • 影视",
       "type": 3,
       "api": "csp_Duboku",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "爱看机器人",
@@ -629,21 +781,21 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
       "api": "csp_AnimeXifan",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "吉里动漫",
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "呦呦DJ",
@@ -656,7 +808,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "听友听书",
@@ -669,7 +821,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "博看听书",
@@ -682,7 +834,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "xkyk_4k_pan",
@@ -700,7 +852,7 @@
         "综艺",
         "纪录片"
       ],
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "U酷资源風",
@@ -734,7 +886,18 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+    },
+    {
+      "key": "juliang",
+      "name": "影视 • 巨量",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "modu",
@@ -745,7 +908,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "zy360",
@@ -756,7 +919,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "zxzj",
@@ -1009,7 +1172,17 @@
       "type": 3,
       "api": "csp_YGP",
       "searchable": 0,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+    },
+    {
+      "key": "天鹅",
+      "name": "天鹅 • APP",
+      "type": 3,
+      "api": "csp_AppTe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "88看球",
@@ -1022,7 +1195,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "飞球体育",
@@ -1035,7 +1208,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "瓜子体育",
@@ -1048,7 +1221,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "咖啡体育",
@@ -1061,7 +1234,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "球通体育",
@@ -1074,7 +1247,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "蜻蜓FM",
@@ -1087,7 +1260,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "戏曲多多",
@@ -1100,7 +1273,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "少儿教育",
@@ -1118,7 +1291,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "小学课堂",
@@ -1136,7 +1309,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "初中课堂",
@@ -1154,7 +1327,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "高中课堂",
@@ -1172,7 +1345,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "急救教学",
@@ -1187,7 +1360,7 @@
         "ratio": 3.8
       },
       "gridview": "0-0-4.1",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "养生堂",
@@ -1201,7 +1374,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "豆",
@@ -1755,7 +1928,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "华谊",
@@ -1776,43 +1949,7 @@
         "version": "6.0.0.1",
         "decrypt": "0"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "河马短剧",
-      "name": "河马 • 短剧",
-      "type": 3,
-      "api": "csp_ShortHema",
-      "genre": "shortdrama",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "瓜子影视",
-      "name": "瓜子 • 影视",
-      "type": 3,
-      "api": "csp_Gz360",
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://api.w32z7vtd.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com",
-          "https://gzapi.45366fut.com",
-          "https://gzapi.n55zw7th.com",
-          "https://gzapi.tt9butrf.com",
-          "https://gzapi.unggfd5u.com"
-        ]
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "金牌影视",
-      "name": "金牌 • 影视",
-      "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "1905",
@@ -1822,14 +1959,14 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "漫国动漫",
       "name": "漫国 • 动漫",
       "type": 3,
       "api": "csp_AnimeGHG",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "兔小贝",
@@ -1843,7 +1980,19 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+    },
+    {
+      "key": "电影天堂",
+      "name": "影视 • 电影天堂",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "极速资源",
@@ -1887,18 +2036,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "juliang",
-      "name": "影视 • 巨量",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "wujin",
@@ -1909,7 +2047,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a986f2d3fd4eab9180ec2bb66c9c9d8c;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "仓鼠",

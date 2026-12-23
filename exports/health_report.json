@@ -1,126 +1,86 @@
 {
- "generated_at": "2026-12-22T01:43:49",
+ "generated_at": "2026-12-23T00:09:41",
  "is_baseline": false,
  "vod": {
-  "total": 5683,
+  "total": 5429,
   "summary": {
-   "healthy": 178,
-   "degraded": 1600,
-   "unknown": 3356,
-   "dead": 549
+   "healthy": 177,
+   "degraded": 1551,
+   "unknown": 3271,
+   "dead": 430
   },
   "new": [
    {
-    "key": "率率",
-    "name": "影视 • 率率[直连]",
+    "key": "site006",
+    "name": "大众资源",
     "health": "unknown"
    },
    {
-    "key": "影视量子29",
-    "name": "影视  量子",
-    "health": "unknown"
-   },
-   {
-    "key": "新浪资源35",
-    "name": "新浪资源",
-    "health": "unknown"
-   },
-   {
-    "key": "cms_liangzi",
-    "name": "⚡量子采集",
-    "health": "unknown"
-   },
-   {
-    "key": "live065",
-    "name": "暴风秒播 [692ms]",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-BtGoogle",
-    "name": "zj-BtGoogle",
-    "health": "unknown"
-   },
-   {
-    "key": "zj-剧小满",
-    "name": "zj-剧小满",
-    "health": "unknown"
-   },
-   {
-    "key": "tianji_yingshi",
-    "name": "[影视]天际影视",
-    "health": "unknown"
-   },
-   {
-    "key": "tianji_app",
-    "name": "[影视]天际影视新",
-    "health": "unknown"
-   },
-   {
-    "key": "Glimmer-iKun",
-    "name": "[测试]iKun-G",
+    "key": "site005",
+    "name": "电影天堂·备线",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "电影天堂-4",
-    "name": "🧞无广┃[采集]"
+    "key": "biliys",
+    "name": "[380ms|王二小] 🅱哔哩┃影视🅱"
    },
    {
-    "key": "iKun资源",
-    "name": "[590ms|5] iKun资源"
+    "key": "csp_Tvyb",
+    "name": "☁️TVB云播"
    },
    {
-    "key": "ikunzy-2",
-    "name": "影视 🔰 ikun[直连]"
+    "key": "cms_ba51fa80",
+    "name": "牛牛资源"
    },
    {
-    "key": "色逼",
-    "name": "[137ms|zy] 🍊色逼"
+    "key": "cms_670db673",
+    "name": "丫丫资源"
    },
    {
-    "key": "11辣椒资源",
-    "name": "apilj辣椒资源"
+    "key": "cms_5df75282",
+    "name": "闪电资源"
    },
    {
-    "key": "16952cefcaeeda11b0bae2529a576e12",
-    "name": "11-暴风"
+    "key": "cms_b76a940e",
+    "name": "红牛资源"
    },
    {
-    "key": "IK",
-    "name": "IK"
+    "key": "s994685",
+    "name": "红牛资源"
    },
    {
-    "key": "杏吧",
-    "name": "[137ms|zy] 🍊杏吧"
+    "key": "cms_de35b0af",
+    "name": "索尼资源"
    },
    {
-    "key": "155资源站",
-    "name": "155 | 采集"
+    "key": "b01",
+    "name": "豪华资源"
    },
    {
-    "key": "鸡坤",
-    "name": "鸡坤 | 采集"
+    "key": "cms_7ced0073",
+    "name": "豪华资源"
    },
    {
-    "key": "a7309ad5614fb7c13fa6d3e49639f8be",
-    "name": "63-丫丫"
+    "key": "csp_xml_c02",
+    "name": "量子资源"
    },
    {
-    "key": "6e31126e4b7e6db33dcde3d30e309463",
-    "name": "55-最大"
+    "key": "cms_bfe3ee93",
+    "name": "光速资源"
    },
    {
-    "key": "site_1787075223334",
-    "name": "快车"
+    "key": "cms_bfzy2",
+    "name": "暴风 · 资源"
    },
    {
-    "key": "牛牛资源",
-    "name": "[322ms|我的] 牛牛资源"
+    "key": "cms_6ec3df1a",
+    "name": "金鹰资源"
    },
    {
-    "key": "牛牛影视",
-    "name": "[590ms|5] 牛牛影视"
+    "key": "cms_ffbd9b46",
+    "name": "新浪资源"
    }
   ],
   "down": [
@@ -157,12 +117,6 @@
    {
     "key": "csp_XBPQ_饭团",
     "name": "饭团",
-    "from": "degraded",
-    "to": "dead"
-   },
-   {
-    "key": "csp_Czsapp",
-    "name": "🐞厂长资源",
     "from": "degraded",
     "to": "dead"
    },
@@ -211,6 +165,12 @@
    {
     "key": "56动漫",
     "name": "56｜动漫",
+    "from": "degraded",
+    "to": "dead"
+   },
+   {
+    "key": "动漫岛",
+    "name": "动漫岛｜动漫",
     "from": "degraded",
     "to": "dead"
    }
@@ -308,43 +268,27 @@
    }
   ],
   "counts": {
-   "new": 10,
-   "gone": 1005,
-   "down": 74,
+   "new": 2,
+   "gone": 207,
+   "down": 73,
    "recovered": 21
   }
  },
  "live": {
   "total": 1653,
   "summary": {
-   "degraded": 587,
-   "healthy": 584,
-   "unknown": 436,
-   "dead": 46
+   "degraded": 582,
+   "healthy": 586,
+   "unknown": 438,
+   "dead": 47
   },
   "counts": {
-   "new": 3,
+   "new": 0,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
-  "new": [
-   {
-    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/aptv/kulao.m3u",
-    "name": "👖裤佬全量直播（自存）",
-    "health": "healthy"
-   },
-   {
-    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/aptv/suxuang.m3u",
-    "name": "suxuang IPTV（自存）",
-    "health": "healthy"
-   },
-   {
-    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/aptv/migu.m3u",
-    "name": "移动咪咕（仅移动网）",
-    "health": "healthy"
-   }
-  ],
+  "new": [],
   "down": []
  }
 }
