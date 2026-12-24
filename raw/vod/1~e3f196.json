@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/f78e7f35f6e342f27de9e855799248bd;md5;f78e7f35f6e342f27de9e855799248bd",
+  "spider": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/9d27dfc2e257edd2f1a0f34a115be155;md5;9d27dfc2e257edd2f1a0f34a115be155",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "parses": [],
   "lives": [
@@ -61,8 +61,8 @@
       "changeable": 0
     },
     {
-      "key": "360资源",
-      "name": "360资源",
+      "key": "360",
+      "name": "360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -70,19 +70,19 @@
       "filterable": 0
     },
     {
-      "key": "🎀红牛┃采集",
-      "name": "红牛",
+      "key": "💥丨爱看2k丨微广",
+      "name": "丨爱看2k丨微广",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "鸡坤 | 采集",
-      "name": "鸡坤",
+      "key": "采集视频3",
+      "name": "采集视频3",
       "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -97,8 +97,17 @@
       "filterable": 0
     },
     {
+      "key": "🎀红牛┃采集",
+      "name": "红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "点我切源",
-      "name": "片单 · <Fix所有>",
+      "name": "片单 · <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,

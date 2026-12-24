@@ -3939,34 +3939,6 @@
    "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}"
   },
   {
-   "name": "快直播体育(python)",
-   "type": 3,
-   "api": "http://urlzf.zone.id/tvjk/kzbty.py",
-   "ext": {}
-  },
-  {
-   "name": "yoo体育(python)",
-   "type": 3,
-   "api": "http://urlzf.zone.id/tvjk/yoozb.py",
-   "ext": {}
-  },
-  {
-   "name": "360pai",
-   "type": 3,
-   "api": "http://urlzf.zone.id/tvjk/360pai.py",
-   "ext": {}
-  },
-  {
-   "name": "515001",
-   "type": 3,
-   "api": "http://urlzf.zone.id/tvjk/515001.py",
-   "ext": {}
-  },
-  {
-   "name": "直播源",
-   "type": 0
-  },
-  {
    "name": "肥羊咪咕电视直播",
    "type": 0,
    "url": "http://127.0.0.1:10079/c/1800/null/http://127.0.0.1:35456/migu.m3u",
@@ -6393,6 +6365,14 @@
    }
   },
   {
+   "name": "2",
+   "type": 1,
+   "url": "https://json2.hgyx.vip/home/api?type=ys&uid=2941923&key=efghjlsxABEFHIKMOZ&url=",
+   "header": {
+    "User-Agent": "Dart/2.14 (dart:io)"
+   }
+  },
+  {
    "name": "789",
    "type": 0,
    "url": "https://m.789bh.com/?url=",
@@ -7062,6 +7042,16 @@
     "User-Agent": "Dalvik/2.1.0"
    },
    "type": 1
+  },
+  {
+   "name": "BLWH",
+   "type": 1,
+   "url": "https://coffee.1ljx.com:32000/api/?key=36d3e7f8-f971-44a7-9063-5db4f218491d&url=",
+   "ext": {
+    "header": {
+     "User-Agent": "okhttp/4.9.1"
+    }
+   }
   },
   {
    "name": "精选1",

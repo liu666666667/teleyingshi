@@ -1,46 +1,121 @@
 {
- "generated_at": "2026-12-24T00:10:56",
+ "generated_at": "2026-12-24T23:52:24",
  "is_baseline": false,
  "vod": {
-  "total": 5427,
+  "total": 5358,
   "summary": {
-   "healthy": 175,
-   "degraded": 1548,
-   "unknown": 3274,
+   "healthy": 171,
+   "degraded": 1546,
+   "unknown": 3211,
    "dead": 430
   },
   "new": [
    {
-    "key": "追忆",
-    "name": "追忆",
+    "key": "haohuazycom-3cf6",
+    "name": "豪华",
     "health": "unknown"
    },
    {
-    "key": "山楂影视",
-    "name": "💥｜山楂 | 影视",
+    "key": "幕启",
+    "name": "幕启",
+    "health": "unknown"
+   },
+   {
+    "key": "py_4355dc8b7f",
+    "name": "🥇多多免扫4K🥇",
+    "health": "unknown"
+   },
+   {
+    "key": "py_0eaa5187b6",
+    "name": "🥇快映免扫4K🥇",
+    "health": "unknown"
+   },
+   {
+    "key": "py_946d302f8b",
+    "name": "🥇木偶免扫4K🥇",
+    "health": "unknown"
+   },
+   {
+    "key": "py_3efab88130",
+    "name": "🥇欧歌免扫4K🥇",
+    "health": "unknown"
+   },
+   {
+    "key": "py_b847ae48dc",
+    "name": "🥇玩偶免扫4K🥇",
+    "health": "unknown"
+   },
+   {
+    "key": "py_ea94993af8",
+    "name": "🥇花卷免扫4K🥇",
+    "health": "unknown"
+   },
+   {
+    "key": "py_fdcba01322",
+    "name": "🧲免扫4K①·波莫",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "红牛",
-    "name": "🏆红牛hn"
+    "key": "moduzy",
+    "name": "魔都影视"
    },
    {
-    "key": "最大",
-    "name": "最大(切)"
+    "key": "百年直播",
+    "name": "[直播]百年直播"
    },
    {
-    "key": "豪华",
-    "name": "🌅豪华hh"
+    "key": "奥斯卡",
+    "name": "奥斯卡 | 采集"
    },
    {
-    "key": "live077",
-    "name": "电影天堂3·tv镜像"
+    "key": "魔都",
+    "name": "🥇💢魔都✨"
    },
    {
-    "key": "cms_jinying",
-    "name": "金鹰 · 资源"
+    "key": "咖啡·短剧",
+    "name": "☕️咖啡┃弹幕短剧"
+   },
+   {
+    "key": "ibox_ry",
+    "name": "iBox·如意资源"
+   },
+   {
+    "key": "live076",
+    "name": "电影天堂·tv镜像"
+   },
+   {
+    "key": "51视频",
+    "name": "[影视]51视频"
+   },
+   {
+    "key": "YouTube",
+    "name": "[影视]YouTube"
+   },
+   {
+    "key": "[瑟]618",
+    "name": "[瑟]618"
+   },
+   {
+    "key": "[瑟]YouTube",
+    "name": "[瑟]YouTube"
+   },
+   {
+    "key": "[瑟]神秘电影",
+    "name": "[瑟]神秘电影"
+   },
+   {
+    "key": "jp98",
+    "name": "[影视]jp98"
+   },
+   {
+    "key": "撸一天",
+    "name": "[影视]撸一天"
+   },
+   {
+    "key": "杏吧资源-xingbazy",
+    "name": "[影视]杏吧资源-xingbazy"
    }
   ],
   "down": [
@@ -228,8 +303,8 @@
    }
   ],
   "counts": {
-   "new": 2,
-   "gone": 5,
+   "new": 9,
+   "gone": 69,
    "down": 73,
    "recovered": 21
   }
@@ -237,23 +312,29 @@
  "live": {
   "total": 1653,
   "summary": {
-   "degraded": 589,
-   "healthy": 582,
-   "unknown": 434,
-   "dead": 48
+   "degraded": 617,
+   "healthy": 554,
+   "unknown": 432,
+   "dead": 50
   },
   "counts": {
    "new": 0,
    "gone": 0,
-   "down": 1,
+   "down": 2,
    "recovered": 0
   },
   "new": [],
   "down": [
    {
-    "key": "https://xiaotan.860775.xyz/mytvsuper.m3u",
-    "name": "🔑┃BOX直播",
+    "key": "https://dxawi.github.io/0/xiutan.m3u",
+    "name": "嗅探",
     "from": "healthy",
+    "to": "dead"
+   },
+   {
+    "key": "https://gcore.jsdelivr.net/gh/dxawi/0@main/tvlive.txt",
+    "name": "央卫•阿里源",
+    "from": "degraded",
     "to": "dead"
    }
   ]
