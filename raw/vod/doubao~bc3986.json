@@ -1,27 +1,6 @@
 {
   "spider": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261219.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-  "parses": [
-    {
-      "name": "王",
-      "type": 1,
-      "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
-    },
-    {
-      "name": "二",
-      "type": 1,
-      "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
-    },
-    {
-      "name": "小",
-      "type": 1,
-      "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
-    },
-    {
-      "name": "帅",
-      "type": 1,
-      "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
-    }
-  ],
+  "parses": [],
   "doh": [
     {
       "name": "Google",
@@ -182,8 +161,8 @@
   ],
   "name": "mino影视",
   "logo": "https://cfg.m2027.icu/logo.png?v=mxheh3t2",
-  "version": "auto202612220252",
-  "updateTime": "2026-12-22 02:52 (北京时间)",
+  "version": "auto202612231925",
+  "updateTime": "2026-12-23 19:25 (北京时间)",
   "lives": [
     {
       "name": "直播｜全频道（备用）",
@@ -473,7 +452,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261219.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261221.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "ge_AiQwMkv",
@@ -601,7 +580,6 @@
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       },
@@ -1836,7 +1814,7 @@
       "indexs": 0,
       "searchable": 1,
       "filterable": 1,
-      "ext": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260715/bf45/fishdrive.json",
+      "ext": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/external/ext_fishdrive_9353fcbb.json",
       "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_universal3.jpg;md5;3d0a296fe2860674f5f7f5b4caf88baf",
       "quickSearch": 0
     },
@@ -1971,6 +1949,38 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
+    },
+    {
+      "key": "SoAiHaiYin",
+      "name": "盘搜┃综合",
+      "type": 3,
+      "api": "csp_SoAiHaiYinGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "SoAiPanSoo",
+      "name": "九七┃综合",
+      "type": 3,
+      "api": "csp_SoAiPanSooGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "SoAiAiPanSo",
+      "name": "爱盘┃综合",
+      "type": 3,
+      "api": "csp_SoAiAiPanSoGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "SoAiQuanPanGuard",
+      "name": "全盘┃综合",
+      "type": 3,
+      "api": "csp_SoAiQuanPanGuard",
+      "searchable": 1,
+      "changeable": 0
     }
   ],
   "tmdb": "https://m2027.icu/3"

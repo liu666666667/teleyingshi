@@ -1,7 +1,15 @@
 {
- "generated_at": "2026-12-23 07:52:45",
+ "generated_at": "2026-12-24 07:53:14",
  "note": "DRY-RUN：只输出去重计划，不自动替换引用（人工确认后再开启）",
  "duplicate_groups": [
+  {
+   "md5": "ba09abcabb8f5eeef64dd6b08e86ee0c",
+   "paths": [
+    "deps/feishu-sync/cctv.php",
+    "deps/feishu-sync/cctv.php"
+   ],
+   "keep": "deps/feishu-sync/cctv.php"
+  },
   {
    "md5": "939ffbc2941a28ca533f2653fa4b449e",
    "paths": [
@@ -14,27 +22,11 @@
    "md5": "9bac745b9fe4ef3147f4bb87cdcd612e",
    "paths": [
     "deps/feishu-sync/cj/cjjh.php",
-    "deps/feishu-sync/cj/cjjh.php",
     "deps/feishu-sync/php.php",
+    "deps/feishu-sync/cj/cjjh.php",
     "deps/auto/7-698s/php.php"
    ],
    "keep": "deps/feishu-sync/php.php"
-  },
-  {
-   "md5": "ba09abcabb8f5eeef64dd6b08e86ee0c",
-   "paths": [
-    "deps/feishu-sync/cctv.php",
-    "deps/feishu-sync/cctv.php"
-   ],
-   "keep": "deps/feishu-sync/cctv.php"
-  },
-  {
-   "md5": "e80798750eca57470f29d1942bce39bb",
-   "paths": [
-    "deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/%E5%93%94%E6%BB%B4%E5%BD%B1%E8%A7%86.jar",
-    "deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E5%A8%B1%E4%B9%90jar/%E8%81%9A%E7%9F%AD%E8%A7%86%E9%A2%91.jar"
-   ],
-   "keep": "deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/%E5%93%94%E6%BB%B4%E5%BD%B1%E8%A7%86.jar"
   },
   {
    "md5": "fd3cefc7302f3a39a442682f802b11e5",
@@ -45,6 +37,45 @@
     "deps/auto/160-41s/HTB/PG/jar/xyqxbpq.jar"
    ],
    "keep": "deps/auto/60-137s/drpys/lib/xyqxbpq.jar"
+  },
+  {
+   "md5": "4d860d06ec233dbcb891b76055f099d5",
+   "paths": [
+    "deps/feishu-sync/rsrc/2026/0418/17/1d9136626610437ab0cac0dbe262d1ed.png",
+    "deps/sv/api/rsrc/2026/0418/17/1d9136626610437ab0cac0dbe262d1ed.png",
+    "deps/auto/76-106s/%E6%AC%A7%E6%AD%8C/jars/养生堂.jar",
+    "deps/auto/160-41s/HTB/PG/jar/xbpq.jar"
+   ],
+   "keep": "deps/auto/160-41s/HTB/PG/jar/xbpq.jar"
+  },
+  {
+   "md5": "e80798750eca57470f29d1942bce39bb",
+   "paths": [
+    "deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/%E5%93%94%E6%BB%B4%E5%BD%B1%E8%A7%86.jar",
+    "deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E5%A8%B1%E4%B9%90jar/%E8%81%9A%E7%9F%AD%E8%A7%86%E9%A2%91.jar"
+   ],
+   "keep": "deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/%E5%93%94%E6%BB%B4%E5%BD%B1%E8%A7%86.jar"
+  },
+  {
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "paths": [
+    "deps/feishu-sync/api.php",
+    "deps/feishu-sync/api.php",
+    "deps/feishu-sync/api.php",
+    "deps/feishu-sync/api.php",
+    "deps/feishu-sync/heads/main/drpy2.min.js",
+    "deps/feishu-sync/iptv~c48f94.m3u",
+    "deps/feishu-sync/live.m3u"
+   ],
+   "keep": "deps/feishu-sync/api.php"
+  },
+  {
+   "md5": "c96b69de5ace48bcf0e522147364e048",
+   "paths": [
+    "deps/feishu-sync/rsrc/2026/0810/15/d4ef68f275be721a92f218de955a8328.jpg",
+    "deps/auto/8-551s/rsrc/2026/0810/15/d4ef68f275be721a92f218de955a8328.jpg"
+   ],
+   "keep": "deps/feishu-sync/rsrc/2026/0810/15/d4ef68f275be721a92f218de955a8328.jpg"
   },
   {
    "md5": "601782fad51473fa42dff554afddf43b",
@@ -58,13 +89,33 @@
     "deps/feishu-sync/api.php",
     "deps/feishu-sync/api.php",
     "deps/feishu-sync/api.php",
-    "deps/feishu-sync/api.php",
-    "deps/feishu-sync/api.php",
-    "deps/feishu-sync/api.php",
-    "deps/feishu-sync/api.php",
     "deps/feishu-sync/api.php"
    ],
    "keep": "deps/feishu-sync/api.php"
+  },
+  {
+   "md5": "48c90b00f12401e6ecfe4be1da307c7e",
+   "paths": [
+    "deps/feishu-sync/PY/七猫.py",
+    "deps/auto/7-698s/heads/main/yingshi/py8/七猫影视.py"
+   ],
+   "keep": "deps/feishu-sync/PY/七猫.py"
+  },
+  {
+   "md5": "c517017dbbf92a529551acfd48e9564f",
+   "paths": [
+    "deps/feishu-sync/ww.php",
+    "deps/auto/7-698s/ww.php"
+   ],
+   "keep": "deps/feishu-sync/ww.php"
+  },
+  {
+   "md5": "dac15518ecb9aac330f0c2d1408dc9c1",
+   "paths": [
+    "deps/feishu-sync/lib/api.png",
+    "deps/auto/7-698s/heads/main/yingshi/js7/api.png"
+   ],
+   "keep": "deps/feishu-sync/lib/api.png"
   },
   {
    "md5": "bff0e83714a9073c270776c37cc64791",
@@ -85,64 +136,6 @@
    "keep": "deps/feishu-sync/lib/qxdj.py"
   },
   {
-   "md5": "b63a0eb8852bb7ab06500c424ccc3dae",
-   "paths": [
-    "deps/feishu-sync/rsrc/2026/0508/10/56d0b667615145949789418bff9f22a5.png",
-    "deps/sv/api/Supprise0901/api/blob/main/api.jar"
-   ],
-   "keep": "deps/sv/api/Supprise0901/api/blob/main/api.jar"
-  },
-  {
-   "md5": "48c90b00f12401e6ecfe4be1da307c7e",
-   "paths": [
-    "deps/feishu-sync/PY/七猫.py",
-    "deps/auto/7-698s/heads/main/yingshi/py8/七猫影视.py"
-   ],
-   "keep": "deps/feishu-sync/PY/七猫.py"
-  },
-  {
-   "md5": "4d860d06ec233dbcb891b76055f099d5",
-   "paths": [
-    "deps/feishu-sync/rsrc/2026/0418/17/1d9136626610437ab0cac0dbe262d1ed.png",
-    "deps/sv/api/rsrc/2026/0418/17/1d9136626610437ab0cac0dbe262d1ed.png",
-    "deps/auto/76-106s/%E6%AC%A7%E6%AD%8C/jars/养生堂.jar",
-    "deps/auto/160-41s/HTB/PG/jar/xbpq.jar"
-   ],
-   "keep": "deps/auto/160-41s/HTB/PG/jar/xbpq.jar"
-  },
-  {
-   "md5": "c517017dbbf92a529551acfd48e9564f",
-   "paths": [
-    "deps/feishu-sync/ww.php",
-    "deps/auto/7-698s/ww.php"
-   ],
-   "keep": "deps/feishu-sync/ww.php"
-  },
-  {
-   "md5": "dac15518ecb9aac330f0c2d1408dc9c1",
-   "paths": [
-    "deps/feishu-sync/lib/api.png",
-    "deps/auto/7-698s/heads/main/yingshi/js7/api.png"
-   ],
-   "keep": "deps/feishu-sync/lib/api.png"
-  },
-  {
-   "md5": "c96b69de5ace48bcf0e522147364e048",
-   "paths": [
-    "deps/feishu-sync/rsrc/2026/0810/15/d4ef68f275be721a92f218de955a8328.jpg",
-    "deps/auto/8-551s/rsrc/2026/0810/15/d4ef68f275be721a92f218de955a8328.jpg"
-   ],
-   "keep": "deps/feishu-sync/rsrc/2026/0810/15/d4ef68f275be721a92f218de955a8328.jpg"
-  },
-  {
-   "md5": "93e0decefe3a2ad8949c5fe389d6cab2",
-   "paths": [
-    "deps/feishu-sync/down.php/93e0decefe3a2ad8949c5fe389d6cab2.js",
-    "deps/auto/7-698s/heads/main/yingshi/js/聚合短剧.js"
-   ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/js/聚合短剧.js"
-  },
-  {
    "md5": "128ea626b0d78e3c01102dca5ee26172",
    "paths": [
     "deps/feishu-sync/plugin/py_bilimd.py",
@@ -159,14 +152,6 @@
    "keep": "deps/feishu-sync/plugin/py_3qu.py"
   },
   {
-   "md5": "879bd10cded0718dc68500b2c8027437",
-   "paths": [
-    "deps/feishu-sync/f/29b94aff.py",
-    "deps/auto/216-216s/py/py_190.py"
-   ],
-   "keep": "deps/feishu-sync/f/29b94aff.py"
-  },
-  {
    "md5": "4f99d6633e81c0027ea82d342550c70b",
    "paths": [
     "deps/feishu-sync/xiayede/drpy/raw/master/drpy2.min.js",
@@ -180,6 +165,39 @@
     "deps/auto/87-98s/yuyu10588/tt/raw/t/t/drpy2.min.js"
    ],
    "keep": "deps/auto/53-149s/JS/drpy2.min.js"
+  },
+  {
+   "md5": "93e0decefe3a2ad8949c5fe389d6cab2",
+   "paths": [
+    "deps/feishu-sync/down.php/93e0decefe3a2ad8949c5fe389d6cab2.js",
+    "deps/auto/7-698s/heads/main/yingshi/js/聚合短剧.js"
+   ],
+   "keep": "deps/auto/7-698s/heads/main/yingshi/js/聚合短剧.js"
+  },
+  {
+   "md5": "879bd10cded0718dc68500b2c8027437",
+   "paths": [
+    "deps/feishu-sync/f/29b94aff.py",
+    "deps/auto/216-216s/py/py_190.py"
+   ],
+   "keep": "deps/feishu-sync/f/29b94aff.py"
+  },
+  {
+   "md5": "b63a0eb8852bb7ab06500c424ccc3dae",
+   "paths": [
+    "deps/feishu-sync/rsrc/2026/0508/10/56d0b667615145949789418bff9f22a5.png",
+    "deps/sv/api/Supprise0901/api/blob/main/api.jar"
+   ],
+   "keep": "deps/sv/api/Supprise0901/api/blob/main/api.jar"
+  },
+  {
+   "md5": "2fd5cd58eb6300c53ed81c2834fcf750",
+   "paths": [
+    "deps/feishu-sync/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js",
+    "deps/shiguang/svip/heads/main/drpy_libs/drpy2.min.js",
+    "deps/auto/45-160s/app/t4/files/drpy_libs/drpy2.min.js"
+   ],
+   "keep": "deps/shiguang/svip/heads/main/drpy_libs/drpy2.min.js"
   },
   {
    "md5": "c5d8a33f5471b453097de3e97c19ec60",
@@ -198,19 +216,10 @@
    "keep": "deps/feishu-sync/lib/drpy2.min.js"
   },
   {
-   "md5": "2fd5cd58eb6300c53ed81c2834fcf750",
-   "paths": [
-    "deps/feishu-sync/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js",
-    "deps/shiguang/svip/heads/main/drpy_libs/drpy2.min.js",
-    "deps/auto/45-160s/app/t4/files/drpy_libs/drpy2.min.js"
-   ],
-   "keep": "deps/shiguang/svip/heads/main/drpy_libs/drpy2.min.js"
-  },
-  {
    "md5": "f3357ca13e600f1676dd9ed712023c93",
    "paths": [
-    "deps/feishu-sync/box/m.json",
     "deps/feishu-sync/m.json",
+    "deps/feishu-sync/box/m.json",
     "deps/feishu-sync/box/m.json"
    ],
    "keep": "deps/feishu-sync/m.json"
@@ -218,9 +227,8 @@
   {
    "md5": "c358a3c183943c85556d734ff016ae5a",
    "paths": [
-    "deps/feishu-sync/FTY/drpy2.min.js",
     "deps/feishu-sync/fantaiying/ext/-/raw/main/drpy2.min.js",
-    "deps/feishu-sync/heads/main/drpy2.min.js",
+    "deps/feishu-sync/FTY/drpy2.min.js",
     "deps/feishu-sync/heads/main/drpy2.min.js",
     "deps/auto/8-551s/heads/main/drpy2.min.js",
     "deps/auto/186-26s/FTY/drpy2.min.js"
@@ -230,20 +238,12 @@
   {
    "md5": "5cc128bbc74b5128877bc1b626efe81c",
    "paths": [
-    "deps/feishu-sync/lib/get.js",
     "deps/feishu-sync/monosodium-glutamate/wjwj/raw/master/lib/get.js",
+    "deps/feishu-sync/lib/get.js",
     "deps/feishu-sync/JS/get.js",
     "deps/auto/7-698s/heads/main/yingshi/js7/get.js"
    ],
    "keep": "deps/feishu-sync/JS/get.js"
-  },
-  {
-   "md5": "94498b1e34543d81444d3f852406973a",
-   "paths": [
-    "deps/feishu-sync/py.php",
-    "deps/auto/7-698s/py.php"
-   ],
-   "keep": "deps/feishu-sync/py.php"
   },
   {
    "md5": "32c99f8ad6864e9bd0e33ac31c597c4c",
@@ -262,37 +262,12 @@
    "keep": "deps/auto/7-698s/heads/main/yingshi/py/兄弟影视.min.py"
   },
   {
-   "md5": "2dfd46b7b542f1f4ac34e0af4ec5549b",
+   "md5": "94498b1e34543d81444d3f852406973a",
    "paths": [
-    "deps/feishu-sync/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
-    "deps/auto/217-118s/heads/main/custom/%E5%A4%AE%E5%BA%93%E4%BA%91.py"
+    "deps/feishu-sync/py.php",
+    "deps/auto/7-698s/py.php"
    ],
-   "keep": "deps/feishu-sync/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
-  },
-  {
-   "md5": "95480fedd4d5e2054cc08dbec9a7e9fd",
-   "paths": [
-    "deps/feishu-sync/zh/2242.php",
-    "deps/feishu-sync/zh/2242.php"
-   ],
-   "keep": "deps/feishu-sync/zh/2242.php"
-  },
-  {
-   "md5": "83d7645e7fa012dba942c467774e7b2b",
-   "paths": [
-    "deps/feishu-sync/down.php/83d7645e7fa012dba942c467774e7b2b.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/央视综艺.py",
-    "deps/auto/217-118s/heads/main/custom/%E5%A4%AE%E8%A7%86%E5%BD%B1%E8%A7%86.py"
-   ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/py/央视综艺.py"
-  },
-  {
-   "md5": "60fab5ff33f0b0fd88f099ae3be708bf",
-   "paths": [
-    "deps/feishu-sync/down.php/60fab5ff33f0b0fd88f099ae3be708bf.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/T3猎手.py"
-   ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/py/T3猎手.py"
+   "keep": "deps/feishu-sync/py.php"
   },
   {
    "md5": "643d3f9a0b601f25d3e372eeb66e82a5",
@@ -307,23 +282,21 @@
    "keep": "deps/auto/216-216s/py/py_119.py"
   },
   {
-   "md5": "b3d597e2db2ca2c7e7aa03b65aa172c6",
+   "md5": "2dfd46b7b542f1f4ac34e0af4ec5549b",
    "paths": [
-    "deps/feishu-sync/PY/国外剧APP.py",
-    "deps/cluntop/box/py/guowaiju.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/T3海外剧.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E5%9B%BD%E5%A4%96%E5%89%A7APP.py",
-    "deps/auto/217-118s/heads/main/custom/%E5%9B%BD%E5%A4%96%E5%89%A7.py"
+    "deps/feishu-sync/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
+    "deps/auto/217-118s/heads/main/custom/%E5%A4%AE%E5%BA%93%E4%BA%91.py"
    ],
-   "keep": "deps/feishu-sync/PY/国外剧APP.py"
+   "keep": "deps/feishu-sync/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
   },
   {
-   "md5": "21aa0f62dab10a50b3b9040744fdf372",
+   "md5": "83d7645e7fa012dba942c467774e7b2b",
    "paths": [
-    "deps/feishu-sync/heads/main/PY/八戒影视.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/八戒影视.py"
+    "deps/feishu-sync/down.php/83d7645e7fa012dba942c467774e7b2b.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/央视综艺.py",
+    "deps/auto/217-118s/heads/main/custom/%E5%A4%AE%E8%A7%86%E5%BD%B1%E8%A7%86.py"
    ],
-   "keep": "deps/feishu-sync/heads/main/PY/八戒影视.py"
+   "keep": "deps/auto/7-698s/heads/main/yingshi/py/央视综艺.py"
   },
   {
    "md5": "23f8ab276a3597af0523ec3f30e665e8",
@@ -346,30 +319,20 @@
    "keep": "deps/feishu-sync/heads/main/py/哔哩视频.py"
   },
   {
-   "md5": "96a3923b3dbf140efed030aec3d05500",
+   "md5": "95480fedd4d5e2054cc08dbec9a7e9fd",
    "paths": [
-    "deps/feishu-sync/heads/main/PY/直播平台.py",
-    "deps/auto/216-216s/py/py_168.py"
+    "deps/feishu-sync/zh/2242.php",
+    "deps/feishu-sync/zh/2242.php"
    ],
-   "keep": "deps/auto/216-216s/py/py_168.py"
+   "keep": "deps/feishu-sync/zh/2242.php"
   },
   {
-   "md5": "f9f11e089ea36cc3f658e9fbd6e2fc35",
+   "md5": "60fab5ff33f0b0fd88f099ae3be708bf",
    "paths": [
-    "deps/feishu-sync/PY/酷我音乐.py",
-    "deps/feishu-sync/f/eded33cf.py",
-    "deps/auto/42-170s/py/py_201.py",
-    "deps/auto/216-216s/py/py_200.py"
+    "deps/feishu-sync/down.php/60fab5ff33f0b0fd88f099ae3be708bf.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/T3猎手.py"
    ],
-   "keep": "deps/feishu-sync/PY/酷我音乐.py"
-  },
-  {
-   "md5": "d41d8cd98f00b204e9800998ecf8427e",
-   "paths": [
-    "deps/feishu-sync/js/drpy2.min.js",
-    "deps/feishu-sync/dr_py/libs/gbk.js"
-   ],
-   "keep": "deps/feishu-sync/js/drpy2.min.js"
+   "keep": "deps/auto/7-698s/heads/main/yingshi/py/T3猎手.py"
   },
   {
    "md5": "dc0c8df69f81cd80761e8ed799281a30",
@@ -380,12 +343,32 @@
    "keep": "deps/feishu-sync/PY/歪比.py"
   },
   {
-   "md5": "0b91b125a11c7d229b28079a24dc68ce",
+   "md5": "f46830f7da0b1d1fa23ebc377266ce6b",
    "paths": [
-    "deps/feishu-sync/PY/麻花.py",
-    "deps/auto/7-698s/heads/main/yingshi/py8/麻花影视.py"
+    "deps/feishu-sync/PY/wawa.py",
+    "deps/auto/48-152s/js/py/plugin/app/哇哇APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E5%93%87%E5%93%87APP.py"
    ],
-   "keep": "deps/feishu-sync/PY/麻花.py"
+   "keep": "deps/feishu-sync/PY/wawa.py"
+  },
+  {
+   "md5": "ef500758044f347f085cedbc3c53a1a8",
+   "paths": [
+    "deps/feishu-sync/download/4127/PY/分享努努.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/努努影院.py"
+   ],
+   "keep": "deps/feishu-sync/download/4127/PY/分享努努.py"
+  },
+  {
+   "md5": "b3d597e2db2ca2c7e7aa03b65aa172c6",
+   "paths": [
+    "deps/feishu-sync/PY/国外剧APP.py",
+    "deps/cluntop/box/py/guowaiju.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/T3海外剧.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E5%9B%BD%E5%A4%96%E5%89%A7APP.py",
+    "deps/auto/217-118s/heads/main/custom/%E5%9B%BD%E5%A4%96%E5%89%A7.py"
+   ],
+   "keep": "deps/feishu-sync/PY/国外剧APP.py"
   },
   {
    "md5": "2090fedb67387ea1a1ad908a94eb0aa6",
@@ -405,13 +388,54 @@
    "keep": "deps/feishu-sync/download/4127/py/电影云集.py"
   },
   {
-   "md5": "f46830f7da0b1d1fa23ebc377266ce6b",
+   "md5": "21aa0f62dab10a50b3b9040744fdf372",
    "paths": [
-    "deps/feishu-sync/PY/wawa.py",
-    "deps/auto/48-152s/js/py/plugin/app/哇哇APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E5%93%87%E5%93%87APP.py"
+    "deps/feishu-sync/heads/main/PY/八戒影视.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/八戒影视.py"
    ],
-   "keep": "deps/feishu-sync/PY/wawa.py"
+   "keep": "deps/feishu-sync/heads/main/PY/八戒影视.py"
+  },
+  {
+   "md5": "96a3923b3dbf140efed030aec3d05500",
+   "paths": [
+    "deps/feishu-sync/heads/main/PY/直播平台.py",
+    "deps/auto/216-216s/py/py_168.py"
+   ],
+   "keep": "deps/auto/216-216s/py/py_168.py"
+  },
+  {
+   "md5": "0b91b125a11c7d229b28079a24dc68ce",
+   "paths": [
+    "deps/feishu-sync/PY/麻花.py",
+    "deps/auto/7-698s/heads/main/yingshi/py8/麻花影视.py"
+   ],
+   "keep": "deps/feishu-sync/PY/麻花.py"
+  },
+  {
+   "md5": "f9f11e089ea36cc3f658e9fbd6e2fc35",
+   "paths": [
+    "deps/feishu-sync/PY/酷我音乐.py",
+    "deps/feishu-sync/f/eded33cf.py",
+    "deps/auto/42-170s/py/py_201.py",
+    "deps/auto/216-216s/py/py_200.py"
+   ],
+   "keep": "deps/feishu-sync/PY/酷我音乐.py"
+  },
+  {
+   "md5": "86074e0b4f6b217ba3d8ab1f6abe279f",
+   "paths": [
+    "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js",
+    "deps/sv/tiantiankaixin/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js"
+   ],
+   "keep": "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js"
+  },
+  {
+   "md5": "11ce935c86f92a23772e33a655f2a3fc",
+   "paths": [
+    "deps/feishu-sync/dr_py/libs/drpy2.min.js",
+    "deps/feishu-sync/dr_py/libs/drpy2.min.js"
+   ],
+   "keep": "deps/feishu-sync/dr_py/libs/drpy2.min.js"
   },
   {
    "md5": "3e7e0c8a023b624cec6bdcc200f06f02",
@@ -423,45 +447,12 @@
    "keep": "deps/feishu-sync/js/6F02.js"
   },
   {
-   "md5": "ef500758044f347f085cedbc3c53a1a8",
+   "md5": "9367bed511f8b85938698f1771d04603",
    "paths": [
-    "deps/feishu-sync/download/4127/PY/分享努努.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/努努影院.py"
+    "deps/feishu-sync/js/drpy2.min.js",
+    "deps/feishu-sync/js/drpy2.min.js"
    ],
-   "keep": "deps/feishu-sync/download/4127/PY/分享努努.py"
-  },
-  {
-   "md5": "e0aa021e21dddbd6d8cecec71e9cf564",
-   "paths": [
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/Voflix.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/fositv.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/NFM影视.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/快云影院.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/天天影视.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/小猫咪.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/追剧兔.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/剧荒.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/稀饭影视.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/两个BT.js",
-    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/胖虎影视.js"
-   ],
-   "keep": "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/剧荒.js"
-  },
-  {
-   "md5": "9a74bfc73bb24b1582d75d4fc1af6bee",
-   "paths": [
-    "deps/feishu-sync/down.php/9a74bfc73bb24b1582d75d4fc1af6bee.py",
-    "deps/auto/7-698s/heads/main/yingshi/py5/ApptoV4.py"
-   ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/py5/ApptoV4.py"
-  },
-  {
-   "md5": "a417c447566b07c4f89bea95b100a0fa",
-   "paths": [
-    "deps/feishu-sync/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png",
-    "deps/feishu-sync/lib/藤藤.png"
-   ],
-   "keep": "deps/feishu-sync/lib/藤藤.png"
+   "keep": "deps/feishu-sync/js/drpy2.min.js"
   },
   {
    "md5": "b353b31963c82ba6393bfc163d6322db",
@@ -473,12 +464,29 @@
    "keep": "deps/auto/77-106s/PG/lib/drpy2.min.js"
   },
   {
-   "md5": "11ce935c86f92a23772e33a655f2a3fc",
+   "md5": "9a74bfc73bb24b1582d75d4fc1af6bee",
    "paths": [
-    "deps/feishu-sync/dr_py/libs/drpy2.min.js",
-    "deps/feishu-sync/dr_py/libs/drpy2.min.js"
+    "deps/feishu-sync/down.php/9a74bfc73bb24b1582d75d4fc1af6bee.py",
+    "deps/auto/7-698s/heads/main/yingshi/py5/ApptoV4.py"
    ],
-   "keep": "deps/feishu-sync/dr_py/libs/drpy2.min.js"
+   "keep": "deps/auto/7-698s/heads/main/yingshi/py5/ApptoV4.py"
+  },
+  {
+   "md5": "e0aa021e21dddbd6d8cecec71e9cf564",
+   "paths": [
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/NFM影视.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/fositv.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/天天影视.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/快云影院.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/胖虎影视.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/剧荒.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/小猫咪.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/稀饭影视.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/Voflix.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/两个BT.js",
+    "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/追剧兔.js"
+   ],
+   "keep": "deps/feishu-sync/qq_32394351/dr_py/-/raw/master/js/剧荒.js"
   },
   {
    "md5": "99ed736540ae820ae00d67669d22dc90",
@@ -489,28 +497,20 @@
    "keep": "deps/feishu-sync/lib/jd4k.js"
   },
   {
-   "md5": "2e9c8a016104f0f4090d0053af7a0882",
-   "paths": [
-    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
-    "deps/auto/213-652s/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js"
-   ],
-   "keep": "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js"
-  },
-  {
-   "md5": "86074e0b4f6b217ba3d8ab1f6abe279f",
-   "paths": [
-    "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js",
-    "deps/sv/tiantiankaixin/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js"
-   ],
-   "keep": "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js"
-  },
-  {
    "md5": "c2672c193d2f796a7b510a72250e793d",
    "paths": [
     "deps/feishu-sync/raw.githubusercontent.com/IY-CPU/IY/main/lib/茫茫.png",
     "deps/feishu-sync/lib/茫茫.png"
    ],
    "keep": "deps/feishu-sync/lib/茫茫.png"
+  },
+  {
+   "md5": "a417c447566b07c4f89bea95b100a0fa",
+   "paths": [
+    "deps/feishu-sync/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png",
+    "deps/feishu-sync/lib/藤藤.png"
+   ],
+   "keep": "deps/feishu-sync/lib/藤藤.png"
   },
   {
    "md5": "072e7d2e5c69f201f0bf58ee5ec55b2b",
@@ -521,20 +521,20 @@
    "keep": "deps/feishu-sync/heads/main/OK/py/Applzxw.py"
   },
   {
+   "md5": "2e9c8a016104f0f4090d0053af7a0882",
+   "paths": [
+    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
+    "deps/auto/213-652s/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js"
+   ],
+   "keep": "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js"
+  },
+  {
    "md5": "173dc4668f9e8ac10bb2cdb2fa38be78",
    "paths": [
     "deps/feishu-sync/zh/2243.php",
     "deps/feishu-sync/zh/2243.php"
    ],
    "keep": "deps/feishu-sync/zh/2243.php"
-  },
-  {
-   "md5": "038e981187e4f9b966e1fd489172ec50",
-   "paths": [
-    "deps/feishu-sync/heads/main/sys/金牌.py",
-    "deps/auto/216-216s/py/py_137.py"
-   ],
-   "keep": "deps/auto/216-216s/py/py_137.py"
   },
   {
    "md5": "64822fa89d2b95024b3d621b379dc166",
@@ -553,13 +553,12 @@
    "keep": "deps/feishu-sync/heads/main/sys/YouTube.py"
   },
   {
-   "md5": "437bdf63bfe3d81f2582cf6d34cb2cb0",
+   "md5": "038e981187e4f9b966e1fd489172ec50",
    "paths": [
-    "deps/feishu-sync/py/爱听音乐.py",
-    "deps/auto/216-216s/py/py_199.py",
-    "deps/auto/216-216s/py/py_213.py"
+    "deps/feishu-sync/heads/main/sys/金牌.py",
+    "deps/auto/216-216s/py/py_137.py"
    ],
-   "keep": "deps/feishu-sync/py/爱听音乐.py"
+   "keep": "deps/auto/216-216s/py/py_137.py"
   },
   {
    "md5": "16ba56f7ddd38134bb0725ad63f1f72b",
@@ -568,14 +567,6 @@
     "deps/auto/7-698s/heads/main/yingshi/js/荐片.js"
    ],
    "keep": "deps/auto/7-698s/heads/main/yingshi/js/荐片.js"
-  },
-  {
-   "md5": "adeac7be989cdaad7cf0c08baa4ecda9",
-   "paths": [
-    "deps/feishu-sync/lib/fy.py",
-    "deps/auto/7-698s/heads/main/yingshi/py5/fy.py"
-   ],
-   "keep": "deps/feishu-sync/lib/fy.py"
   },
   {
    "md5": "6a30ae917c8e8c11584b7617c0fa23b4",
@@ -588,12 +579,29 @@
    "keep": "deps/feishu-sync/f/d44dd2cf.py"
   },
   {
-   "md5": "ee3b1867c645bcf22c5e3110a50e2e36",
+   "md5": "437bdf63bfe3d81f2582cf6d34cb2cb0",
    "paths": [
-    "deps/feishu-sync/heads/main/PY/土豆浏览器.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/土豆浏览器.py"
+    "deps/feishu-sync/py/爱听音乐.py",
+    "deps/auto/216-216s/py/py_199.py",
+    "deps/auto/216-216s/py/py_213.py"
    ],
-   "keep": "deps/feishu-sync/heads/main/PY/土豆浏览器.py"
+   "keep": "deps/feishu-sync/py/爱听音乐.py"
+  },
+  {
+   "md5": "adeac7be989cdaad7cf0c08baa4ecda9",
+   "paths": [
+    "deps/feishu-sync/lib/fy.py",
+    "deps/auto/7-698s/heads/main/yingshi/py5/fy.py"
+   ],
+   "keep": "deps/feishu-sync/lib/fy.py"
+  },
+  {
+   "md5": "4253339c721bb45cbdd40ec42aa3683c",
+   "paths": [
+    "deps/feishu-sync/JS/分享星辰.js",
+    "deps/auto/7-698s/heads/main/yingshi/js/星辰影院.js"
+   ],
+   "keep": "deps/feishu-sync/JS/分享星辰.js"
   },
   {
    "md5": "d18d26a80c0d820e716be81e51568488",
@@ -613,12 +621,12 @@
    "keep": "deps/feishu-sync/JS/hy.js"
   },
   {
-   "md5": "4253339c721bb45cbdd40ec42aa3683c",
+   "md5": "ee3b1867c645bcf22c5e3110a50e2e36",
    "paths": [
-    "deps/feishu-sync/JS/分享星辰.js",
-    "deps/auto/7-698s/heads/main/yingshi/js/星辰影院.js"
+    "deps/feishu-sync/heads/main/PY/土豆浏览器.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/土豆浏览器.py"
    ],
-   "keep": "deps/feishu-sync/JS/分享星辰.js"
+   "keep": "deps/feishu-sync/heads/main/PY/土豆浏览器.py"
   },
   {
    "md5": "696deb35bf050118de0d527f570cfcb2",
@@ -630,22 +638,6 @@
    "keep": "deps/auto/42-170s/py/py_031.py"
   },
   {
-   "md5": "d5774008375bdedc2dadfe7d066a6921",
-   "paths": [
-    "deps/qist/jsm/json/ky4kbgq7b273.json",
-    "deps/xiaohuban/hb/ky4kbgq7b273.json"
-   ],
-   "keep": "deps/xiaohuban/hb/ky4kbgq7b273.json"
-  },
-  {
-   "md5": "ee49e6ad625a84ec29251a7ca2c8a2aa",
-   "paths": [
-    "deps/cluntop/jsm/lib/wogg.json",
-    "deps/auto/48-152s/lib/wogg.json"
-   ],
-   "keep": "deps/cluntop/jsm/lib/wogg.json"
-  },
-  {
    "md5": "abc13beac287a298e6b7ca91af7404cd",
    "paths": [
     "deps/qist/jsm/jar/spider.jar",
@@ -654,20 +646,20 @@
    "keep": "deps/qist/jsm/jar/spider.jar"
   },
   {
-   "md5": "a5a5172af53cef6e7f6cb9745a66a10b",
-   "paths": [
-    "deps/cluntop/box/py/ddmf.py",
-    "deps/cluntop/test/py/ddmf.py"
-   ],
-   "keep": "deps/cluntop/box/py/ddmf.py"
-  },
-  {
    "md5": "68c5f3520b33837ef177900f8bc0b2b2",
    "paths": [
     "deps/qist/9918/jar/pg_spider.jar",
     "deps/nxppru/0825/jar/pg_spider.jar"
    ],
    "keep": "deps/qist/9918/jar/pg_spider.jar"
+  },
+  {
+   "md5": "ee49e6ad625a84ec29251a7ca2c8a2aa",
+   "paths": [
+    "deps/cluntop/jsm/lib/wogg.json",
+    "deps/auto/48-152s/lib/wogg.json"
+   ],
+   "keep": "deps/cluntop/jsm/lib/wogg.json"
   },
   {
    "md5": "48758c8f37306b9522328c1b80fc9857",
@@ -686,20 +678,20 @@
    "keep": "deps/cluntop/box/py/ruyishipin.py"
   },
   {
-   "md5": "78de2a0442454bc6c6437f9395d9b043",
+   "md5": "a5a5172af53cef6e7f6cb9745a66a10b",
    "paths": [
-    "deps/xingfu/bbm/tgyg/py/初见影视.py",
-    "deps/auto/216-216s/py/py_045.py"
+    "deps/cluntop/test/py/ddmf.py",
+    "deps/cluntop/box/py/ddmf.py"
    ],
-   "keep": "deps/xingfu/bbm/tgyg/py/初见影视.py"
+   "keep": "deps/cluntop/box/py/ddmf.py"
   },
   {
-   "md5": "d972360452f7c9599f9d5a2f4fa6471f",
+   "md5": "ce2ca4e4e545c79a760bfb14bd00b660",
    "paths": [
-    "deps/wex/newwex/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg",
-    "deps/auto/33-219s/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg"
+    "deps/dongli/chigua/py/山楂影视.py",
+    "deps/auto/7-698s/heads/main/yingshi/py9/SZYS.py"
    ],
-   "keep": "deps/wex/newwex/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg"
+   "keep": "deps/dongli/chigua/py/山楂影视.py"
   },
   {
    "md5": "5fff83491221136a43d4800c37956c3e",
@@ -710,18 +702,12 @@
    "keep": "deps/wex/newwex/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt"
   },
   {
-   "md5": "cf2c8a433d078580f5a6048051618c8d",
+   "md5": "78de2a0442454bc6c6437f9395d9b043",
    "paths": [
-    "deps/xiaohuban/hb/app_xpg_android.txt",
-    "deps/xiaohuban/hb/app_dyttandroid.txt",
-    "deps/sv/quanying/app_xpg_android.txt",
-    "deps/auto/33-219s/app_dyttandroid.txt",
-    "deps/auto/33-219s/app_xpg_android.txt",
-    "deps/auto/37-211s/app_dyttandroid.txt",
-    "deps/auto/37-211s/app_xpg_android.txt",
-    "deps/auto/70-121s/app_xpg_android.txt"
+    "deps/xingfu/bbm/tgyg/py/初见影视.py",
+    "deps/auto/216-216s/py/py_045.py"
    ],
-   "keep": "deps/sv/quanying/app_xpg_android.txt"
+   "keep": "deps/xingfu/bbm/tgyg/py/初见影视.py"
   },
   {
    "md5": "a81c03da23212c9ffc8a699465dedc8b",
@@ -730,6 +716,28 @@
     "deps/auto/7-698s/heads/main/yingshi/js/xbpq.jar"
    ],
    "keep": "deps/xingfu/bbm/tgyg/jar/XBPQ.jar"
+  },
+  {
+   "md5": "cf2c8a433d078580f5a6048051618c8d",
+   "paths": [
+    "deps/xiaohuban/hb/app_xpg_android.txt",
+    "deps/xiaohuban/hb/app_dyttandroid.txt",
+    "deps/sv/quanying/app_xpg_android.txt",
+    "deps/auto/33-219s/app_xpg_android.txt",
+    "deps/auto/33-219s/app_dyttandroid.txt",
+    "deps/auto/37-211s/app_xpg_android.txt",
+    "deps/auto/37-211s/app_dyttandroid.txt",
+    "deps/auto/70-121s/app_xpg_android.txt"
+   ],
+   "keep": "deps/sv/quanying/app_xpg_android.txt"
+  },
+  {
+   "md5": "d5774008375bdedc2dadfe7d066a6921",
+   "paths": [
+    "deps/xiaohuban/hb/ky4kbgq7b273.json",
+    "deps/victor/tvbox/json/ky4kbgq7b273.json"
+   ],
+   "keep": "deps/xiaohuban/hb/ky4kbgq7b273.json"
   },
   {
    "md5": "a2ef6faddc91911b12dbbec1cab7b011",
@@ -756,36 +764,12 @@
    "keep": "deps/auto/81-101s/jar/xs.jar"
   },
   {
-   "md5": "46fcdd77a8c3b6acedd9e34117e81c3b",
-   "paths": [
-    "deps/shiguang/svip/heads/main/py/壹影视.py",
-    "deps/auto/217-118s/heads/main/custom/%E5%A3%B9%E5%BD%B1%E8%A7%86.py"
-   ],
-   "keep": "deps/shiguang/svip/heads/main/py/壹影视.py"
-  },
-  {
-   "md5": "453f710531e18ad607775b68d9433316",
-   "paths": [
-    "deps/shiguang/svip/heads/main/py/追星影视.py",
-    "deps/auto/217-118s/heads/main/custom/%E8%BF%BD%E6%98%9F%E5%BD%B1%E8%A7%86.py"
-   ],
-   "keep": "deps/shiguang/svip/heads/main/py/追星影视.py"
-  },
-  {
    "md5": "9e56e041c34e0b703977936ee5f46de1",
    "paths": [
     "deps/shiguang/svip/heads/main/py/爱看短剧.py",
     "deps/auto/217-118s/heads/main/custom/%E7%88%B1%E7%9C%8B%E7%9F%AD%E5%89%A7.py"
    ],
    "keep": "deps/shiguang/svip/heads/main/py/爱看短剧.py"
-  },
-  {
-   "md5": "c7c0cb0324c4ff0550d4e54093e9339d",
-   "paths": [
-    "deps/shiguang/svip/heads/main/py/奇库影视.py",
-    "deps/auto/217-118s/heads/main/custom/%E5%A5%87%E5%BA%93%E5%BD%B1%E8%A7%86.py"
-   ],
-   "keep": "deps/shiguang/svip/heads/main/py/奇库影视.py"
   },
   {
    "md5": "8c3df6ce38f08448975b5e893ade75de",
@@ -798,12 +782,36 @@
    "keep": "deps/shiguang/svip/heads/main/py/若惜影视.py"
   },
   {
+   "md5": "453f710531e18ad607775b68d9433316",
+   "paths": [
+    "deps/shiguang/svip/heads/main/py/追星影视.py",
+    "deps/auto/217-118s/heads/main/custom/%E8%BF%BD%E6%98%9F%E5%BD%B1%E8%A7%86.py"
+   ],
+   "keep": "deps/shiguang/svip/heads/main/py/追星影视.py"
+  },
+  {
    "md5": "d01ca0d99d6a18c7ce32c3d54819f965",
    "paths": [
     "deps/shiguang/svip/heads/main/py/58视频.py",
     "deps/auto/217-118s/heads/main/custom/58%E8%A7%86%E9%A2%91.py"
    ],
    "keep": "deps/shiguang/svip/heads/main/py/58视频.py"
+  },
+  {
+   "md5": "c7c0cb0324c4ff0550d4e54093e9339d",
+   "paths": [
+    "deps/shiguang/svip/heads/main/py/奇库影视.py",
+    "deps/auto/217-118s/heads/main/custom/%E5%A5%87%E5%BA%93%E5%BD%B1%E8%A7%86.py"
+   ],
+   "keep": "deps/shiguang/svip/heads/main/py/奇库影视.py"
+  },
+  {
+   "md5": "46fcdd77a8c3b6acedd9e34117e81c3b",
+   "paths": [
+    "deps/shiguang/svip/heads/main/py/壹影视.py",
+    "deps/auto/217-118s/heads/main/custom/%E5%A3%B9%E5%BD%B1%E8%A7%86.py"
+   ],
+   "keep": "deps/shiguang/svip/heads/main/py/壹影视.py"
   },
   {
    "md5": "7d39ebcc065c70977b0ad40e2e1bb48d",
@@ -849,12 +857,20 @@
    "keep": "deps/auto/216-216s/py/py_123.py"
   },
   {
-   "md5": "5160e6435ffabb78d6a33ef748a27464",
+   "md5": "067e5864ee239c65017fdda022682b93",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/泡泡影院.py",
-    "deps/auto/216-216s/py/py_092.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/枫叶影院 (2).py",
+    "deps/auto/216-216s/py/py_086.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_092.py"
+   "keep": "deps/auto/216-216s/py/py_086.py"
+  },
+  {
+   "md5": "a714e48655cdca9445eb560bfea4e978",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py9/30剧集网.py",
+    "deps/auto/42-170s/py/py_047.py"
+   ],
+   "keep": "deps/auto/42-170s/py/py_047.py"
   },
   {
    "md5": "e7199748d74abf7958b0bda71ecb6e61",
@@ -873,12 +889,12 @@
    "keep": "deps/auto/216-216s/py/py_085.py"
   },
   {
-   "md5": "9323a736a4715ad817690f431fa52d72",
+   "md5": "5160e6435ffabb78d6a33ef748a27464",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/看剧AI.py",
-    "deps/auto/216-216s/py/py_108.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/泡泡影院.py",
+    "deps/auto/216-216s/py/py_092.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_108.py"
+   "keep": "deps/auto/216-216s/py/py_092.py"
   },
   {
    "md5": "798b67dfd97f05d419463984c920b7d7",
@@ -889,28 +905,12 @@
    "keep": "deps/auto/216-216s/py/py_149.py"
   },
   {
-   "md5": "067e5864ee239c65017fdda022682b93",
+   "md5": "9323a736a4715ad817690f431fa52d72",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/枫叶影院 (2).py",
-    "deps/auto/216-216s/py/py_086.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/看剧AI.py",
+    "deps/auto/216-216s/py/py_108.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_086.py"
-  },
-  {
-   "md5": "a714e48655cdca9445eb560bfea4e978",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/30剧集网.py",
-    "deps/auto/42-170s/py/py_047.py"
-   ],
-   "keep": "deps/auto/42-170s/py/py_047.py"
-  },
-  {
-   "md5": "4db0b39cd8b8b13dc83cedb553c470e0",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/vf四级老片.py",
-    "deps/auto/7-698s/heads/main/yingshi/py/vf.py"
-   ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/py/vf.py"
+   "keep": "deps/auto/216-216s/py/py_108.py"
   },
   {
    "md5": "b5c1cbf03cace4094e890a8da64b7aba",
@@ -921,6 +921,14 @@
    "keep": "deps/auto/216-216s/py/py_111.py"
   },
   {
+   "md5": "4db0b39cd8b8b13dc83cedb553c470e0",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py9/vf四级老片.py",
+    "deps/auto/7-698s/heads/main/yingshi/py/vf.py"
+   ],
+   "keep": "deps/auto/7-698s/heads/main/yingshi/py/vf.py"
+  },
+  {
    "md5": "6da038ea74dba45eab185185e4524afb",
    "paths": [
     "deps/auto/7-698s/heads/main/yingshi/py9/韩剧巴士.py",
@@ -929,20 +937,20 @@
    "keep": "deps/auto/216-216s/py/py_141.py"
   },
   {
-   "md5": "a2ccad16a401b2198b2d0cfacd8503ae",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/视觉影视(翻).py",
-    "deps/auto/216-216s/py/py_130.py"
-   ],
-   "keep": "deps/auto/216-216s/py/py_130.py"
-  },
-  {
    "md5": "f7986081bad6745fb4f3d4bdafb20572",
    "paths": [
     "deps/auto/7-698s/heads/main/yingshi/py9/袋鼠影视.py",
     "deps/auto/216-216s/py/py_127.py"
    ],
    "keep": "deps/auto/216-216s/py/py_127.py"
+  },
+  {
+   "md5": "a2ccad16a401b2198b2d0cfacd8503ae",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py9/视觉影视(翻).py",
+    "deps/auto/216-216s/py/py_130.py"
+   ],
+   "keep": "deps/auto/216-216s/py/py_130.py"
   },
   {
    "md5": "2e49e85e89ee96f0528b74cfca1db22d",
@@ -961,20 +969,20 @@
    "keep": "deps/auto/216-216s/py/py_126.py"
   },
   {
+   "md5": "764231e04c3fe5ba2345290638c02b19",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py9/枝枝影视.py",
+    "deps/auto/216-216s/py/py_083.py"
+   ],
+   "keep": "deps/auto/216-216s/py/py_083.py"
+  },
+  {
    "md5": "daddea04a06ff038ab63556c6bef2569",
    "paths": [
     "deps/auto/7-698s/heads/main/yingshi/py9/多瑙影院.py",
     "deps/auto/216-216s/py/py_062.py"
    ],
    "keep": "deps/auto/216-216s/py/py_062.py"
-  },
-  {
-   "md5": "1cad4d185ead9ea02e4e93922b28bf34",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/DJ呦呦.py",
-    "deps/auto/42-170s/py/py_194.py"
-   ],
-   "keep": "deps/auto/42-170s/py/py_194.py"
   },
   {
    "md5": "8ece97e46b8eb7512bf8154da043524a",
@@ -987,20 +995,12 @@
    "keep": "deps/auto/42-170s/py/py_008.py"
   },
   {
-   "md5": "764231e04c3fe5ba2345290638c02b19",
+   "md5": "1cad4d185ead9ea02e4e93922b28bf34",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/枝枝影视.py",
-    "deps/auto/216-216s/py/py_083.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/DJ呦呦.py",
+    "deps/auto/42-170s/py/py_194.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_083.py"
-  },
-  {
-   "md5": "95d43f20ba084c734a7524bef2d420d2",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/共青春.py",
-    "deps/auto/216-216s/py/py_043.py"
-   ],
-   "keep": "deps/auto/216-216s/py/py_043.py"
+   "keep": "deps/auto/42-170s/py/py_194.py"
   },
   {
    "md5": "023cacc1a4e9074a1a354a2c8ef05a70",
@@ -1012,20 +1012,12 @@
    "keep": "deps/auto/64-129s/py/y/黄豆短剧🔞.py"
   },
   {
-   "md5": "fa09c7a8a119788f33b828d3f6b914a0",
+   "md5": "c12e67ca9b7fe97212e4e037aefd46c8",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/威视TV.py",
-    "deps/auto/216-216s/py/py_068.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/麒麟影视.py",
+    "deps/auto/216-216s/py/py_152.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_068.py"
-  },
-  {
-   "md5": "f8f9770b6ae9721339ca663ccc067e65",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/大马猴.py",
-    "deps/auto/216-216s/py/py_065.py"
-   ],
-   "keep": "deps/auto/216-216s/py/py_065.py"
+   "keep": "deps/auto/216-216s/py/py_152.py"
   },
   {
    "md5": "5a9509ec652319955a4f7655084ad4cb",
@@ -1036,12 +1028,20 @@
    "keep": "deps/auto/216-216s/py/py_132.py"
   },
   {
-   "md5": "c12e67ca9b7fe97212e4e037aefd46c8",
+   "md5": "fa09c7a8a119788f33b828d3f6b914a0",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/麒麟影视.py",
-    "deps/auto/216-216s/py/py_152.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/威视TV.py",
+    "deps/auto/216-216s/py/py_068.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_152.py"
+   "keep": "deps/auto/216-216s/py/py_068.py"
+  },
+  {
+   "md5": "01b8603f9d8396101929c3a85dd6cb8f",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py9/嘀嗒影视.py",
+    "deps/auto/216-216s/py/py_059.py"
+   ],
+   "keep": "deps/auto/216-216s/py/py_059.py"
   },
   {
    "md5": "5ddc14d8b404a691c8fb69c8acedfd7c",
@@ -1052,6 +1052,14 @@
    "keep": "deps/auto/216-216s/py/py_124.py"
   },
   {
+   "md5": "f8f9770b6ae9721339ca663ccc067e65",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py9/大马猴.py",
+    "deps/auto/216-216s/py/py_065.py"
+   ],
+   "keep": "deps/auto/216-216s/py/py_065.py"
+  },
+  {
    "md5": "50044f29473ab3d13de5d21fdf224154",
    "paths": [
     "deps/auto/7-698s/heads/main/yingshi/py9/808影视.py",
@@ -1060,12 +1068,12 @@
    "keep": "deps/auto/216-216s/py/py_020.py"
   },
   {
-   "md5": "01b8603f9d8396101929c3a85dd6cb8f",
+   "md5": "95d43f20ba084c734a7524bef2d420d2",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/嘀嗒影视.py",
-    "deps/auto/216-216s/py/py_059.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/共青春.py",
+    "deps/auto/216-216s/py/py_043.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_059.py"
+   "keep": "deps/auto/216-216s/py/py_043.py"
   },
   {
    "md5": "75f528407d4ff25f91159d9c1f278b42",
@@ -1084,14 +1092,6 @@
    "keep": "deps/auto/87-98s/js/mg.js"
   },
   {
-   "md5": "603fbeda2a738de9b12bc3d4aa877dc4",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py5/apiv161351吸瓜动态版.py",
-    "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/51吸瓜动态版.py"
-   ],
-   "keep": "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/51吸瓜动态版.py"
-  },
-  {
    "md5": "4206546d08931174a577535f9e937cb6",
    "paths": [
     "deps/auto/7-698s/heads/main/yingshi/py5/apiv323推特APP.py",
@@ -1101,12 +1101,12 @@
    "keep": "deps/auto/7-698s/heads/main/yingshi/py/推特.py"
   },
   {
-   "md5": "d4b79c09a0e52a5e006dcbc3fe47be4a",
+   "md5": "603fbeda2a738de9b12bc3d4aa877dc4",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py/小红薯.py",
-    "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/小红薯APP.py"
+    "deps/auto/7-698s/heads/main/yingshi/py5/apiv161351吸瓜动态版.py",
+    "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/51吸瓜动态版.py"
    ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/py/小红薯.py"
+   "keep": "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/51吸瓜动态版.py"
   },
   {
    "md5": "677efb2f074686051062a2aedc86589a",
@@ -1117,6 +1117,22 @@
    "keep": "deps/auto/216-216s/py/py_128.py"
   },
   {
+   "md5": "7ff9cd98d74295e12ef6ae2797988b48",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py/cam4.py",
+    "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/cam4.py"
+   ],
+   "keep": "deps/auto/7-698s/heads/main/yingshi/py/cam4.py"
+  },
+  {
+   "md5": "d4b79c09a0e52a5e006dcbc3fe47be4a",
+   "paths": [
+    "deps/auto/7-698s/heads/main/yingshi/py/小红薯.py",
+    "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/小红薯APP.py"
+   ],
+   "keep": "deps/auto/7-698s/heads/main/yingshi/py/小红薯.py"
+  },
+  {
    "md5": "6d96829b69503cf0c3156df06588ea1a",
    "paths": [
     "deps/auto/7-698s/heads/main/yingshi/py/绝对影视.py",
@@ -1125,20 +1141,12 @@
    "keep": "deps/auto/48-152s/js/py/plugin/html/绝对影视.py"
   },
   {
-   "md5": "62e673ba034d77165dc8f29fe6c7a75e",
+   "md5": "4009a44694d2e97c1ea3821d572ceae7",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py9/低端影视.py",
-    "deps/auto/216-216s/py/py_037.py"
+    "deps/auto/7-698s/heads/main/yingshi/py/欣欣影视.py",
+    "deps/auto/216-216s/py/py_088.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_037.py"
-  },
-  {
-   "md5": "7ff9cd98d74295e12ef6ae2797988b48",
-   "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py/cam4.py",
-    "deps/auto/39-201s/tvbox/%E6%B1%9F%E6%B9%96/py/cam4.py"
-   ],
-   "keep": "deps/auto/7-698s/heads/main/yingshi/py/cam4.py"
+   "keep": "deps/auto/216-216s/py/py_088.py"
   },
   {
    "md5": "08c7ecfaa34aea5f821e7a50e3c90045",
@@ -1149,12 +1157,12 @@
    "keep": "deps/auto/216-216s/py/py_145.py"
   },
   {
-   "md5": "4009a44694d2e97c1ea3821d572ceae7",
+   "md5": "62e673ba034d77165dc8f29fe6c7a75e",
    "paths": [
-    "deps/auto/7-698s/heads/main/yingshi/py/欣欣影视.py",
-    "deps/auto/216-216s/py/py_088.py"
+    "deps/auto/7-698s/heads/main/yingshi/py9/低端影视.py",
+    "deps/auto/216-216s/py/py_037.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_088.py"
+   "keep": "deps/auto/216-216s/py/py_037.py"
   },
   {
    "md5": "80719367ae58803c0825101ca13bc019",
@@ -1215,13 +1223,37 @@
    "keep": "deps/auto/216-216s/py/py_036.py"
   },
   {
+   "md5": "2e31d0d5a96f6af940d1e9f6d926b169",
+   "paths": [
+    "deps/auto/8-551s/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png",
+    "deps/auto/33-219s/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png"
+   ],
+   "keep": "deps/auto/8-551s/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png"
+  },
+  {
+   "md5": "fa9d3115c81ba6460736e215622e7b25",
+   "paths": [
+    "deps/auto/8-551s/tv/jx/bilibiliyanchang.txt",
+    "deps/auto/33-219s/ysf/6496356286589c68f52c2f99c0c674c7.txt"
+   ],
+   "keep": "deps/auto/8-551s/tv/jx/bilibiliyanchang.txt"
+  },
+  {
+   "md5": "c38ce368c83e6a48f3b6880544463fae",
+   "paths": [
+    "deps/auto/8-551s/tv/jx/gaozhong.txt",
+    "deps/auto/33-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+   ],
+   "keep": "deps/auto/8-551s/tv/jx/gaozhong.txt"
+  },
+  {
    "md5": "ffa1427c76c73543b1898b90f16aad6b",
    "paths": [
     "deps/auto/8-551s/tv/jx/兔小贝.js",
     "deps/auto/12-427s/box/tm/sites/码上👓多/baby.js",
     "deps/auto/112-69s/vod/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
-    "deps/auto/186-26s/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
-    "deps/auto/186-26s/gh/jinenge/tvbox@main/lib/兔小贝.js"
+    "deps/auto/186-26s/gh/jinenge/tvbox@main/lib/兔小贝.js",
+    "deps/auto/186-26s/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D.js"
    ],
    "keep": "deps/auto/8-551s/tv/jx/兔小贝.js"
   },
@@ -1234,36 +1266,12 @@
    "keep": "deps/auto/8-551s/tv/jx/chuzhong.txt"
   },
   {
-   "md5": "c38ce368c83e6a48f3b6880544463fae",
-   "paths": [
-    "deps/auto/8-551s/tv/jx/gaozhong.txt",
-    "deps/auto/33-219s/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
-   ],
-   "keep": "deps/auto/8-551s/tv/jx/gaozhong.txt"
-  },
-  {
    "md5": "80d910d413964349ed0ae48c2661ed16",
    "paths": [
     "deps/auto/8-551s/tv/jx/shaoer.txt",
     "deps/auto/33-219s/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
    ],
    "keep": "deps/auto/8-551s/tv/jx/shaoer.txt"
-  },
-  {
-   "md5": "c9478699b5b9a623ea45f32784c43b3c",
-   "paths": [
-    "deps/auto/8-551s/xhz/sub/奇优.json",
-    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/XBPQ/奇优影院.json"
-   ],
-   "keep": "deps/auto/8-551s/xhz/sub/奇优.json"
-  },
-  {
-   "md5": "fa9d3115c81ba6460736e215622e7b25",
-   "paths": [
-    "deps/auto/8-551s/tv/jx/bilibiliyanchang.txt",
-    "deps/auto/33-219s/ysf/6496356286589c68f52c2f99c0c674c7.txt"
-   ],
-   "keep": "deps/auto/8-551s/tv/jx/bilibiliyanchang.txt"
   },
   {
    "md5": "0cfef3d50340a7e109dff5e78478a242",
@@ -1274,12 +1282,54 @@
    "keep": "deps/auto/8-551s/tv/jx/bilibiliheji.txt"
   },
   {
+   "md5": "c9478699b5b9a623ea45f32784c43b3c",
+   "paths": [
+    "deps/auto/8-551s/xhz/sub/奇优.json",
+    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/XBPQ/奇优影院.json"
+   ],
+   "keep": "deps/auto/8-551s/xhz/sub/奇优.json"
+  },
+  {
+   "md5": "e67e816405afa451ced61154536b1853",
+   "paths": [
+    "deps/auto/12-427s/box/tm/sites/js/drpy2.min.js",
+    "deps/auto/31-243s/lib/drpy2.min.js",
+    "deps/auto/80-103s/lib/drpy2.min.js"
+   ],
+   "keep": "deps/auto/31-243s/lib/drpy2.min.js"
+  },
+  {
    "md5": "3c31407904d0cdc57deffeaaaf196f82",
    "paths": [
     "deps/auto/8-551s/tv/jx/xiaoxue.txt",
     "deps/auto/33-219s/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
    ],
    "keep": "deps/auto/8-551s/tv/jx/xiaoxue.txt"
+  },
+  {
+   "md5": "d42cc8d191481fc9beeb1bff4bc747cb",
+   "paths": [
+    "deps/auto/12-427s/box/tm/sites/码上👓多/main.jar",
+    "deps/auto/59-140s/box/duo/main.jar"
+   ],
+   "keep": "deps/auto/59-140s/box/duo/main.jar"
+  },
+  {
+   "md5": "13a57e1729e9197c997ab5e4d7a12001",
+   "paths": [
+    "deps/auto/12-427s/box/tm/sites/码上👓多/hoho.js",
+    "deps/auto/30-253s/js/吼吼[飞].js",
+    "deps/auto/79-103s/lib/吼吼[飞].js"
+   ],
+   "keep": "deps/auto/30-253s/js/吼吼[飞].js"
+  },
+  {
+   "md5": "5c5116c70e15343433c8480c3b448408",
+   "paths": [
+    "deps/auto/12-427s/box/tm/sites/码上👓多/duo.jar",
+    "deps/auto/59-140s/box/duo/lib/duo.jar"
+   ],
+   "keep": "deps/auto/59-140s/box/duo/lib/duo.jar"
   },
   {
    "md5": "ef7b52da0f0d44f7c2c34c95e5fb5289",
@@ -1298,46 +1348,12 @@
    "keep": "deps/auto/53-149s/JS/畅梦影视.js"
   },
   {
-   "md5": "13a57e1729e9197c997ab5e4d7a12001",
+   "md5": "a21ea6f5dd3b5f922b3a7f54d3bd0f16",
    "paths": [
-    "deps/auto/12-427s/box/tm/sites/码上👓多/hoho.js",
-    "deps/auto/30-253s/js/吼吼[飞].js",
-    "deps/auto/79-103s/lib/吼吼[飞].js"
+    "deps/auto/12-427s/box/tm/sites/码上👓多/spider.txt",
+    "deps/auto/12-427s/box/tm/sites/码上👓香/XYQ.jar"
    ],
-   "keep": "deps/auto/30-253s/js/吼吼[飞].js"
-  },
-  {
-   "md5": "e67e816405afa451ced61154536b1853",
-   "paths": [
-    "deps/auto/12-427s/box/tm/sites/js/drpy2.min.js",
-    "deps/auto/31-243s/lib/drpy2.min.js",
-    "deps/auto/80-103s/lib/drpy2.min.js"
-   ],
-   "keep": "deps/auto/31-243s/lib/drpy2.min.js"
-  },
-  {
-   "md5": "5c5116c70e15343433c8480c3b448408",
-   "paths": [
-    "deps/auto/12-427s/box/tm/sites/码上👓多/duo.jar",
-    "deps/auto/59-140s/box/duo/lib/duo.jar"
-   ],
-   "keep": "deps/auto/59-140s/box/duo/lib/duo.jar"
-  },
-  {
-   "md5": "d42cc8d191481fc9beeb1bff4bc747cb",
-   "paths": [
-    "deps/auto/12-427s/box/tm/sites/码上👓多/main.jar",
-    "deps/auto/59-140s/box/duo/main.jar"
-   ],
-   "keep": "deps/auto/59-140s/box/duo/main.jar"
-  },
-  {
-   "md5": "e3b586ae53ca8fb779010ba232b0a3bf",
-   "paths": [
-    "deps/auto/12-427s/box/tm/sites/码上👓多/zhonghua.js",
-    "deps/auto/36-211s/dr/js/中华听书网.js"
-   ],
-   "keep": "deps/auto/36-211s/dr/js/中华听书网.js"
+   "keep": "deps/auto/12-427s/box/tm/sites/码上👓香/XYQ.jar"
   },
   {
    "md5": "f4a10e32f0fe69d40ffee4e0bfad5889",
@@ -1346,6 +1362,14 @@
     "deps/auto/80-103s/lib/haiyangtingshu.js"
    ],
    "keep": "deps/auto/80-103s/lib/haiyangtingshu.js"
+  },
+  {
+   "md5": "e3b586ae53ca8fb779010ba232b0a3bf",
+   "paths": [
+    "deps/auto/12-427s/box/tm/sites/码上👓多/zhonghua.js",
+    "deps/auto/36-211s/dr/js/中华听书网.js"
+   ],
+   "keep": "deps/auto/36-211s/dr/js/中华听书网.js"
   },
   {
    "md5": "b114715b6c1776b35bfa0cec511f0d7f",
@@ -1364,14 +1388,6 @@
    "keep": "deps/auto/53-149s/XYQHiker/高清MP4.json"
   },
   {
-   "md5": "a21ea6f5dd3b5f922b3a7f54d3bd0f16",
-   "paths": [
-    "deps/auto/12-427s/box/tm/sites/码上👓香/XYQ.jar",
-    "deps/auto/12-427s/box/tm/sites/码上👓多/spider.txt"
-   ],
-   "keep": "deps/auto/12-427s/box/tm/sites/码上👓香/XYQ.jar"
-  },
-  {
    "md5": "e53384e56ffe1132cd166e58fe7625fe",
    "paths": [
     "deps/auto/12-427s/box/tm/sites/码上👓香/奇趣影视.json",
@@ -1386,6 +1402,16 @@
     "deps/auto/71-117s/jar/pg.jar"
    ],
    "keep": "deps/auto/14-400s/jar/pg.jar"
+  },
+  {
+   "md5": "ca60388f2161877e624382a8a97e0d1b",
+   "paths": [
+    "deps/feishu-sync/js/drpy2.min.js",
+    "deps/feishu-sync/tv.m3u",
+    "deps/feishu-sync/tv.m3u",
+    "deps/feishu-sync/tv.m3u"
+   ],
+   "keep": "deps/feishu-sync/tv.m3u"
   },
   {
    "md5": "b5b537a83bb164129697c3c6f265a251",
@@ -1404,14 +1430,6 @@
    "keep": "deps/auto/31-243s/lib/EMO蓝光[V2].js"
   },
   {
-   "md5": "2e31d0d5a96f6af940d1e9f6d926b169",
-   "paths": [
-    "deps/auto/33-219s/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png",
-    "deps/auto/8-551s/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png"
-   ],
-   "keep": "deps/auto/8-551s/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png"
-  },
-  {
    "md5": "322eb74e7c0bb9d768e690f13ece6af1",
    "paths": [
     "deps/auto/33-219s/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar",
@@ -1428,6 +1446,14 @@
    "keep": "deps/auto/36-211s/dr/js/FreeOK.js"
   },
   {
+   "md5": "cddece629589083ec5cc92430c35544e",
+   "paths": [
+    "deps/auto/42-170s/py/py_166.py",
+    "deps/auto/216-216s/py/py_208.py"
+   ],
+   "keep": "deps/auto/42-170s/py/py_166.py"
+  },
+  {
    "md5": "d5b26dfcc38ce965d35e33c6a022c7f1",
    "paths": [
     "deps/auto/42-170s/py/py_311.py",
@@ -1436,12 +1462,12 @@
    "keep": "deps/auto/42-170s/py/py_311.py"
   },
   {
-   "md5": "cddece629589083ec5cc92430c35544e",
+   "md5": "59464c06fbb919fdbad72f1437424f3e",
    "paths": [
-    "deps/auto/42-170s/py/py_166.py",
-    "deps/auto/216-216s/py/py_208.py"
+    "deps/auto/42-170s/py/py_022.py",
+    "deps/auto/218-109s/gh/tian881020/tvbox-config@main/py/E%E4%BD%AC%E8%8B%B9%E6%9E%9C.py"
    ],
-   "keep": "deps/auto/42-170s/py/py_166.py"
+   "keep": "deps/auto/42-170s/py/py_022.py"
   },
   {
    "md5": "e889186d4416396aa3062182734ba784",
@@ -1454,18 +1480,10 @@
   {
    "md5": "ba88c2f63499de4656af139412423e38",
    "paths": [
-    "deps/auto/42-170s/py/py_058.py",
-    "deps/auto/42-170s/py/py_014.py"
+    "deps/auto/42-170s/py/py_014.py",
+    "deps/auto/42-170s/py/py_058.py"
    ],
-   "keep": "deps/auto/42-170s/py/py_058.py"
-  },
-  {
-   "md5": "59464c06fbb919fdbad72f1437424f3e",
-   "paths": [
-    "deps/auto/42-170s/py/py_022.py",
-    "deps/auto/218-109s/gh/tian881020/tvbox-config@main/py/E%E4%BD%AC%E8%8B%B9%E6%9E%9C.py"
-   ],
-   "keep": "deps/auto/42-170s/py/py_022.py"
+   "keep": "deps/auto/42-170s/py/py_014.py"
   },
   {
    "md5": "31f31b4389836497c7f753d37436b6bb",
@@ -1484,14 +1502,6 @@
    "keep": "deps/auto/42-170s/py/py_313.py"
   },
   {
-   "md5": "c438aa25b206a9c3f6335b4bcac12722",
-   "paths": [
-    "deps/auto/44-160s/js/lib/drpy2.min.js",
-    "deps/auto/102-78s/%E5%8D%97%E9%A3%8E/api/drpy2.min.js"
-   ],
-   "keep": "deps/auto/44-160s/js/lib/drpy2.min.js"
-  },
-  {
    "md5": "8156bc760974e6a58d9b03764fa1886a",
    "paths": [
     "deps/auto/42-170s/py/py_007.py",
@@ -1500,12 +1510,20 @@
    "keep": "deps/auto/42-170s/py/py_007.py"
   },
   {
-   "md5": "98e25197fce4b874343de7d40011de1d",
+   "md5": "c438aa25b206a9c3f6335b4bcac12722",
    "paths": [
-    "deps/auto/44-160s/jar/fmys.jar",
-    "deps/auto/45-160s/app/t4/files/jar/fm.jar"
+    "deps/auto/44-160s/js/lib/drpy2.min.js",
+    "deps/auto/102-78s/%E5%8D%97%E9%A3%8E/api/drpy2.min.js"
    ],
-   "keep": "deps/auto/44-160s/jar/fmys.jar"
+   "keep": "deps/auto/44-160s/js/lib/drpy2.min.js"
+  },
+  {
+   "md5": "101503ce8a661888ea148a4b1ca875ed",
+   "paths": [
+    "deps/auto/48-152s/js/py/plugin/app/皮皮虾APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E7%9A%AE%E7%9A%AE%E8%99%BEAPP.py"
+   ],
+   "keep": "deps/auto/48-152s/js/py/plugin/app/皮皮虾APP.py"
   },
   {
    "md5": "86473f974e8ea35022dfdcab951b8e1a",
@@ -1517,30 +1535,53 @@
    "keep": "deps/auto/48-152s/js/py/plugin/app/光速APP.py"
   },
   {
-   "md5": "4145467d49e0437dc43e8bbb79e3ff7d",
+   "md5": "1d801f28e4e846df13475cc49aa15014",
    "paths": [
-    "deps/auto/48-152s/jar/XBPQ.jar",
-    "deps/auto/60-137s/drpys/lib/XBPQ.jar",
-    "deps/auto/71-117s/jar/XBPQ.jar",
-    "deps/auto/77-106s/PG/lib/XBPQ.jar"
+    "deps/auto/48-152s/js/py/plugin/app/hitvAPP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/hitvAPP.py"
    ],
-   "keep": "deps/auto/48-152s/jar/XBPQ.jar"
+   "keep": "deps/auto/48-152s/js/py/plugin/app/hitvAPP.py"
   },
   {
-   "md5": "101503ce8a661888ea148a4b1ca875ed",
+   "md5": "42d4f3217f6a02a2f5c9cdffb999b2e8",
    "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/皮皮虾APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E7%9A%AE%E7%9A%AE%E8%99%BEAPP.py"
+    "deps/auto/48-152s/js/py/plugin/html/红果网页.py",
+    "deps/auto/217-118s/heads/main/plugin/html/%E7%BA%A2%E6%9E%9C%E7%BD%91%E9%A1%B5.py"
    ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/皮皮虾APP.py"
+   "keep": "deps/auto/48-152s/js/py/plugin/html/红果网页.py"
   },
   {
-   "md5": "a2777f94b71bea5fad3e50102dfc1dea",
+   "md5": "592833234882f83bee096b2aa100b09b",
    "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/视觉APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E8%A7%86%E8%A7%89APP.py"
+    "deps/auto/48-152s/js/py/plugin/app/魔方影视APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E9%AD%94%E6%96%B9%E5%BD%B1%E8%A7%86APP.py",
+    "deps/auto/217-118s/heads/main/custom/%E9%AD%94%E6%96%B9%E5%BD%B1%E8%A7%86.py"
    ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/视觉APP.py"
+   "keep": "deps/auto/48-152s/js/py/plugin/app/魔方影视APP.py"
+  },
+  {
+   "md5": "64cd99430dc82dad6d8f7a1301d175ac",
+   "paths": [
+    "deps/auto/48-152s/js/py/plugin/app/悠悠APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E6%82%A0%E6%82%A0APP.py"
+   ],
+   "keep": "deps/auto/48-152s/js/py/plugin/app/悠悠APP.py"
+  },
+  {
+   "md5": "d3912612d10bd6b5d3a0a6e2d974c3a0",
+   "paths": [
+    "deps/auto/48-152s/js/py/plugin/html/甜圈短剧.py",
+    "deps/auto/217-118s/heads/main/plugin/html/%E7%94%9C%E5%9C%88%E7%9F%AD%E5%89%A7.py"
+   ],
+   "keep": "deps/auto/48-152s/js/py/plugin/html/甜圈短剧.py"
+  },
+  {
+   "md5": "d9b7ffc08c661b71a034e191960c4677",
+   "paths": [
+    "deps/auto/48-152s/js/py/plugin/app/火车太顺APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E7%81%AB%E8%BD%A6%E5%A4%AA%E9%A1%BAAPP.py"
+   ],
+   "keep": "deps/auto/48-152s/js/py/plugin/app/火车太顺APP.py"
   },
   {
    "md5": "b18570552248e082b2a6b88c4419dd73",
@@ -1559,12 +1600,12 @@
    "keep": "deps/auto/48-152s/js/py/plugin/app/胖虎APP.py"
   },
   {
-   "md5": "1d801f28e4e846df13475cc49aa15014",
+   "md5": "a2777f94b71bea5fad3e50102dfc1dea",
    "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/hitvAPP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/hitvAPP.py"
+    "deps/auto/48-152s/js/py/plugin/app/视觉APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E8%A7%86%E8%A7%89APP.py"
    ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/hitvAPP.py"
+   "keep": "deps/auto/48-152s/js/py/plugin/app/视觉APP.py"
   },
   {
    "md5": "0800c42e12d7826253193a5dc16028d6",
@@ -1575,6 +1616,16 @@
    "keep": "deps/auto/48-152s/js/py/plugin/app/三号动漫APP.py"
   },
   {
+   "md5": "4145467d49e0437dc43e8bbb79e3ff7d",
+   "paths": [
+    "deps/auto/48-152s/jar/XBPQ.jar",
+    "deps/auto/60-137s/drpys/lib/XBPQ.jar",
+    "deps/auto/71-117s/jar/XBPQ.jar",
+    "deps/auto/77-106s/PG/lib/XBPQ.jar"
+   ],
+   "keep": "deps/auto/48-152s/jar/XBPQ.jar"
+  },
+  {
    "md5": "47a1d54e55b2eb41f84d5395130db04e",
    "paths": [
     "deps/auto/48-152s/js/py/plugin/app/边缘影视APP.py",
@@ -1583,21 +1634,29 @@
    "keep": "deps/auto/48-152s/js/py/plugin/app/边缘影视APP.py"
   },
   {
-   "md5": "592833234882f83bee096b2aa100b09b",
+   "md5": "a0d97c26eee11ec2d7c726751fa24658",
    "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/魔方影视APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E9%AD%94%E6%96%B9%E5%BD%B1%E8%A7%86APP.py",
-    "deps/auto/217-118s/heads/main/custom/%E9%AD%94%E6%96%B9%E5%BD%B1%E8%A7%86.py"
+    "deps/auto/48-152s/js/py/plugin/app/APPV2.py",
+    "deps/auto/217-118s/heads/main/plugin/app/APPV2.py",
+    "deps/auto/217-118s/heads/main/custom/APPV2%E8%80%81.py"
    ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/魔方影视APP.py"
+   "keep": "deps/auto/48-152s/js/py/plugin/app/APPV2.py"
   },
   {
-   "md5": "d9b7ffc08c661b71a034e191960c4677",
+   "md5": "03c8955a3382f6b0b13b54bb20d7eadc",
    "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/火车太顺APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E7%81%AB%E8%BD%A6%E5%A4%AA%E9%A1%BAAPP.py"
+    "deps/auto/48-152s/js/py/plugin/app/美帕APP.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E7%BE%8E%E5%B8%95APP.py"
    ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/火车太顺APP.py"
+   "keep": "deps/auto/48-152s/js/py/plugin/app/美帕APP.py"
+  },
+  {
+   "md5": "851238c4dd86dbf630216286737f48cb",
+   "paths": [
+    "deps/auto/48-152s/js/py/plugin/html/旺旺.py",
+    "deps/auto/217-118s/heads/main/plugin/html/%E6%97%BA%E6%97%BA.py"
+   ],
+   "keep": "deps/auto/48-152s/js/py/plugin/html/旺旺.py"
   },
   {
    "md5": "4b5ab67ab673d17399a415679e34e35f",
@@ -1617,53 +1676,13 @@
    "keep": "deps/auto/48-152s/js/py/plugin/app/恋鱼影视APP.py"
   },
   {
-   "md5": "a0d97c26eee11ec2d7c726751fa24658",
+   "md5": "6fe9072a1011336574eeaff4716dde85",
    "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/APPV2.py",
-    "deps/auto/217-118s/heads/main/plugin/app/APPV2.py",
-    "deps/auto/217-118s/heads/main/custom/APPV2%E8%80%81.py"
+    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/drpy2.min.js",
+    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/drpy.min.js",
+    "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/drpy.min.js"
    ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/APPV2.py"
-  },
-  {
-   "md5": "d3912612d10bd6b5d3a0a6e2d974c3a0",
-   "paths": [
-    "deps/auto/48-152s/js/py/plugin/html/甜圈短剧.py",
-    "deps/auto/217-118s/heads/main/plugin/html/%E7%94%9C%E5%9C%88%E7%9F%AD%E5%89%A7.py"
-   ],
-   "keep": "deps/auto/48-152s/js/py/plugin/html/甜圈短剧.py"
-  },
-  {
-   "md5": "03c8955a3382f6b0b13b54bb20d7eadc",
-   "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/美帕APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E7%BE%8E%E5%B8%95APP.py"
-   ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/美帕APP.py"
-  },
-  {
-   "md5": "64cd99430dc82dad6d8f7a1301d175ac",
-   "paths": [
-    "deps/auto/48-152s/js/py/plugin/app/悠悠APP.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E6%82%A0%E6%82%A0APP.py"
-   ],
-   "keep": "deps/auto/48-152s/js/py/plugin/app/悠悠APP.py"
-  },
-  {
-   "md5": "42d4f3217f6a02a2f5c9cdffb999b2e8",
-   "paths": [
-    "deps/auto/48-152s/js/py/plugin/html/红果网页.py",
-    "deps/auto/217-118s/heads/main/plugin/html/%E7%BA%A2%E6%9E%9C%E7%BD%91%E9%A1%B5.py"
-   ],
-   "keep": "deps/auto/48-152s/js/py/plugin/html/红果网页.py"
-  },
-  {
-   "md5": "851238c4dd86dbf630216286737f48cb",
-   "paths": [
-    "deps/auto/48-152s/js/py/plugin/html/旺旺.py",
-    "deps/auto/217-118s/heads/main/plugin/html/%E6%97%BA%E6%97%BA.py"
-   ],
-   "keep": "deps/auto/48-152s/js/py/plugin/html/旺旺.py"
+   "keep": "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/drpy.min.js"
   },
   {
    "md5": "cfd0db5695a71f08740a384dc397b029",
@@ -1674,29 +1693,12 @@
    "keep": "deps/auto/114-66s/lib/哔哩戏曲.json"
   },
   {
-   "md5": "6fe9072a1011336574eeaff4716dde85",
-   "paths": [
-    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/drpy2.min.js",
-    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/drpy.min.js",
-    "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/drpy.min.js"
-   ],
-   "keep": "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/drpy.min.js"
-  },
-  {
    "md5": "c99b19e111411b725fd8f7062bb3d2f3",
    "paths": [
     "deps/auto/79-103s/lib/007影视.js",
     "deps/auto/139-51s/0124/lib/007.js"
    ],
    "keep": "deps/auto/79-103s/lib/007影视.js"
-  },
-  {
-   "md5": "9cc29f6286b2fe7910628852929c4bdb",
-   "paths": [
-    "deps/auto/148-48s/2312/PandaQ231205.jar",
-    "deps/auto/139-51s/0124/PandaQ231205.jar"
-   ],
-   "keep": "deps/auto/148-48s/2312/PandaQ231205.jar"
   },
   {
    "md5": "f790f8a4b24cd65272a703e7920d127b",
@@ -1706,6 +1708,14 @@
     "deps/auto/278-3s/jar/custom_spider.jar"
    ],
    "keep": "deps/auto/278-3s/jar/custom_spider.jar"
+  },
+  {
+   "md5": "9cc29f6286b2fe7910628852929c4bdb",
+   "paths": [
+    "deps/auto/139-51s/0124/PandaQ231205.jar",
+    "deps/auto/148-48s/2312/PandaQ231205.jar"
+   ],
+   "keep": "deps/auto/139-51s/0124/PandaQ231205.jar"
   },
   {
    "md5": "1ada76ce26f93818a6f83168e15e9c85",
@@ -1748,20 +1758,20 @@
    "keep": "deps/auto/216-216s/py/py_057.py"
   },
   {
-   "md5": "7c890db17af24cc0c9cb2241ca853d06",
-   "paths": [
-    "deps/auto/216-216s/py/py_097.py",
-    "deps/auto/217-118s/heads/main/plugin/app/%E7%88%B1%E7%93%9CTVAPP.py"
-   ],
-   "keep": "deps/auto/216-216s/py/py_097.py"
-  },
-  {
    "md5": "694251075283125f5d3355ab693d4d7a",
    "paths": [
     "deps/auto/216-216s/py/py_104.py",
     "deps/auto/218-109s/gh/tian881020/tvbox-config@main/py/py_%E7%94%B5%E5%BD%B1%E5%A4%A9%E5%A0%82.py"
    ],
    "keep": "deps/auto/216-216s/py/py_104.py"
+  },
+  {
+   "md5": "7c890db17af24cc0c9cb2241ca853d06",
+   "paths": [
+    "deps/auto/216-216s/py/py_097.py",
+    "deps/auto/217-118s/heads/main/plugin/app/%E7%88%B1%E7%93%9CTVAPP.py"
+   ],
+   "keep": "deps/auto/216-216s/py/py_097.py"
   },
   {
    "md5": "ea787ea0cb5e1d5c4091aa244cea70a6",
@@ -1798,10 +1808,10 @@
   {
    "md5": "ad0010c278bcd7d9eac8651f835af73a",
    "paths": [
-    "deps/auto/216-216s/py/py_203.py",
-    "deps/auto/216-216s/py/py_207.py"
+    "deps/auto/216-216s/py/py_207.py",
+    "deps/auto/216-216s/py/py_203.py"
    ],
-   "keep": "deps/auto/216-216s/py/py_203.py"
+   "keep": "deps/auto/216-216s/py/py_207.py"
   },
   {
    "md5": "5c35a41c73f5b11e5526a0859775ca99",
@@ -1820,15 +1830,6 @@
    "keep": "deps/auto/217-118s/heads/main/custom/%E4%BA%91%E9%80%9F%E5%BD%B1%E8%A7%86.py"
   },
   {
-   "md5": "ca60388f2161877e624382a8a97e0d1b",
-   "paths": [
-    "deps/feishu-sync/js/drpy2.min.js",
-    "deps/feishu-sync/tv.m3u",
-    "deps/feishu-sync/tv.m3u"
-   ],
-   "keep": "deps/feishu-sync/tv.m3u"
-  },
-  {
    "md5": "afeb0e80ec00fb38b831bcc8e1e9af2b",
    "paths": [
     "deps/auto/251-15s/iptv/languages/zho.m3u",
@@ -1837,14 +1838,45 @@
    "keep": "deps/feishu-sync/iptv/languages/zho.m3u"
   },
   {
-   "md5": "52fb37ff0605488d57a6212b6018726a",
+   "md5": "9a47ce5b99b10eaad39e8d7b250829b6",
    "paths": [
-    "deps/feishu-sync/output/result.m3u",
-    "deps/feishu-sync/gh/Guovin/iptv-api@gd/output/result.m3u",
-    "deps/feishu-sync/output/result.m3u",
-    "deps/feishu-sync/output/result.m3u"
+    "deps/feishu-sync/heads/main/Gather.m3u",
+    "deps/feishu-sync/heads/main/Gather.m3u"
    ],
-   "keep": "deps/feishu-sync/output/result.m3u"
+   "keep": "deps/feishu-sync/heads/main/Gather.m3u"
+  },
+  {
+   "md5": "0295a1434d4fe15b5f8ad4a46e4ef37d",
+   "paths": [
+    "deps/feishu-sync/tv/m3u/ipv6.m3u",
+    "deps/feishu-sync/heads/main/tv/m3u/ipv6.m3u",
+    "deps/feishu-sync/tv/m3u/ipv6.m3u",
+    "deps/feishu-sync/tv/m3u/ipv6.m3u",
+    "deps/feishu-sync/tv/m3u/ipv6.m3u"
+   ],
+   "keep": "deps/feishu-sync/tv/m3u/ipv6.m3u"
+  },
+  {
+   "md5": "46767c1ab2456026b8fd4f2fa32eb03b",
+   "paths": [
+    "deps/feishu-sync/tv.m3u",
+    "deps/feishu-sync/tv.m3u",
+    "deps/feishu-sync/tv.m3u"
+   ],
+   "keep": "deps/feishu-sync/tv.m3u"
+  },
+  {
+   "md5": "35b862dd7da3f152208e266ea3a4beba",
+   "paths": [
+    "deps/feishu-sync/m3u/iptv.m3u",
+    "deps/feishu-sync/m3u/iptv.m3u",
+    "deps/feishu-sync/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
+    "deps/feishu-sync/m3u/iptv.m3u",
+    "deps/feishu-sync/m3u/iptv.m3u",
+    "deps/feishu-sync/m3u/iptv.m3u",
+    "deps/feishu-sync/Kimentanm/aptv/raw/master/m3u/iptv.m3u"
+   ],
+   "keep": "deps/feishu-sync/m3u/iptv.m3u"
   },
   {
    "md5": "fd3c7feb97a63966eb3a859899b3c849",
@@ -1854,14 +1886,6 @@
     "deps/feishu-sync/all.m3u"
    ],
    "keep": "deps/feishu-sync/all.m3u"
-  },
-  {
-   "md5": "9a47ce5b99b10eaad39e8d7b250829b6",
-   "paths": [
-    "deps/feishu-sync/heads/main/Gather.m3u",
-    "deps/feishu-sync/heads/main/Gather.m3u"
-   ],
-   "keep": "deps/feishu-sync/heads/main/Gather.m3u"
   },
   {
    "md5": "ad5475bc70255c8f7db823f4cd002688",
@@ -1875,23 +1899,6 @@
    "keep": "deps/feishu-sync/migu_video/interface.txt"
   },
   {
-   "md5": "724edf0be6cbed219616cae999248e63",
-   "paths": [
-    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/live.txt",
-    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/zhibo.txt"
-   ],
-   "keep": "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/live.txt"
-  },
-  {
-   "md5": "46767c1ab2456026b8fd4f2fa32eb03b",
-   "paths": [
-    "deps/feishu-sync/tv.m3u",
-    "deps/feishu-sync/tv.m3u",
-    "deps/feishu-sync/tv.m3u"
-   ],
-   "keep": "deps/feishu-sync/tv.m3u"
-  },
-  {
    "md5": "08ca86e44480418551995a41ed5738f7",
    "paths": [
     "deps/feishu-sync/ipv4.m3u",
@@ -1903,15 +1910,30 @@
    "keep": "deps/feishu-sync/ipv4.m3u"
   },
   {
-   "md5": "0295a1434d4fe15b5f8ad4a46e4ef37d",
+   "md5": "52fb37ff0605488d57a6212b6018726a",
    "paths": [
-    "deps/feishu-sync/tv/m3u/ipv6.m3u",
-    "deps/feishu-sync/heads/main/tv/m3u/ipv6.m3u",
-    "deps/feishu-sync/tv/m3u/ipv6.m3u",
-    "deps/feishu-sync/tv/m3u/ipv6.m3u",
-    "deps/feishu-sync/tv/m3u/ipv6.m3u"
+    "deps/feishu-sync/output/result.m3u",
+    "deps/feishu-sync/gh/Guovin/iptv-api@gd/output/result.m3u",
+    "deps/feishu-sync/output/result.m3u",
+    "deps/feishu-sync/output/result.m3u"
    ],
-   "keep": "deps/feishu-sync/tv/m3u/ipv6.m3u"
+   "keep": "deps/feishu-sync/output/result.m3u"
+  },
+  {
+   "md5": "724edf0be6cbed219616cae999248e63",
+   "paths": [
+    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/live.txt",
+    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/zhibo.txt"
+   ],
+   "keep": "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/live.txt"
+  },
+  {
+   "md5": "30396b883168f5a87693a0dca0a472b5",
+   "paths": [
+    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/MTV.txt",
+    "deps/feishu-sync/f/RO04U5/%E4%B8%BD%E5%BD%B1%E7%90%BC%E5%A7%BF.m3u"
+   ],
+   "keep": "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/MTV.txt"
   },
   {
    "md5": "a7674c694607b169e57593a4952ea26f",
@@ -1932,34 +1954,12 @@
    "keep": "deps/feishu-sync/IPTV.m3u"
   },
   {
-   "md5": "35b862dd7da3f152208e266ea3a4beba",
-   "paths": [
-    "deps/feishu-sync/m3u/iptv.m3u",
-    "deps/feishu-sync/m3u/iptv.m3u",
-    "deps/feishu-sync/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
-    "deps/feishu-sync/m3u/iptv.m3u",
-    "deps/feishu-sync/m3u/iptv.m3u",
-    "deps/feishu-sync/m3u/iptv.m3u",
-    "deps/feishu-sync/Kimentanm/aptv/raw/master/m3u/iptv.m3u"
-   ],
-   "keep": "deps/feishu-sync/m3u/iptv.m3u"
-  },
-  {
    "md5": "b4f24d6d80ff42d6110d643c2e55e452",
    "paths": [
     "deps/feishu-sync/tvbox/shared/lives/vbskycn-iptv4.m3u",
     "deps/feishu-sync/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u"
    ],
    "keep": "deps/feishu-sync/tvbox/shared/lives/vbskycn-iptv4.m3u"
-  },
-  {
-   "md5": "875649ec609f6bbec3eb441af9e6bb31",
-   "paths": [
-    "deps/feishu-sync/iptv~c48f94.m3u",
-    "deps/feishu-sync/iptv~c48f94.m3u",
-    "deps/feishu-sync/iptv~c48f94.m3u"
-   ],
-   "keep": "deps/feishu-sync/iptv~c48f94.m3u"
   },
   {
    "md5": "ea018947d057c28c2e9bc5a0f5c86ab7",
@@ -1970,20 +1970,20 @@
    "keep": "deps/feishu-sync/output/ipv6/result.m3u"
   },
   {
-   "md5": "30396b883168f5a87693a0dca0a472b5",
-   "paths": [
-    "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/MTV.txt",
-    "deps/feishu-sync/f/RO04U5/%E4%B8%BD%E5%BD%B1%E7%90%BC%E5%A7%BF.m3u"
-   ],
-   "keep": "deps/feishu-sync/yydfys/yydf/-/raw/main/yydf/lib/MTV.txt"
-  },
-  {
    "md5": "e6ce64b5b418b8b07d5a3d8e6e34b927",
    "paths": [
     "deps/feishu-sync/heads/main/ipv6.m3u",
     "deps/feishu-sync/heads/main/ipv6.m3u"
    ],
    "keep": "deps/feishu-sync/heads/main/ipv6.m3u"
+  },
+  {
+   "md5": "68393031eb992eea1d876be0e31f2a20",
+   "paths": [
+    "deps/feishu-sync/iptv.txt",
+    "deps/feishu-sync/iptv.txt"
+   ],
+   "keep": "deps/feishu-sync/iptv.txt"
   },
   {
    "md5": "5f8722e95693bc246bbd802670d74480",
@@ -1993,14 +1993,6 @@
     "deps/feishu-sync/output/result.txt"
    ],
    "keep": "deps/feishu-sync/output/result.txt"
-  },
-  {
-   "md5": "68393031eb992eea1d876be0e31f2a20",
-   "paths": [
-    "deps/feishu-sync/iptv.txt",
-    "deps/feishu-sync/iptv.txt"
-   ],
-   "keep": "deps/feishu-sync/iptv.txt"
   },
   {
    "md5": "77f13681843dfb8a4be0c8cd08f230e8",
@@ -2030,13 +2022,17 @@
    "md5": "189d77d09e42623613407bf13d70ed98",
    "paths": [
     "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u",
     "deps/feishu-sync/live.m3u"
    ],
    "keep": "deps/feishu-sync/live.m3u"
+  },
+  {
+   "md5": "d9a7b9f8074eb7fac55ac64a5f045227",
+   "paths": [
+    "deps/wex/newwex/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+    "deps/auto/33-219s/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
+   ],
+   "keep": "deps/wex/newwex/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
   },
   {
    "md5": "e9505944f7393a2d8aef65c72f3e062d",
@@ -2056,6 +2052,14 @@
    "keep": "deps/feishu-sync/Internet_iTV.m3u"
   },
   {
+   "md5": "9353fcbbe681360f7a45ab82d65d403a",
+   "paths": [
+    "deps/auto/42-170s/gh/mytv2026/ysc-config/main/pkg/external/ext_fishdrive_9353fcbb.json",
+    "deps/auto/33-219s/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260715/bf45/fishdrive.json"
+   ],
+   "keep": "deps/auto/42-170s/gh/mytv2026/ysc-config/main/pkg/external/ext_fishdrive_9353fcbb.json"
+  },
+  {
    "md5": "159f8630751a003d702aeadf8b147b2f",
    "paths": [
     "deps/feishu-sync/dianxin/live.m3u",
@@ -2067,7 +2071,6 @@
    "md5": "195a8643f10175722743b9acac86794d",
    "paths": [
     "deps/feishu-sync/heads/main/tv.m3u",
-    "deps/feishu-sync/tv.m3u",
     "deps/feishu-sync/tv.m3u"
    ],
    "keep": "deps/feishu-sync/tv.m3u"
@@ -2099,13 +2102,20 @@
    "keep": "deps/feishu-sync/github.com/fafa002/yf2025/blob/main/yiyifafa.txt"
   },
   {
-   "md5": "b1f3efbdc653ba12a267b08326c2aae4",
+   "md5": "c3954983929228333f41a5859ec3875c",
    "paths": [
-    "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u"
+    "deps/feishu-sync/output/all_merged.m3u",
+    "deps/feishu-sync/output/all_merged.m3u"
    ],
-   "keep": "deps/feishu-sync/live.m3u"
+   "keep": "deps/feishu-sync/output/all_merged.m3u"
+  },
+  {
+   "md5": "acdf7f667932995c7275a0c39e44d0c8",
+   "paths": [
+    "deps/feishu-sync/live.txt",
+    "deps/feishu-sync/live.txt"
+   ],
+   "keep": "deps/feishu-sync/live.txt"
   },
   {
    "md5": "0aac7c550c65d728609f74e76fe46763",
@@ -2116,17 +2126,17 @@
    "keep": "deps/feishu-sync/live_plus.txt"
   },
   {
-   "md5": "c7fffd63ff6b367cfae0f2627fb7bd33",
+   "md5": "f70cde098f146cc9f094f8081c52b820",
    "paths": [
     "deps/feishu-sync/live.txt",
-    "deps/feishu-sync/live.txt",
-    "deps/feishu-sync/live.txt"
+    "deps/feishu-sync/heads/main/live.txt"
    ],
    "keep": "deps/feishu-sync/live.txt"
   },
   {
-   "md5": "f6ce0bee7e742f371ae21f8fdee042cb",
+   "md5": "1ec62b9e39c025989c3e45bbe753b16d",
    "paths": [
+    "deps/feishu-sync/live.m3u",
     "deps/feishu-sync/live.m3u",
     "deps/feishu-sync/live.m3u",
     "deps/feishu-sync/live.m3u"
@@ -2134,30 +2144,21 @@
    "keep": "deps/feishu-sync/live.m3u"
   },
   {
-   "md5": "0e8da67a654a94eb784ab16573e06d89",
+   "md5": "28ab2029e7b93aa210ffe7082aabc19d",
    "paths": [
-    "deps/feishu-sync/heads/main/live.txt",
+    "deps/feishu-sync/live.txt",
     "deps/feishu-sync/live.txt"
    ],
    "keep": "deps/feishu-sync/live.txt"
-  },
-  {
-   "md5": "9a316bc9a2d01192ce3fe6a31c483d2f",
-   "paths": [
-    "deps/feishu-sync/live.m3u",
-    "deps/feishu-sync/live.m3u"
-   ],
-   "keep": "deps/feishu-sync/live.m3u"
   },
   {
    "md5": "fad0fdfd539c35e60b2cbc2d182a3db0",
    "paths": [
-    "deps/feishu-sync/FTY/gbk.js",
-    "deps/feishu-sync/libs/gbk.js",
-    "deps/feishu-sync/heads/main/gbk.js",
     "deps/feishu-sync/fantaiying/ext/-/raw/main/gbk.js",
-    "deps/feishu-sync/heads/main/gbk.js",
+    "deps/feishu-sync/libs/gbk.js",
+    "deps/feishu-sync/FTY/gbk.js",
     "deps/auto/8-551s/heads/main/gbk.js",
+    "deps/feishu-sync/heads/main/gbk.js",
     "deps/auto/48-152s/lib/gbk.js",
     "deps/auto/56-142s/box/tms/lib/gbk.js",
     "deps/auto/88-98s/monosodium-glutamate/wjwj/raw/master/lib/gbk.js",
@@ -2166,10 +2167,68 @@
    "keep": "deps/feishu-sync/FTY/gbk.js"
   },
   {
+   "md5": "08e3eb4cdf178554eb231e7715ca7966",
+   "paths": [
+    "deps/feishu-sync/fantaiying/ext/-/raw/main/模板.js",
+    "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg6.js",
+    "deps/feishu-sync/js/模板.js",
+    "deps/feishu-sync/FTY/模板.js",
+    "deps/feishu-sync/dr_py/libs/模板.js",
+    "deps/auto/8-551s/heads/main/模板.js",
+    "deps/feishu-sync/heads/main/模板.js",
+    "deps/auto/12-427s/box/tm/sites/js/模板.js",
+    "deps/sv/tiantiankaixin/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg6.js",
+    "deps/auto/31-243s/lib/模板.js",
+    "deps/auto/54-145s/JS/模板.js",
+    "deps/auto/80-103s/lib/模板.js",
+    "deps/auto/79-103s/lib/模板.js",
+    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/模板.js",
+    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/模板.js",
+    "deps/auto/112-69s/vod/FTY/模板.js",
+    "deps/auto/114-66s/lib/模板.js",
+    "deps/auto/113-69s/2311/lib/模板.js",
+    "deps/auto/186-26s/FTY/模板.js",
+    "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/模板.js",
+    "deps/feishu-sync/dr_py/libs/模板.js"
+   ],
+   "keep": "deps/feishu-sync/js/模板.js"
+  },
+  {
+   "md5": "116f0299d89655782cd85d8148cc608a",
+   "paths": [
+    "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg7.js",
+    "deps/feishu-sync/tly824/hipy-server/master/app/t4/files/drpy_libs/gbk.js",
+    "deps/feishu-sync/dr_py/libs/gbk.js",
+    "deps/feishu-sync/tly824/TvBoxx/master/js/gbk.js",
+    "deps/feishu-sync/dm/js/gbk.js",
+    "deps/shiguang/svip/heads/main/drpy_libs/gbk.js",
+    "deps/auto/12-427s/box/tm/sites/js/gbk.js",
+    "deps/sv/tiantiankaixin/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg7.js",
+    "deps/auto/30-253s/lib/gbk.js",
+    "deps/auto/31-243s/lib/gbk.js",
+    "deps/auto/44-160s/js/lib/gbk.js",
+    "deps/auto/45-160s/app/t4/files/drpy_libs/gbk.js",
+    "deps/auto/36-211s/dr/lib/gbk.js",
+    "deps/auto/54-145s/JS/gbk.js",
+    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/gbk.js",
+    "deps/auto/87-98s/uploads/tvbox/jsguan/drpy_dzlive/drpy_libs/gbk.js",
+    "deps/auto/80-103s/lib/gbk.js",
+    "deps/auto/79-103s/lib/gbk.js",
+    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/gbk.js",
+    "deps/auto/102-78s/%E5%8D%97%E9%A3%8E/api/gbk.js",
+    "deps/auto/112-69s/vod/FTY/gbk.js",
+    "deps/auto/114-66s/lib/gbk.js",
+    "deps/auto/205-13s/tvbox/%E7%91%9F%E7%91%9F/drpy_libs/gbk.js",
+    "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/gbk.js",
+    "deps/feishu-sync/dr_py/libs/gbk.js"
+   ],
+   "keep": "deps/auto/54-145s/JS/gbk.js"
+  },
+  {
    "md5": "f4f72962fb5d6e15d4e32b39c02056f0",
    "paths": [
-    "deps/feishu-sync/tly824/TvBoxx/master/js/cheerio.min.js",
     "deps/feishu-sync/dm/js/cheerio.min.js",
+    "deps/feishu-sync/tly824/TvBoxx/master/js/cheerio.min.js",
     "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/cheerio.min.js",
     "deps/auto/113-69s/2311/lib/cheerio.min.js",
     "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/cheerio.min.js"
@@ -2179,91 +2238,24 @@
   {
    "md5": "def27f3dd18d15be6f1cb4651d95c0a1",
    "paths": [
-    "deps/feishu-sync/heads/main/JS/gbk.js",
     "deps/feishu-sync/xiayede/drpy/raw/master/gbk.js",
+    "deps/feishu-sync/heads/main/JS/gbk.js",
     "deps/feishu-sync/gt/leevi0709/one/main/js/gbk.js",
     "deps/feishu-sync/franksun1211/TVBOX/raw/main/APP/TVBoxOSC/tvbox/JS/gbk.js",
     "deps/shiguang/svip/heads/main/js/gbk.js",
     "deps/auto/48-152s/yuyu10588/tt/raw/t/t/gbk.js",
     "deps/auto/53-149s/JS/gbk.js",
-    "deps/auto/87-98s/uploads/cangku/JS/gbk.js",
-    "deps/auto/87-98s/yuyu10588/tt/raw/t/t/gbk.js"
+    "deps/auto/87-98s/yuyu10588/tt/raw/t/t/gbk.js",
+    "deps/auto/87-98s/uploads/cangku/JS/gbk.js"
    ],
    "keep": "deps/auto/53-149s/JS/gbk.js"
-  },
-  {
-   "md5": "116f0299d89655782cd85d8148cc608a",
-   "paths": [
-    "deps/feishu-sync/dm/js/gbk.js",
-    "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg7.js",
-    "deps/feishu-sync/tly824/TvBoxx/master/js/gbk.js",
-    "deps/feishu-sync/dr_py/libs/gbk.js",
-    "deps/feishu-sync/tly824/hipy-server/master/app/t4/files/drpy_libs/gbk.js",
-    "deps/sv/tiantiankaixin/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg7.js",
-    "deps/shiguang/svip/heads/main/drpy_libs/gbk.js",
-    "deps/auto/30-253s/lib/gbk.js",
-    "deps/auto/36-211s/dr/lib/gbk.js",
-    "deps/auto/44-160s/js/lib/gbk.js",
-    "deps/auto/12-427s/box/tm/sites/js/gbk.js",
-    "deps/auto/31-243s/lib/gbk.js",
-    "deps/auto/45-160s/app/t4/files/drpy_libs/gbk.js",
-    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/gbk.js",
-    "deps/auto/54-145s/JS/gbk.js",
-    "deps/auto/79-103s/lib/gbk.js",
-    "deps/auto/80-103s/lib/gbk.js",
-    "deps/auto/87-98s/uploads/tvbox/jsguan/drpy_dzlive/drpy_libs/gbk.js",
-    "deps/auto/102-78s/%E5%8D%97%E9%A3%8E/api/gbk.js",
-    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/gbk.js",
-    "deps/auto/112-69s/vod/FTY/gbk.js",
-    "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/gbk.js",
-    "deps/auto/114-66s/lib/gbk.js",
-    "deps/auto/205-13s/tvbox/%E7%91%9F%E7%91%9F/drpy_libs/gbk.js"
-   ],
-   "keep": "deps/auto/54-145s/JS/gbk.js"
-  },
-  {
-   "md5": "08e3eb4cdf178554eb231e7715ca7966",
-   "paths": [
-    "deps/feishu-sync/js/模板.js",
-    "deps/feishu-sync/heads/main/模板.js",
-    "deps/feishu-sync/fantaiying/ext/-/raw/main/模板.js",
-    "deps/feishu-sync/dr_py/libs/模板.js",
-    "deps/auto/12-427s/box/tm/sites/js/模板.js",
-    "deps/feishu-sync/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg6.js",
-    "deps/feishu-sync/FTY/模板.js",
-    "deps/feishu-sync/dr_py/libs/模板.js",
-    "deps/auto/8-551s/heads/main/模板.js",
-    "deps/sv/tiantiankaixin/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/qyg6.js",
-    "deps/auto/31-243s/lib/模板.js",
-    "deps/auto/54-145s/JS/模板.js",
-    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/模板.js",
-    "deps/auto/79-103s/lib/模板.js",
-    "deps/auto/80-103s/lib/模板.js",
-    "deps/auto/113-69s/2311/lib/模板.js",
-    "deps/auto/104-77s/%E5%BD%B1%E8%A7%86/JS/模板.js",
-    "deps/auto/112-69s/vod/FTY/模板.js",
-    "deps/auto/114-66s/lib/模板.js",
-    "deps/auto/186-26s/FTY/模板.js",
-    "deps/auto/265-7s/%E4%BD%93%E8%82%B2/JS/模板.js",
-    "deps/feishu-sync/heads/main/模板.js"
-   ],
-   "keep": "deps/feishu-sync/js/模板.js"
-  },
-  {
-   "md5": "809b62fc614a950443531b46a00d36b2",
-   "paths": [
-    "deps/feishu-sync/heads/main/JS/模板.js",
-    "deps/auto/53-149s/JS/模板.js",
-    "deps/auto/87-98s/uploads/cangku/JS/模板.js"
-   ],
-   "keep": "deps/auto/53-149s/JS/模板.js"
   },
   {
    "md5": "e17c4f8943a65ef801f8baecfe603f56",
    "paths": [
     "deps/feishu-sync/xiayede/drpy/raw/master/模板.js",
-    "deps/shiguang/svip/heads/main/js/模板.js",
     "deps/feishu-sync/franksun1211/TVBOX/raw/main/APP/TVBoxOSC/tvbox/JS/模板.js",
+    "deps/shiguang/svip/heads/main/js/模板.js",
     "deps/auto/48-152s/yuyu10588/tt/raw/t/t/模板.js",
     "deps/auto/87-98s/yuyu10588/tt/raw/t/t/模板.js"
    ],
@@ -2279,6 +2271,15 @@
    "keep": "deps/auto/45-160s/app/t4/files/drpy_libs/模板.js"
   },
   {
+   "md5": "809b62fc614a950443531b46a00d36b2",
+   "paths": [
+    "deps/feishu-sync/heads/main/JS/模板.js",
+    "deps/auto/53-149s/JS/模板.js",
+    "deps/auto/87-98s/uploads/cangku/JS/模板.js"
+   ],
+   "keep": "deps/auto/53-149s/JS/模板.js"
+  },
+  {
    "md5": "cfb3108f05a22718108b01a9b5100818",
    "paths": [
     "deps/feishu-sync/dm/js/模板.js",
@@ -2290,8 +2291,8 @@
   {
    "md5": "4656e3ee7df1f4db03a6c0af17295b1d",
    "paths": [
-    "deps/feishu-sync/lib/drpy-core-lite.min.js",
     "deps/feishu-sync/tly824/tvbox/master/lib/drpy-core-lite.min.js",
+    "deps/feishu-sync/lib/drpy-core-lite.min.js",
     "deps/auto/7-698s/heads/main/yingshi/js/drpy-core-lite.min.js",
     "deps/xingwei/kstore/xw/js/drpy-core-lite.min.js",
     "deps/auto/68-123s/js/drpy-core-lite.min.js",
@@ -2305,10 +2306,10 @@
    "paths": [
     "deps/auto/12-427s/box/tm/sites/js/cheerio.min.js",
     "deps/auto/31-243s/lib/cheerio.min.js",
-    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/cheerio.min.js",
+    "deps/auto/56-142s/box/tms/lib/cheerio.min.js",
     "deps/auto/80-103s/lib/cheerio.min.js",
-    "deps/auto/114-66s/lib/cheerio.min.js",
-    "deps/auto/56-142s/box/tms/lib/cheerio.min.js"
+    "deps/auto/58-140s/tvbox4431737/tvbox/-/raw/main/js/cheerio.min.js",
+    "deps/auto/114-66s/lib/cheerio.min.js"
    ],
    "keep": "deps/auto/31-243s/lib/cheerio.min.js"
   },

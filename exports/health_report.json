@@ -1,86 +1,46 @@
 {
- "generated_at": "2026-12-23T00:09:41",
+ "generated_at": "2026-12-24T00:10:56",
  "is_baseline": false,
  "vod": {
-  "total": 5429,
+  "total": 5427,
   "summary": {
-   "healthy": 177,
-   "degraded": 1551,
-   "unknown": 3271,
+   "healthy": 175,
+   "degraded": 1548,
+   "unknown": 3274,
    "dead": 430
   },
   "new": [
    {
-    "key": "site006",
-    "name": "大众资源",
+    "key": "追忆",
+    "name": "追忆",
     "health": "unknown"
    },
    {
-    "key": "site005",
-    "name": "电影天堂·备线",
+    "key": "山楂影视",
+    "name": "💥｜山楂 | 影视",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "biliys",
-    "name": "[380ms|王二小] 🅱哔哩┃影视🅱"
+    "key": "红牛",
+    "name": "🏆红牛hn"
    },
    {
-    "key": "csp_Tvyb",
-    "name": "☁️TVB云播"
+    "key": "最大",
+    "name": "最大(切)"
    },
    {
-    "key": "cms_ba51fa80",
-    "name": "牛牛资源"
+    "key": "豪华",
+    "name": "🌅豪华hh"
    },
    {
-    "key": "cms_670db673",
-    "name": "丫丫资源"
+    "key": "live077",
+    "name": "电影天堂3·tv镜像"
    },
    {
-    "key": "cms_5df75282",
-    "name": "闪电资源"
-   },
-   {
-    "key": "cms_b76a940e",
-    "name": "红牛资源"
-   },
-   {
-    "key": "s994685",
-    "name": "红牛资源"
-   },
-   {
-    "key": "cms_de35b0af",
-    "name": "索尼资源"
-   },
-   {
-    "key": "b01",
-    "name": "豪华资源"
-   },
-   {
-    "key": "cms_7ced0073",
-    "name": "豪华资源"
-   },
-   {
-    "key": "csp_xml_c02",
-    "name": "量子资源"
-   },
-   {
-    "key": "cms_bfe3ee93",
-    "name": "光速资源"
-   },
-   {
-    "key": "cms_bfzy2",
-    "name": "暴风 · 资源"
-   },
-   {
-    "key": "cms_6ec3df1a",
-    "name": "金鹰资源"
-   },
-   {
-    "key": "cms_ffbd9b46",
-    "name": "新浪资源"
+    "key": "cms_jinying",
+    "name": "金鹰 · 资源"
    }
   ],
   "down": [
@@ -269,7 +229,7 @@
   ],
   "counts": {
    "new": 2,
-   "gone": 207,
+   "gone": 5,
    "down": 73,
    "recovered": 21
   }
@@ -277,18 +237,25 @@
  "live": {
   "total": 1653,
   "summary": {
-   "degraded": 582,
-   "healthy": 586,
-   "unknown": 438,
-   "dead": 47
+   "degraded": 589,
+   "healthy": 582,
+   "unknown": 434,
+   "dead": 48
   },
   "counts": {
    "new": 0,
    "gone": 0,
-   "down": 0,
+   "down": 1,
    "recovered": 0
   },
   "new": [],
-  "down": []
+  "down": [
+   {
+    "key": "https://xiaotan.860775.xyz/mytvsuper.m3u",
+    "name": "🔑┃BOX直播",
+    "from": "healthy",
+    "to": "dead"
+   }
+  ]
  }
 }
