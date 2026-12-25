@@ -161,8 +161,8 @@
   ],
   "name": "mino影视",
   "logo": "https://cfg.m2027.icu/logo.png?v=mxheh3t2",
-  "version": "auto202612241848",
-  "updateTime": "2026-12-24 18:48 (北京时间)",
+  "version": "auto202612252354",
+  "updateTime": "2026-12-25 23:54 (北京时间)",
   "lives": [
     {
       "name": "直播｜全频道（备用）",
@@ -448,11 +448,11 @@
       "key": "AiNewGuanYing",
       "name": "🍀观影┃4K🍀 · 内置",
       "type": 3,
-      "api": "csp_AiNewGuanYingGuard",
+      "api": "https://cfg.m2027.icu/py/panku4k.py",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261224.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+      "timeout": 60
     },
     {
       "key": "ge_AiQwMkv",
@@ -484,30 +484,14 @@
       "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261224.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
-      "key": "卡卡",
-      "name": "🟡卡卡原盘 ③ · 内置",
-      "type": 3,
-      "api": "csp_SoKaKaGuard",
-      "searchable": 1,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261219.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "changeable": 0,
-      "quickSearch": 1
-    },
-    {
       "key": "小丑",
       "name": "🟢小丑原盘 ④ · 内置",
       "type": 3,
-      "api": "csp_4KZhinan",
+      "api": "csp_AiNewZhiNan4KGuard",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "https://4kzn.com"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_d095_20261122.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261224.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "changeable": 0
     },
     {
       "key": "即刻",
@@ -585,7 +569,7 @@
       },
       "searchable": 0,
       "quickSearch": 0,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261219.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_universal3.jpg;md5;3d0a296fe2860674f5f7f5b4caf88baf"
     },
     {
       "key": "WexAiGuLu",
@@ -1016,12 +1000,12 @@
       "key": "咕噜",
       "name": "🥤咕噜4K · 内置",
       "type": 3,
-      "api": "csp_Gulu",
+      "api": "csp_WexAiGuLuGuard",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 60,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_d095_20261122.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261224.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "ge_WexAiWenCai",
@@ -1032,15 +1016,6 @@
       "quickSearch": 0,
       "changeable": 0,
       "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261219.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
-    },
-    {
-      "key": "config",
-      "name": "🐲配置｜中心 · 内置",
-      "type": 3,
-      "api": "csp_Config",
-      "searchable": 0,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_wex_20261219.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "quickSearch": 0
     },
     {
       "key": "ge_Doubanaaaa",
@@ -1351,7 +1326,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_d095_20261122.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_ouge_20261224.png;md5;48781e447d9b36b1c2987524bcb4fabd"
     },
     {
       "key": "布布",
@@ -1994,7 +1969,8 @@
       "type": 3,
       "api": "csp_SoAiQuanPanGuard",
       "searchable": 1,
-      "changeable": 0
+      "changeable": 0,
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_universal3.jpg;md5;3d0a296fe2860674f5f7f5b4caf88baf"
     },
     {
       "key": "金牌影视",
@@ -2032,7 +2008,7 @@
           "tmdb": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/fenyu_tmdb.json"
         }
       },
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_piandan_20261215.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_piandan_20261215.jpg;md5;322eb74e7c0bb9d768e690f13ece6af1"
     },
     {
       "key": "KZN",
@@ -2041,7 +2017,7 @@
       "api": "csp_KZN",
       "searchable": 1,
       "changeable": 1,
-      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_piandan_20261215.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
+      "jar": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/jar_piandan_20261215.jpg;md5;322eb74e7c0bb9d768e690f13ece6af1"
     },
     {
       "key": "py_fdcba01322",

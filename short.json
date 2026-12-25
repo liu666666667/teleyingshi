@@ -56,37 +56,6 @@
    }
   },
   {
-   "name": "-爱酷-",
-   "type": 0,
-   "url": "https://jx.zhanlangbu.com/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "letv",
-     "乐视",
-     "pptv",
-     "PPTV",
-     "sohu",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩"
-    ],
-    "ext": {
-     "header": {
-      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-     }
-    }
-   }
-  },
-  {
    "name": "-云解析-",
    "type": 0,
    "url": "https://jx.yparse.com/index.php?url=",
@@ -798,11 +767,6 @@
    "name": "CHok",
    "type": 0,
    "url": "https://www.gai4.com/?url="
-  },
-  {
-   "name": "QQYI",
-   "type": 1,
-   "url": "http://home.jundie.top:666/jiexi.php?url="
   },
   {
    "name": "随便2",
@@ -1691,11 +1655,6 @@
    "url": "https://play.fuqizhishi.com/jx/API.php?appkey=xiaobai888&url="
   },
   {
-   "name": "aiku",
-   "type": 1,
-   "url": "https://jx.zhanlangbu.com/API.php?appkey=53df3aa2fdb66bcbc4d05730b6fbfc71&url="
-  },
-  {
    "name": "思古",
    "type": 1,
    "url": "https://jsap.attakids.com/?url=",
@@ -2158,8 +2117,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-25-b1",
- "updated_at": "2026-12-25T07:22:11+08:00",
+ "version": "2026-12-26-b1",
+ "updated_at": "2026-12-26T07:18:01+08:00",
  "sites": [
   {
    "key": "Cat_聚合短剧",
@@ -2298,7 +2257,7 @@
     "分类": "抖音短剧$20#快手短剧$21#视频号短剧$22#热播短剧$23",
     "分类链接": "http://www.duanjutv.cc/vodtype/{cateId}-{catePg}.html;;m"
    },
-   "jar": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -2629,7 +2588,7 @@
     "分类url": "http://vip.zhuiying.cyou/index.php/vod/show/id/{cateId}/page/{catePg}/are/{are}/by/{by}/class/{class}/lang/{lang}/year/{year}.html",
     "分类": "電影$2#剧集$1#綜藝$3#動漫$4#短剧$20#體育$21"
    },
-   "jar": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -4506,7 +4465,7 @@
    "name": "😾夜猫短剧",
    "type": 3,
    "api": "csp_YMduanju",
-   "jar": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -4528,7 +4487,7 @@
     "搜索url": "https://www.duanjuxia.cn/index.php/vod/search.html?wd={wd}",
     "分类url": "https://www.duanjuxia.cn/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/year/{year}/page/{catePg}.html"
    },
-   "jar": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -5580,16 +5539,6 @@
    "group": "短剧"
   },
   {
-   "key": "蚕驰短剧",
-   "name": "[影视]蚕驰短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%9A%95%E9%A9%B0%E7%9F%AD%E5%89%A7.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "短剧"
-  },
-  {
    "key": "xifan_west_duanju",
    "name": "[影视]西饭短剧",
    "type": 3,
@@ -5644,6 +5593,16 @@
    "name": "[成人]黄豆短剧",
    "type": 3,
    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%5B%E7%91%9F%5D%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "短剧"
+  },
+  {
+   "key": "Glimmer-HongguoDuanju",
+   "name": "[测试]红果短剧-G",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tian881020/tvbox-config/main/py/hongguo_duanju.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -5900,7 +5859,7 @@
    "key": "drpy_13",
    "name": "▣上头短剧",
    "type": 3,
-   "api": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
    "ext": "./deps/auto/112-69s/vod/FTY/%E4%B8%8A%E5%A4%B4%E7%9F%AD%E5%89%A7.js",
    "searchable": 1,
    "quickSearch": 1,
