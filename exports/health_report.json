@@ -1,95 +1,80 @@
 {
- "generated_at": "2026-12-25T23:46:12",
+ "generated_at": "2026-12-26T23:07:47",
  "is_baseline": false,
  "vod": {
-  "total": 5378,
+  "total": 5395,
   "summary": {
    "healthy": 173,
-   "degraded": 1550,
-   "unknown": 3225,
+   "degraded": 1547,
+   "unknown": 3245,
    "dead": 430
   },
   "new": [
    {
-    "key": "ffzy5_tv",
-    "name": "ffzy5_tv",
-    "health": "degraded"
-   },
-   {
-    "key": "e5df2aa0492ba0d57b047c1cdf009001",
-    "name": "66-360*",
-    "health": "healthy"
-   },
-   {
-    "key": "鸭鸭资源",
-    "name": "[322ms|我的] 鸭鸭资源",
-    "health": "degraded"
-   },
-   {
-    "key": "dazhong",
-    "name": "大众┃采集",
+    "key": "live037",
+    "name": "大众资源",
     "health": "unknown"
    },
    {
-    "key": "live009",
-    "name": "360资源 [1080P]",
+    "key": "yytv-cc",
+    "name": "自动发现·yytv.cc",
     "health": "unknown"
    },
    {
-    "key": "changzhang_2",
-    "name": "厂长二号",
+    "key": "src3",
+    "name": "西瓜资源",
     "health": "unknown"
    },
    {
-    "key": "lzzyapi_com",
-    "name": "lzzyapi_com",
+    "key": "101-201-171-207",
+    "name": "自动发现·101.201.171",
     "health": "unknown"
    },
    {
-    "key": "adys_hidden",
-    "name": "爱迪影视",
+    "key": "live031",
+    "name": "巨量资源",
     "health": "unknown"
    },
    {
-    "key": "xigua_zy",
-    "name": "西瓜资源 [1080P]",
+    "key": "cms-123jx-vip",
+    "name": "自动发现·cms.123jx.v",
     "health": "unknown"
    },
    {
-    "key": "live083",
-    "name": "母鸡资源",
+    "key": "k4_初恋资源",
+    "name": "🧡┃初恋┃官源",
     "health": "unknown"
    },
    {
-    "key": "ruyi_zy",
-    "name": "如意资源 [SD]",
+    "key": "wencai",
+    "name": "✏️┆文才┆影视",
     "health": "unknown"
    },
    {
-    "key": "api_juliang_live",
-    "name": "api_juliang_live",
+    "key": "短剧搜",
+    "name": "短剧搜",
     "health": "unknown"
    },
    {
-    "key": "wangpan_juhe",
-    "name": "[影视]网盘聚合",
+    "key": "bilibili1",
+    "name": "📽️蓝光4K-B",
     "health": "unknown"
    },
    {
-    "key": "Glimmer-DuoduoKuake",
-    "name": "[测试]六站夸克-G",
+    "key": "tengxun",
+    "name": "📽️蓝光4K-T",
     "health": "unknown"
    },
    {
-    "key": "椰子",
-    "name": "椰子",
+    "key": "d5_世界听书",
+    "name": "世界 • 听书",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "live058",
-    "name": "电影天堂·www.dyttzy3"
+    "key": "apibfzy_com",
+    "name": "APIBFZY资源"
    }
   ],
   "down": [
@@ -277,7 +262,7 @@
    }
   ],
   "counts": {
-   "new": 20,
+   "new": 12,
    "gone": 1,
    "down": 73,
    "recovered": 21
@@ -286,25 +271,18 @@
  "live": {
   "total": 1653,
   "summary": {
-   "degraded": 612,
-   "healthy": 551,
-   "unknown": 440,
-   "dead": 50
+   "degraded": 598,
+   "healthy": 569,
+   "unknown": 435,
+   "dead": 51
   },
   "counts": {
    "new": 0,
    "gone": 0,
-   "down": 1,
+   "down": 0,
    "recovered": 0
   },
   "new": [],
-  "down": [
-   {
-    "key": "https://v6.gh-proxy.org/https://github.com/victor1616888/TVBOX-Q/blob/master/20230109.txt",
-    "name": "老友Q直播",
-    "from": "degraded",
-    "to": "dead"
-   }
-  ]
+  "down": []
  }
 }

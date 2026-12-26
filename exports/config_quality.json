@@ -1,12 +1,12 @@
 {
- "timestamp": "2026-12-25T23:46:32+08:00",
+ "timestamp": "2026-12-26T23:08:16+08:00",
  "fix_mode": false,
- "total_sites": 15433,
+ "total_sites": 15454,
  "issue_count": 1064,
  "broken_ref_count": 0,
- "pass_rate": 93.11,
+ "pass_rate": 93.12,
  "ref_fail_rate": 0.0,
- "ref_total_checked": 3264,
+ "ref_total_checked": 3266,
  "issue_kinds": {
   "ad_removed": 495,
   "empty_name": 9,
@@ -21,22 +21,22 @@
  },
  "per_file": {
   "tvbox.json": {
-   "sites": 5258,
+   "sites": 5265,
    "issues": 361,
    "broken_refs": 0
   },
   "vod.json": {
-   "sites": 5258,
+   "sites": 5265,
    "issues": 361,
    "broken_refs": 0
   },
   "short.json": {
-   "sites": 316,
+   "sites": 317,
    "issues": 26,
    "broken_refs": 0
   },
   "stores/cms.json": {
-   "sites": 264,
+   "sites": 268,
    "issues": 3,
    "broken_refs": 0
   },
@@ -51,14 +51,14 @@
    "broken_refs": 0
   },
   "stores/csp.json": {
-   "sites": 4027,
+   "sites": 4029,
    "issues": 199,
    "broken_refs": 0
   }
  },
  "compare_prev": {
-  "prev_pass_rate": 93.15,
-  "prev_issue_count": 1058,
+  "prev_pass_rate": 93.11,
+  "prev_issue_count": 1064,
   "prev_ref_fail_rate": 0.0
  }
 }
