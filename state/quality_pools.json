@@ -1,12 +1,12 @@
 {
- "audited_at": "2026-12-20",
+ "audited_at": "2026-12-27",
  "note": "画质池与推荐版的唯一事实源；由质量审计更新，daily 构建前做存活校验。/api 为实测时使用的接口，构建时覆盖进站点条目。",
  "recommended": [
   {
    "key": "巨量",
    "api": "https://api.juliang.live/api/provide/vod/",
    "name": "巨量",
-   "evidence": "audited 2026-12-20"
+   "evidence": "audited 2026-12-27"
   },
   {
    "key": "木吉资源",
@@ -28,6 +28,18 @@
   }
  ],
  "p1080": [
+  {
+   "key": "ikun-3",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "res": [
+    1920,
+    1080
+   ],
+   "bitrate_kbps": 1097,
+   "dl_kbps": 8493,
+   "duration_s": 2960.2,
+   "evidence": "audited 2026-12-27"
+  },
   {
    "key": "zuid",
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
@@ -62,18 +74,6 @@
    "bitrate_kbps": 3111,
    "dl_kbps": 8484,
    "duration_s": 2687,
-   "evidence": "carried 2026-12-12"
-  },
-  {
-   "key": "live012",
-   "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
-   "res": [
-    1920,
-    1080
-   ],
-   "bitrate_kbps": 1889,
-   "dl_kbps": 602,
-   "duration_s": 2739,
    "evidence": "carried 2026-12-12"
   }
  ],

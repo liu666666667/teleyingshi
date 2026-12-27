@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 09:12:06",
+ "generated_at": "2026-12-27 09:59:47",
  "audited": 60,
  "ok": 46,
  "counts": {
@@ -19,7 +19,7 @@
    "quality": {
     "url": "https://www.bilibili.com/bangumi/play/ep416234",
     "ok": false,
-    "ttfb_ms": 3243,
+    "ttfb_ms": 1901,
     "error": "unsupported_ctype"
    }
   },
@@ -27,14 +27,6 @@
    "key": "jkunzy.com",
    "name": "💕jkun(直连)",
    "api": "https://jkunzyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 0,
-   "ok": false
-  },
-  {
-   "key": "CK采集网",
-   "name": "😰CK采集网",
-   "api": "https://ckzy.me/api.php/provide/vod/",
    "type": 1,
    "hits": 0,
    "ok": false
@@ -48,12 +40,20 @@
    "ok": false
   },
   {
-   "key": "金鷹网",
-   "name": "🌕金鷹jyz",
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
-   "type": 0,
-   "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "key": "CK采集网",
+   "name": "😰CK采集网",
+   "api": "https://ckzy.me/api.php/provide/vod/",
+   "type": 1,
+   "hits": 0,
+   "ok": false
+  },
+  {
+   "key": "鸡坤-2",
+   "name": "[137ms|zy] 🍊鸡坤",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/at/json",
+   "type": 1,
+   "hits": 0,
+   "ok": false
   },
   {
    "key": "155",
@@ -66,7 +66,7 @@
    "quality": {
     "url": "https://v1.1bbffvip.com/20240815/YWUCiOlQ/index.m3u8",
     "ok": true,
-    "ttfb_ms": 462,
+    "ttfb_ms": 577,
     "encrypted": true,
     "res": [
      1920,
@@ -74,55 +74,8 @@
     ],
     "duration_s": 372.6,
     "bitrate_kbps": 3064,
-    "dl_kbps": 9796
+    "dl_kbps": 6658
    }
-  },
-  {
-   "key": "zuid",
-   "name": "最大资源",
-   "api": "https://api.zuidapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 20,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://v15.zuidazym3u8.com/yyv15/202612/20/YHrB25wEDT24/video/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 548,
-    "res": [
-     1920,
-     1080
-    ],
-    "duration_s": 7506.4,
-    "bitrate_kbps": 2754,
-    "dl_kbps": 7749
-   }
-  },
-  {
-   "key": "tim_hnzy",
-   "name": "🚀 红牛秒播 [290ms]",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://hn.bfvvs.com/play/PdyQyqPd/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 2637,
-    "encrypted": true,
-    "duration_s": 2730.4,
-    "bitrate_kbps": 507,
-    "dl_kbps": 4900
-   }
-  },
-  {
-   "key": "鸡坤-2",
-   "name": "[137ms|zy] 🍊鸡坤",
-   "api": "https://jkunzyapi.com/api.php/provide/vod/at/json",
-   "type": 1,
-   "hits": 0,
-   "ok": false
   },
   {
    "key": "暴风影视",
@@ -133,60 +86,56 @@
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   {
-   "key": "3a565658ffb7ec926e61756240866e64",
-   "name": "30-无尽",
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "key": "zuid",
+   "name": "最大资源",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "type": 1,
    "hits": 20,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://v11.ppqrrs.com/wjv11/202612/20/Mk4rRD586u86/video/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 548,
-    "res": [
-     1280,
-     720
-    ],
-    "duration_s": 7087.3,
-    "bitrate_kbps": 1355,
-    "dl_kbps": 4100
-   }
-  },
-  {
-   "key": "tim_lzi",
-   "name": "⚡ 量子秒播 [768ms]",
-   "api": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/",
-   "type": 1,
-   "hits": 20,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://v.cdnlz28.com/20250923/2326_a9bf234a/index.m3u8",
+    "url": "https://v15.zuidazym3u8.com/yyv15/202612/27/ZGXvFEjJZm22/video/index.m3u8",
     "ok": false,
-    "error": "<HTTPError 404: 'Not Found'>"
+    "error": "<HTTPError 403: 'Forbidden'>"
    }
   },
   {
-   "key": "鲨鱼资源",
-   "name": "💞鲨鱼资源💞",
-   "api": "https://shayuzy1.com/api.php/provide/vod/",
+   "key": "tim_hnzy",
+   "name": "🚀 红牛秒播 [308ms]",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
    "type": 1,
-   "hits": 20,
+   "hits": 8,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://vip8.3sybf.com/20240815/YWUCiOlQ/index.m3u8",
+    "url": "https://hn.bfvvs.com/play/PdyQyqPd/index.m3u8",
     "ok": true,
-    "ttfb_ms": 478,
+    "ttfb_ms": 3229,
     "encrypted": true,
+    "duration_s": 2730.4,
+    "bitrate_kbps": 507,
+    "dl_kbps": 17667
+   }
+  },
+  {
+   "key": "laosebizy.com",
+   "name": "💕老色逼(直连)",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 5,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://lsbbf11.com/20261117/5VIs7Tdd/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 242,
     "res": [
      1920,
      1080
     ],
-    "duration_s": 372.6,
-    "bitrate_kbps": 3064,
-    "dl_kbps": 9188
+    "duration_s": 82.8,
+    "bitrate_kbps": 1029,
+    "dl_kbps": 15004
    }
   },
   {
@@ -200,7 +149,7 @@
    "quality": {
     "url": "https://vip8.3sybf.com/20240815/YWUCiOlQ/index.m3u8",
     "ok": true,
-    "ttfb_ms": 324,
+    "ttfb_ms": 557,
     "encrypted": true,
     "res": [
      1920,
@@ -208,26 +157,38 @@
     ],
     "duration_s": 372.6,
     "bitrate_kbps": 3064,
-    "dl_kbps": 9952
+    "dl_kbps": 6700
    }
   },
   {
-   "key": "cdn_dzzyapi_com",
-   "name": "cdn_dzzyapi_com",
-   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fcdn.dzzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+   "key": "鲨鱼资源",
+   "name": "💞鲨鱼资源💞",
+   "api": "https://shayuzy1.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 5,
+   "hits": 20,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://cdn.dzzybf2.com/20260602/Jgi8E0Ra/index.m3u8",
+    "url": "https://vip8.3sybf.com/20240815/YWUCiOlQ/index.m3u8",
     "ok": true,
-    "ttfb_ms": 491,
+    "ttfb_ms": 500,
     "encrypted": true,
-    "duration_s": 2623.1,
-    "bitrate_kbps": 1451,
-    "dl_kbps": 7011
+    "res": [
+     1920,
+     1080
+    ],
+    "duration_s": 372.6,
+    "bitrate_kbps": 3064,
+    "dl_kbps": 6826
    }
+  },
+  {
+   "key": "suonizy_net",
+   "name": "🎬索尼资源",
+   "api": "https://suoniapi.com/api.php/provide/vod",
+   "type": 1,
+   "ok": false,
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   {
    "key": "鲨鱼影视",
@@ -240,7 +201,7 @@
    "quality": {
     "url": "https://vip8.3sybf.com/20240815/YWUCiOlQ/index.m3u8",
     "ok": true,
-    "ttfb_ms": 323,
+    "ttfb_ms": 468,
     "encrypted": true,
     "res": [
      1920,
@@ -248,7 +209,107 @@
     ],
     "duration_s": 372.6,
     "bitrate_kbps": 3064,
-    "dl_kbps": 9290
+    "dl_kbps": 6713
+   }
+  },
+  {
+   "key": "tim_lzi",
+   "name": "⚡ 量子秒播 [839ms]",
+   "api": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/",
+   "type": 1,
+   "hits": 20,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://v.cdnlz28.com/20250923/2326_a9bf234a/index.m3u8",
+    "ok": false,
+    "error": "<HTTPError 404: 'Not Found'>"
+   }
+  },
+  {
+   "key": "wujincc",
+   "name": "无尽CC",
+   "api": "https://api.wujinapi.cc/api.php/provide/vod",
+   "type": 1,
+   "hits": 20,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://v11.gghhij.com/wjv11/202610/11/CRBSQANxae86/video/index.m3u8",
+    "ok": false,
+    "error": "<HTTPError 403: 'Forbidden'>"
+   }
+  },
+  {
+   "key": "金鷹网",
+   "name": "🌕金鷹jyz",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
+   "type": 0,
+   "ok": false,
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  {
+   "key": "cjzy_暴风资源",
+   "name": "码上👓多-🎈┃暴风┃影视",
+   "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 20,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://s3.bfllvip.com/video/qingyuniandiyiji/136c9bdde962/index.m3u8",
+    "ok": false,
+    "error": "<HTTPError 404: 'Not Found'>"
+   }
+  },
+  {
+   "key": "ikun-3",
+   "name": "iKun资源",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 3,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://bfikuncdn.com/20240523/6Z9jGK4r/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 310,
+    "res": [
+     1920,
+     1080
+    ],
+    "duration_s": 2960.2,
+    "bitrate_kbps": 1097,
+    "dl_kbps": 8493
+   }
+  },
+  {
+   "key": "csp_XBiuiKUNcms",
+   "name": "✈iKUN(聚)",
+   "api": "https://ikunzyapi.com/api.php/seaxml/vod/at/xml",
+   "type": 0,
+   "ok": false,
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  {
+   "key": "jipinvip1com-71c5",
+   "name": "新极品",
+   "api": "https://jipinvip1.com/api.php/provide/vod",
+   "type": 1,
+   "hits": 7,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://m2.jipinvipplay.com/20261206/tinCEISE/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 217,
+    "res": [
+     1026,
+     1268
+    ],
+    "duration_s": 392.4,
+    "bitrate_kbps": 1584,
+    "dl_kbps": 62737
    }
   },
   {
@@ -266,6 +327,94 @@
    }
   },
   {
+   "key": "火速",
+   "name": "火速 | 采集",
+   "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+   "type": 1,
+   "hits": 0,
+   "ok": false
+  },
+  {
+   "key": "金鹰影视e",
+   "name": "😰金鹰影视",
+   "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8/",
+   "type": 1,
+   "hits": 8,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://hd.kuktxu.com/play/6dBlmVNa/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 1331,
+    "encrypted": true,
+    "duration_s": 2730.4,
+    "bitrate_kbps": 507,
+    "dl_kbps": 15553
+   }
+  },
+  {
+   "key": "apivnzyzcom-f211",
+   "name": "越南",
+   "api": "https://api.vnzyz.com/api.php/provide/vod",
+   "type": 1,
+   "hits": 0,
+   "ok": false
+  },
+  {
+   "key": "tim_360zy",
+   "name": "⚡ 360秒播 [380ms]",
+   "api": "http://360zyzz.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 3,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://vod.guoluche.com/20240516/zN7aNzzK/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 1114,
+    "encrypted": true,
+    "duration_s": 2925.2,
+    "bitrate_kbps": 550,
+    "dl_kbps": 1159
+   }
+  },
+  {
+   "key": "巨量",
+   "name": "巨量",
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "type": 1,
+   "hits": 11,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://jimaoys88.com/public/playback/72a8dc1cd30dccf81bf2f43826cde250/smart.m3u8",
+    "ok": true,
+    "ttfb_ms": 1014,
+    "duration_s": 276.8
+   }
+  },
+  {
+   "key": "csp_xml_ikun",
+   "name": "❤ikun资源",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+   "type": 1,
+   "hits": 3,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://bfikuncdn.com/20240523/6Z9jGK4r/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 204,
+    "res": [
+     1920,
+     1080
+    ],
+    "duration_s": 2960.2,
+    "bitrate_kbps": 1303,
+    "dl_kbps": 15972
+   }
+  },
+  {
    "key": "虎牙-4",
    "name": "[137ms|zy] 🍏虎牙",
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
@@ -280,73 +429,38 @@
    }
   },
   {
-   "key": "laosebizy.com",
-   "name": "💕老色逼(直连)",
-   "api": "https://apilsbzy1.com/api.php/provide/vod/",
+   "key": "cms_3a565658",
+   "name": "无尽资源",
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 5,
+   "hits": 20,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://lsbbf11.com/20261117/5VIs7Tdd/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 636,
-    "res": [
-     1920,
-     1080
-    ],
-    "duration_s": 82.8,
-    "bitrate_kbps": 1029,
-    "dl_kbps": 5514
-   }
-  },
-  {
-   "key": "jipinvip1com-71c5",
-   "name": "新极品",
-   "api": "https://jipinvip1.com/api.php/provide/vod",
-   "type": 1,
-   "hits": 7,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://m2.jipinvipplay.com/20261206/tinCEISE/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 9756,
-    "res": [
-     1026,
-     1268
-    ],
-    "duration_s": 392.4,
-    "bitrate_kbps": 1584,
-    "dl_kbps": 19532
-   }
-  },
-  {
-   "key": "cms_1857b571",
-   "name": "Ikun资源",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 3,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://bfikuncdn.com/20240523/6Z9jGK4r/index.m3u8",
+    "url": "https://v11.gghhij.com/wjv11/202610/11/CRBSQANxae86/video/index.m3u8",
     "ok": false,
-    "error": "<HTTPError 500: 'Internal Server Error'>"
+    "error": "<HTTPError 403: 'Forbidden'>"
    }
   },
   {
-   "key": "火速",
-   "name": "火速 | 采集",
-   "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+   "key": "a红牛资源",
+   "name": "🐂红牛┃采集",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "type": 1,
-   "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "hits": 8,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://hn.bfvvs.com/play/PdyQyqPd",
+    "ok": false,
+    "ttfb_ms": 861,
+    "error": "unsupported_ctype"
+   }
   },
   {
-   "key": "csp_XBiuiKUNcms",
-   "name": "✈iKUN(聚)",
-   "api": "https://ikunzyapi.com/api.php/seaxml/vod/at/xml",
+   "key": "U酷影视",
+   "name": "[590ms|5] U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
    "type": 0,
    "ok": false,
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
@@ -360,52 +474,65 @@
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://v15.zuidazym3u8.com/yyv15/202612/20/YHrB25wEDT24/video/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 351,
-    "res": [
-     1920,
-     1080
-    ],
-    "duration_s": 7506.4,
-    "bitrate_kbps": 2754,
-    "dl_kbps": 7853
+    "url": "https://v15.zuidazym3u8.com/yyv15/202612/27/ZGXvFEjJZm22/video/index.m3u8",
+    "ok": false,
+    "error": "<HTTPError 403: 'Forbidden'>"
    }
   },
   {
-   "key": "金鹰影视e",
-   "name": "😰金鹰影视",
-   "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8/",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://hd.kuktxu.com/play/6dBlmVNa/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 3444,
-    "encrypted": true,
-    "duration_s": 2730.4,
-    "bitrate_kbps": 507,
-    "dl_kbps": 4422
-   }
-  },
-  {
-   "key": "tim_360zy",
-   "name": "⚡ 360秒播 [403ms]",
-   "api": "http://360zyzz.com/api.php/provide/vod/",
+   "key": "cms_77791ef6",
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "type": 1,
    "hits": 3,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://vod.guoluche.com/20240516/zN7aNzzK/index.m3u8",
+    "url": "https://play.modujx16.com/20241127/yiLl9T4H/index.m3u8",
     "ok": true,
-    "ttfb_ms": 792,
-    "encrypted": true,
-    "duration_s": 2925.2,
-    "bitrate_kbps": 550,
-    "dl_kbps": 1673
+    "ttfb_ms": 20355,
+    "res": [
+     720,
+     1280
+    ],
+    "duration_s": 71.2,
+    "bitrate_kbps": 1766,
+    "dl_kbps": 23947
+   }
+  },
+  {
+   "key": "www_huyaapi_com",
+   "name": "🎬虎牙资源",
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "type": 1,
+   "hits": 8,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://1080p.huyall.com/play/6dBlmVNa",
+    "ok": false,
+    "error": "RemoteDisconnected('Remote end closed connection without response')"
+   }
+  },
+  {
+   "key": "cms_1857b571",
+   "name": "Ikun资源",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 3,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://bfikuncdn.com/20240523/6Z9jGK4r/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 57,
+    "res": [
+     1920,
+     1080
+    ],
+    "duration_s": 2960.2,
+    "bitrate_kbps": 1097,
+    "dl_kbps": 11086
    }
   },
   {
@@ -419,15 +546,15 @@
    "quality": {
     "url": "https://aim3u8.vip/20261202/7b17ba2f03a3b544/index.m3u8",
     "ok": true,
-    "ttfb_ms": 583,
+    "ttfb_ms": 170,
     "encrypted": true,
     "res": [
      862,
      480
     ],
-    "duration_s": 4071.1,
-    "bitrate_kbps": 1028,
-    "dl_kbps": 7022
+    "duration_s": 4024.7,
+    "bitrate_kbps": 1017,
+    "dl_kbps": 19990
    }
   },
   {
@@ -441,81 +568,15 @@
    "quality": {
     "url": "https://aim3u8.vip/20261202/7b17ba2f03a3b544/index.m3u8",
     "ok": true,
-    "ttfb_ms": 551,
+    "ttfb_ms": 211,
     "encrypted": true,
     "res": [
      862,
      480
     ],
-    "duration_s": 4071.1,
-    "bitrate_kbps": 1028,
-    "dl_kbps": 7101
-   }
-  },
-  {
-   "key": "fqzyme-3689",
-   "name": "番茄",
-   "api": "https://fqzy.me/api.php/provide/vod",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://fqaim3u8.vip/20261202/7b17ba2f03a3b544/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 454,
-    "encrypted": true,
-    "res": [
-     862,
-     480
-    ],
-    "duration_s": 4071.1,
-    "bitrate_kbps": 1028,
-    "dl_kbps": 5969
-   }
-  },
-  {
-   "key": "apivnzyzcom-f211",
-   "name": "越南",
-   "api": "https://api.vnzyz.com/api.php/provide/vod",
-   "type": 1,
-   "hits": 0,
-   "ok": false
-  },
-  {
-   "key": "ikun-3",
-   "name": "iKun资源",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 3,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://bfikuncdn.com/20240523/6Z9jGK4r/index.m3u8",
-    "ok": false,
-    "error": "<HTTPError 500: 'Internal Server Error'>"
-   }
-  },
-  {
-   "key": "wujincc",
-   "name": "无尽CC",
-   "api": "https://api.wujinapi.cc/api.php/provide/vod",
-   "type": 1,
-   "ok": false,
-   "error": "<HTTPError 403: 'Forbidden'>"
-  },
-  {
-   "key": "csp_xml_ikun",
-   "name": "❤ikun资源",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-   "type": 1,
-   "hits": 3,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://bfikuncdn.com/20240523/6Z9jGK4r/index.m3u8",
-    "ok": false,
-    "error": "<HTTPError 500: 'Internal Server Error'>"
+    "duration_s": 4024.7,
+    "bitrate_kbps": 1017,
+    "dl_kbps": 19719
    }
   },
   {
@@ -529,42 +590,94 @@
    "quality": {
     "url": "https://fqaim3u8.vip/20261202/7b17ba2f03a3b544/index.m3u8",
     "ok": true,
-    "ttfb_ms": 450,
+    "ttfb_ms": 212,
     "encrypted": true,
     "res": [
      862,
      480
     ],
-    "duration_s": 4071.1,
-    "bitrate_kbps": 1028,
-    "dl_kbps": 7073
+    "duration_s": 4024.7,
+    "bitrate_kbps": 1017,
+    "dl_kbps": 23683
    }
   },
   {
-   "key": "wujinzy_com",
-   "name": "🎬无尽影视",
-   "api": "https://api.wujinapi.com/api.php/provide/vod",
+   "key": "fqzyme-3689",
+   "name": "番茄",
+   "api": "https://fqzy.me/api.php/provide/vod",
+   "type": 1,
+   "hits": 8,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://fqaim3u8.vip/20261202/7b17ba2f03a3b544/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 161,
+    "encrypted": true,
+    "res": [
+     862,
+     480
+    ],
+    "duration_s": 4024.7,
+    "bitrate_kbps": 1017,
+    "dl_kbps": 20474
+   }
+  },
+  {
+   "key": "csp_xml_百度",
+   "name": "❤百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 2,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://vod6.bdzybf11.com/20250125/1cg3Vq0l/index.m3u8",
+    "ok": false,
+    "error": "<HTTPError 403: 'Forbidden'>"
+   }
+  },
+  {
+   "key": "jinyingzy.com",
+   "name": "🎬金鹰点播",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "type": 1,
+   "hits": 8,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://hd.kuktxu.com/play/6dBlmVNa",
+    "ok": false,
+    "ttfb_ms": 2699,
+    "error": "unsupported_ctype"
+   }
+  },
+  {
+   "key": "app_bfzyapi_com",
+   "name": "app_bfzyapi_com",
+   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fapp.bfzyapi.com%2Fapi.php%2Fprovide%2Fvod",
    "type": 1,
    "hits": 20,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://v11.ppqrrs.com/wjv11/202612/20/Mk4rRD586u86/video/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 348,
-    "res": [
-     1280,
-     720
-    ],
-    "duration_s": 7087.3,
-    "bitrate_kbps": 1355,
-    "dl_kbps": 4329
+    "url": "https://s3.bfllvip.com/video/qingyuniandiyiji/136c9bdde962/index.m3u8",
+    "ok": false,
+    "error": "<HTTPError 404: 'Not Found'>"
    }
   },
   {
-   "key": "live014",
-   "name": "11-暴风",
-   "api": "https://by.bfzyapi.com/api.php/provide/vod",
+   "key": "site_1788070701483",
+   "name": "电影天堂",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml/",
+   "type": 0,
+   "ok": false,
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  {
+   "key": "740e5d81e28de3ab97eab19f0ce6cf1d",
+   "name": "5-暴风",
+   "api": "https://bfzyapi.com/api.php/provide/vod/",
    "type": 1,
    "hits": 20,
    "detail": true,
@@ -590,59 +703,50 @@
    }
   },
   {
-   "key": "suonizy_net",
-   "name": "🎬索尼资源",
-   "api": "https://suoniapi.com/api.php/provide/vod",
+   "key": "0be92695deec6ee83ef66a6fca1e88e4",
+   "name": "34-魔都",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
    "type": 1,
-   "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
-  },
-  {
-   "key": "cms_3a565658",
-   "name": "无尽资源",
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 20,
+   "hits": 3,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://v11.ppqrrs.com/wjv11/202612/20/Mk4rRD586u86/video/index.m3u8",
+    "url": "https://play.modujx16.com/20241127/yiLl9T4H/index.m3u8",
     "ok": true,
-    "ttfb_ms": 357,
+    "ttfb_ms": 11401,
     "res": [
-     1280,
-     720
+     720,
+     1280
     ],
-    "duration_s": 7087.3,
-    "bitrate_kbps": 1355,
-    "dl_kbps": 4264
+    "duration_s": 71.2,
+    "bitrate_kbps": 1766,
+    "dl_kbps": 19519
    }
   },
   {
-   "key": "巨量",
-   "name": "巨量",
-   "api": "https://api.juliang.live/api/provide/vod/",
+   "key": "csp_xml_光速",
+   "name": "❤光速资源",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
    "type": 1,
-   "hits": 11,
+   "hits": 8,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://jimaoys88.com/public/playback/72a8dc1cd30dccf81bf2f43826cde250/smart.m3u8",
-    "ok": true,
-    "ttfb_ms": 1432,
-    "duration_s": 276.8
+    "url": "https://v.gsuus.com/play/kazVzrma/index.m3u8",
+    "ok": false,
+    "error": "RemoteDisconnected('Remote end closed connection without response')"
    }
   },
   {
-   "key": "csp_xml_百度",
-   "name": "❤百度",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "key": "73b5c89acc8a7c24118857fc514e9218",
+   "name": "6-非凡",
+   "api": "http://ffzy3.tv/api.php/provide/vod/",
    "type": 1,
-   "hits": 2,
+   "hits": 8,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://vod6.bdzybf11.com/20250125/1cg3Vq0l/index.m3u8",
+    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
     "error": "<HTTPError 403: 'Forbidden'>"
    }
@@ -662,55 +766,27 @@
    }
   },
   {
-   "key": "site_1788070701483",
-   "name": "电影天堂",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml/",
-   "type": 0,
-   "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
-  },
-  {
-   "key": "U酷影视",
-   "name": "[590ms|5] U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-   "type": 0,
-   "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
-  },
-  {
-   "key": "a红牛资源",
-   "name": "🐂红牛┃采集",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://hn.bfvvs.com/play/PdyQyqPd",
-    "ok": false,
-    "ttfb_ms": 1063,
-    "error": "unsupported_ctype"
-   }
-  },
-  {
-   "key": "xiaoji",
-   "name": "小鸡┃采集",
-   "api": "https://api.xjzyapi.com/provide/vod/",
+   "key": "s03",
+   "name": "360资源",
+   "api": "https://360zyzz.com/api.php/provide/vod",
    "type": 1,
    "hits": 3,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://xjzym3u-api.cdn-xj.cc/mov/UP/dd/250927/dd76488/x2qojn6tdx.m3u8",
+    "url": "https://vod.guoluche.com/20240516/zN7aNzzK/index.m3u8",
     "ok": true,
-    "ttfb_ms": 257,
-    "duration_s": 77.0
+    "ttfb_ms": 902,
+    "encrypted": true,
+    "duration_s": 2925.2,
+    "bitrate_kbps": 550,
+    "dl_kbps": 955
    }
   },
   {
-   "key": "73b5c89acc8a7c24118857fc514e9218",
-   "name": "6-非凡",
-   "api": "http://ffzy3.tv/api.php/provide/vod/",
+   "key": "ffzy-2",
+   "name": "非凡影视",
+   "api": "http://ffzy5.tv/api.php/provide/vod/",
    "type": 1,
    "hits": 8,
    "detail": true,
@@ -723,22 +799,8 @@
   },
   {
    "key": "tim_bfzy",
-   "name": "⚡ 暴风秒播 [486ms]",
+   "name": "⚡ 暴风秒播 [500ms]",
    "api": "http://bfzy1.tv/api.php/provide/vod/",
-   "type": 1,
-   "hits": 20,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://s3.bfllvip.com/video/qingyuniandiyiji/136c9bdde962/index.m3u8",
-    "ok": false,
-    "error": "<HTTPError 404: 'Not Found'>"
-   }
-  },
-  {
-   "key": "740e5d81e28de3ab97eab19f0ce6cf1d",
-   "name": "5-暴风",
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
    "type": 1,
    "hits": 20,
    "detail": true,
@@ -758,101 +820,6 @@
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   {
-   "key": "cj_ffzyapi_com",
-   "name": "cj_ffzyapi_com",
-   "api": "https://tyue.cc.cd/?url=http%3A%2F%2Fcj.ffzyapi.com%2Fapi.php%2Fprovide%2Fvod",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
-    "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
-   }
-  },
-  {
-   "key": "4d6422f0a2bc81fc9606ecc2d97208eb",
-   "name": "8-非凡",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
-    "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
-   }
-  },
-  {
-   "key": "app_bfzyapi_com",
-   "name": "app_bfzyapi_com",
-   "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fapp.bfzyapi.com%2Fapi.php%2Fprovide%2Fvod",
-   "type": 1,
-   "hits": 20,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://s3.bfllvip.com/video/qingyuniandiyiji/136c9bdde962/index.m3u8",
-    "ok": false,
-    "error": "<HTTPError 404: 'Not Found'>"
-   }
-  },
-  {
-   "key": "cms_77791ef6",
-   "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 3,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.modujx16.com/20241127/yiLl9T4H/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 878,
-    "res": [
-     720,
-     1280
-    ],
-    "duration_s": 71.2,
-    "bitrate_kbps": 1766,
-    "dl_kbps": 8660
-   }
-  },
-  {
-   "key": "s03",
-   "name": "360资源",
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "type": 1,
-   "hits": 3,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://vod.guoluche.com/20240516/zN7aNzzK/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 540,
-    "encrypted": true,
-    "duration_s": 2925.2,
-    "bitrate_kbps": 550,
-    "dl_kbps": 1774
-   }
-  },
-  {
-   "key": "ffzy",
-   "name": "非凡影视",
-   "api": "http://ffzy5.tv/api.php/provide/vod/",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
-    "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
-   }
-  },
-  {
    "key": "c175280641d5263f0d0d9cbfab0162c3",
    "name": "13-非凡",
    "api": "http://ffzy5.tv/api.php/provide/vod/",
@@ -867,45 +834,75 @@
    }
   },
   {
-   "key": "bfzy",
-   "name": "暴风资源",
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "hits": 20,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://s3.bfllvip.com/video/qingyuniandiyiji/136c9bdde962/index.m3u8",
-    "ok": false,
-    "error": "<HTTPError 404: 'Not Found'>"
-   }
-  },
-  {
-   "key": "csp_xml_光速",
-   "name": "❤光速资源",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+   "key": "yonghu_ffzyapi8_com",
+   "name": "无广1线 (非凡)",
+   "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
    "type": 1,
    "hits": 8,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://v.gsuus.com/play/kazVzrma/index.m3u8",
+    "url": "https://vip.ffzy-online2.com/20250420/49522_e3154fc9/index.m3u8",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "error": "<HTTPError 403: 'Forbidden'>"
    }
   },
   {
-   "key": "www_huyaapi_com",
-   "name": "🎬虎牙资源",
-   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "key": "ffzy5_tv",
+   "name": "ffzy5_tv",
+   "api": "https://tyue.cc.cd/?url=http%3A%2F%2Fffzy5.tv%2Fapi.php%2Fprovide%2Fvod",
    "type": 1,
    "hits": 8,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://1080p.huyall.com/play/6dBlmVNa",
+    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "error": "<HTTPError 403: 'Forbidden'>"
+   }
+  },
+  {
+   "key": "2db4768781aebc9d0dd0de88a838ceb8",
+   "name": "26-红牛",
+   "api": "https://www.hongniuzy3.com/api.php/provide/vod/",
+   "type": 1,
+   "hits": 8,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://hn.bfvvs.com/play/PdyQyqPd",
+    "ok": false,
+    "ttfb_ms": 1025,
+    "error": "unsupported_ctype"
+   }
+  },
+  {
+   "key": "site_1787074851217",
+   "name": "红牛云",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnyun/at/xml/",
+   "type": 0,
+   "ok": false,
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  {
+   "key": "cms_mdzy2",
+   "name": "★魔都m3u8",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/from/modum3u8/ac/detail",
+   "type": 1,
+   "hits": 3,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://play.modujx16.com/20241127/yiLl9T4H/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 7456,
+    "res": [
+     720,
+     1280
+    ],
+    "duration_s": 71.2,
+    "bitrate_kbps": 1766,
+    "dl_kbps": 25079
    }
   }
  ]
