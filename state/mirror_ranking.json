@@ -8,6 +8,132 @@
  "workers": 3,
  "rounds": [
   {
+   "generated_at": "2026-12-27 22:47:10 UTC",
+   "first": "https://fastgit.cc",
+   "ranking": [
+    {
+     "prefix": "https://fastgit.cc",
+     "ttfb_ms": 201,
+     "KBps": 92118,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://v6.gh-proxy.org",
+     "ttfb_ms": 58,
+     "KBps": 89029,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://github.boringhex.top",
+     "ttfb_ms": 139,
+     "KBps": 85459,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://github.mayx.eu.org",
+     "ttfb_ms": 255,
+     "KBps": 78422,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://ghproxy.felicity.land",
+     "ttfb_ms": 1111,
+     "KBps": 78226,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://gh.sixyin.com",
+     "ttfb_ms": 705,
+     "KBps": 78173,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://github.tbap.top",
+     "ttfb_ms": 259,
+     "KBps": 75069,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://gh-proxy.com",
+     "ttfb_ms": 246,
+     "KBps": 72361,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://gh.acmsz.top",
+     "ttfb_ms": 387,
+     "KBps": 69764,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://git.820828.xyz",
+     "ttfb_ms": 122,
+     "KBps": 40548,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://githubproxy.cc",
+     "ttfb_ms": 340,
+     "KBps": 34976,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    },
+    {
+     "prefix": "https://gh.dpik.top",
+     "ttfb_ms": 1037,
+     "KBps": 25988,
+     "bytes": 4194304,
+     "capped": false,
+     "origin": "fixed"
+    }
+   ],
+   "discovered": [],
+   "slow_dropped": [
+    {
+     "prefix": "https://wget.la",
+     "KBps": 50
+    }
+   ],
+   "fake_success": [],
+   "dead": [
+    "https://gh.xmly.dev/",
+    "https://proxy.vvvv.ee/",
+    "https://github.dpik.top/",
+    "https://gh.halonice.com/",
+    "https://gh.padao.fun/",
+    "https://github.cnxiaobai.com/",
+    "https://cfgh.ikgy.top/",
+    "https://gh.927223.xyz/",
+    "https://30006000.xyz/",
+    "https://gh.zwy.one/",
+    "https://github.mxw.qzz.io/",
+    "https://gh.felicity.ac.cn/",
+    "https://ghf.xn--eqrr82bzpe.top/",
+    "https://ghproxy.cxkpro.top/"
+   ]
+  },
+  {
    "generated_at": "2026-12-26 22:37:15 UTC",
    "first": "https://v6.gh-proxy.org",
    "ranking": [
@@ -1020,149 +1146,6 @@
     "https://gh.zwy.one/",
     "https://github.mxw.qzz.io/",
     "https://ghf.xn--eqrr82bzpe.top/"
-   ]
-  },
-  {
-   "generated_at": "2026-12-20 22:05:45 UTC",
-   "first": "https://github.mayx.eu.org",
-   "ranking": [
-    {
-     "prefix": "https://github.mayx.eu.org",
-     "ttfb_ms": 250,
-     "KBps": 63490,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://gh.sixyin.com",
-     "ttfb_ms": 726,
-     "KBps": 55062,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://gh-proxy.com",
-     "ttfb_ms": 306,
-     "KBps": 48186,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://fastgit.cc",
-     "ttfb_ms": 298,
-     "KBps": 47490,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://github.boringhex.top",
-     "ttfb_ms": 141,
-     "KBps": 44368,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://v6.gh-proxy.org",
-     "ttfb_ms": 112,
-     "KBps": 18851,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://git.820828.xyz",
-     "ttfb_ms": 164,
-     "KBps": 18225,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://ghproxy.felicity.land",
-     "ttfb_ms": 444,
-     "KBps": 17899,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://gh.dpik.top",
-     "ttfb_ms": 426,
-     "KBps": 13267,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://github.tbap.top",
-     "ttfb_ms": 906,
-     "KBps": 11896,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://githubproxy.cc",
-     "ttfb_ms": 235,
-     "KBps": 9423,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://gh.acmsz.top",
-     "ttfb_ms": 671,
-     "KBps": 8030,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://github.cnxiaobai.com",
-     "ttfb_ms": 263,
-     "KBps": 1140,
-     "bytes": 4194304,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://proxy.vvvv.ee",
-     "ttfb_ms": 514,
-     "KBps": 0,
-     "bytes": 0,
-     "capped": false,
-     "origin": "fixed"
-    },
-    {
-     "prefix": "https://wget.la",
-     "ttfb_ms": 2481,
-     "KBps": 0,
-     "bytes": 4,
-     "capped": true,
-     "origin": "fixed"
-    }
-   ],
-   "discovered": [],
-   "slow_dropped": [],
-   "fake_success": [],
-   "dead": [
-    "https://gh.xmly.dev/",
-    "https://github.dpik.top/",
-    "https://gh.halonice.com/",
-    "https://gh.padao.fun/",
-    "https://cfgh.ikgy.top/",
-    "https://gh.927223.xyz/",
-    "https://30006000.xyz/",
-    "https://gh.zwy.one/",
-    "https://github.mxw.qzz.io/",
-    "https://gh.felicity.ac.cn/",
-    "https://ghf.xn--eqrr82bzpe.top/",
-    "https://ghproxy.cxkpro.top/"
    ]
   }
  ]

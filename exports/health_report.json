@@ -1,80 +1,126 @@
 {
- "generated_at": "2026-12-26T23:07:47",
+ "generated_at": "2026-12-27T23:16:11",
  "is_baseline": false,
  "vod": {
-  "total": 5395,
+  "total": 5387,
   "summary": {
    "healthy": 173,
    "degraded": 1547,
-   "unknown": 3245,
-   "dead": 430
+   "unknown": 3236,
+   "dead": 431
   },
   "new": [
    {
-    "key": "live037",
-    "name": "大众资源",
+    "key": "apibfzy_com",
+    "name": "apibfzy_com",
+    "health": "degraded"
+   },
+   {
+    "key": "live038",
+    "name": "6-非凡",
+    "health": "degraded"
+   },
+   {
+    "key": "a4_089_mtzy1_com",
+    "name": "茅台 (https)",
     "health": "unknown"
    },
    {
-    "key": "yytv-cc",
-    "name": "自动发现·yytv.cc",
+    "key": "s12",
+    "name": "360点播",
     "health": "unknown"
    },
    {
-    "key": "src3",
-    "name": "西瓜资源",
+    "key": "zj-小盒子单仓",
+    "name": "zj-小盒子单仓",
+    "health": "dead"
+   },
+   {
+    "key": "py_6v",
+    "name": "📦6v网盘 · 外部",
     "health": "unknown"
    },
    {
-    "key": "101-201-171-207",
-    "name": "自动发现·101.201.171",
+    "key": "k4zhuanqu",
+    "name": "🎞️4K专区 · 内置",
     "health": "unknown"
    },
    {
-    "key": "live031",
-    "name": "巨量资源",
+    "key": "emby4k",
+    "name": "📺Emby4K · 内置",
     "health": "unknown"
    },
    {
-    "key": "cms-123jx-vip",
-    "name": "自动发现·cms.123jx.v",
+    "key": "oldmovies",
+    "name": "📼经典老电影 · 内置",
     "health": "unknown"
    },
    {
-    "key": "k4_初恋资源",
-    "name": "🧡┃初恋┃官源",
-    "health": "unknown"
-   },
-   {
-    "key": "wencai",
-    "name": "✏️┆文才┆影视",
-    "health": "unknown"
-   },
-   {
-    "key": "短剧搜",
-    "name": "短剧搜",
-    "health": "unknown"
-   },
-   {
-    "key": "bilibili1",
-    "name": "📽️蓝光4K-B",
-    "health": "unknown"
-   },
-   {
-    "key": "tengxun",
-    "name": "📽️蓝光4K-T",
-    "health": "unknown"
-   },
-   {
-    "key": "d5_世界听书",
-    "name": "世界 • 听书",
+    "key": "fojia",
+    "name": "🙏佛家 · 内置",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "apibfzy_com",
-    "name": "APIBFZY资源"
+    "key": "U酷资源風",
+    "name": "影视 • 尤酷[直连]"
+   },
+   {
+    "key": "duboku",
+    "name": "[影视]独播库"
+   },
+   {
+    "key": "ge_极影",
+    "name": "🧩极限-影院 · 12-09"
+   },
+   {
+    "key": "红果果",
+    "name": "[影视]红果果"
+   },
+   {
+    "key": "红豆短剧",
+    "name": "[影视]红豆短剧"
+   },
+   {
+    "key": "多瑙影院",
+    "name": "[影视]多瑙影院"
+   },
+   {
+    "key": "emby_4f53ba74",
+    "name": "emby🎉9号 · 09-08"
+   },
+   {
+    "key": "emby_10662088",
+    "name": "emby🎉Best · 09-08"
+   },
+   {
+    "key": "emby_e430b18b",
+    "name": "emby🎉Boot · 09-08"
+   },
+   {
+    "key": "emby_85d68b41",
+    "name": "emby🎉Byc · 09-08"
+   },
+   {
+    "key": "emby_5c039746",
+    "name": "emby🎉CN · 09-08"
+   },
+   {
+    "key": "emby_9f08c400",
+    "name": "emby🎉Cms · 09-08"
+   },
+   {
+    "key": "emby_fbd174d1",
+    "name": "emby🎉Fnas · 09-08"
+   },
+   {
+    "key": "emby_b122450c",
+    "name": "emby🎉Nix · 09-08"
+   },
+   {
+    "key": "emby_8afe07a0",
+    "name": "emby🎉Uhd · 09-08"
    }
   ],
   "down": [
@@ -262,27 +308,128 @@
    }
   ],
   "counts": {
-   "new": 12,
-   "gone": 1,
+   "new": 10,
+   "gone": 24,
    "down": 73,
    "recovered": 21
   }
  },
  "live": {
-  "total": 1653,
+  "total": 1668,
   "summary": {
-   "degraded": 598,
-   "healthy": 569,
-   "unknown": 435,
-   "dead": 51
+   "degraded": 612,
+   "healthy": 559,
+   "unknown": 442,
+   "dead": 55
   },
   "counts": {
-   "new": 0,
+   "new": 15,
    "gone": 0,
-   "down": 0,
-   "recovered": 0
+   "down": 4,
+   "recovered": 1
   },
-  "new": [],
-  "down": []
+  "new": [
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
+    "name": "大吉直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/RyuKyou/personal-iptv-config/main/lives/chinese.m3u",
+    "name": "Ryukyou┃中文精选(自动更新)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
+    "name": "备用-CollectIPTV",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
+    "name": "Summer-TV同款直播(iptv-api每日更新)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+    "name": "我的直播(自建·周更)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
+    "name": "央视卫视",
+    "health": "degraded"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/34previdenza-debug/tvbox/main/live-cn.m3u8",
+    "name": "中文直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+    "name": "IPTV默认",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+    "name": "IPTV_IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "name": "myIPTV_IPv4",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+    "name": "myIPTV_IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+    "name": "范明明IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+    "name": "YueChan直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+    "name": "BigBigGrandG",
+    "health": "healthy"
+   },
+   {
+    "key": "https://fastgit.cc/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "name": "Free-TV全球",
+    "health": "healthy"
+   }
+  ],
+  "down": [
+   {
+    "key": "https://douyin.445569.xyz/live.m3u",
+    "name": "☁云霄抖音直播",
+    "from": "healthy",
+    "to": "dead"
+   },
+   {
+    "key": "https://kuaishou.445569.xyz/list.m3u",
+    "name": "☁云霄快手直播",
+    "from": "healthy",
+    "to": "dead"
+   },
+   {
+    "key": "https://tiktok.445569.xyz/live.m3u",
+    "name": "☁云霄tiktok直播",
+    "from": "healthy",
+    "to": "dead"
+   },
+   {
+    "key": "https://stymei1.pages.dev/live.m3u",
+    "name": "👖裤佬GTA游戏直播",
+    "from": "healthy",
+    "to": "dead"
+   }
+  ]
  }
 }

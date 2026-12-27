@@ -1,8 +1,30 @@
 {
  "sites": [
   {
-   "key": "zuid",
+   "key": "ikun-3",
    "name": "1080P①",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "短剧",
+    "国产剧",
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "爱情片",
+    "纪录片",
+    "动画片",
+    "欧美剧",
+    "香港剧"
+   ],
+   "group": "综合-采集站"
+  },
+  {
+   "key": "zuid",
+   "name": "1080P②",
    "type": 1,
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -24,7 +46,7 @@
   },
   {
    "key": "live083",
-   "name": "1080P②",
+   "name": "1080P③",
    "type": 1,
    "api": "https://mujiziyuan00.com/api.php/provide/vod",
    "searchable": 1,
@@ -34,19 +56,9 @@
   },
   {
    "key": "巨量",
-   "name": "1080P③",
-   "type": 1,
-   "api": "https://api.juliang.live/api/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-采集站"
-  },
-  {
-   "key": "live012",
    "name": "1080P④",
    "type": 1,
-   "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
+   "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,

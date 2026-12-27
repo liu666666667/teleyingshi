@@ -16,6 +16,13 @@
   },
   {
    "kind": "ad_removed",
+   "raw": "360点播",
+   "detail": "命中[点击]",
+   "file": "tvbox.json",
+   "key": "s12"
+  },
+  {
+   "kind": "ad_removed",
    "raw": "最大点播",
    "detail": "命中[点击]",
    "file": "tvbox.json",
@@ -727,15 +734,8 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "👖网盘",
+   "raw": "👖网盘 · 外部",
    "detail": "命中[网盘]",
-   "file": "tvbox.json",
-   "key": "kulao_wangpan"
-  },
-  {
-   "kind": "empty_name",
-   "raw": "👖网盘",
-   "detail": "纯空白/纯符号，用 key 替代",
    "file": "tvbox.json",
    "key": "kulao_wangpan"
   },
@@ -780,6 +780,13 @@
    "detail": "命中[网盘]",
    "file": "tvbox.json",
    "key": "奥秘网盘"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "📦6v网盘 · 外部",
+   "detail": "命中[网盘]",
+   "file": "tvbox.json",
+   "key": "py_6v"
   },
   {
    "kind": "ad_removed",
@@ -2352,6 +2359,13 @@
   },
   {
    "kind": "ad_removed",
+   "raw": "360点播",
+   "detail": "命中[点击]",
+   "file": "vod.json",
+   "key": "s12"
+  },
+  {
+   "kind": "ad_removed",
    "raw": "最大点播",
    "detail": "命中[点击]",
    "file": "vod.json",
@@ -3063,15 +3077,8 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "👖网盘",
+   "raw": "👖网盘 · 外部",
    "detail": "命中[网盘]",
-   "file": "vod.json",
-   "key": "kulao_wangpan"
-  },
-  {
-   "kind": "empty_name",
-   "raw": "👖网盘",
-   "detail": "纯空白/纯符号，用 key 替代",
    "file": "vod.json",
    "key": "kulao_wangpan"
   },
@@ -3116,6 +3123,13 @@
    "detail": "命中[网盘]",
    "file": "vod.json",
    "key": "奥秘网盘"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "📦6v网盘 · 外部",
+   "detail": "命中[网盘]",
+   "file": "vod.json",
+   "key": "py_6v"
   },
   {
    "kind": "ad_removed",
@@ -4849,17 +4863,24 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "小肥羊的点播台",
-   "detail": "命中[点击]",
-   "file": "stores/cms.json",
-   "key": "sbe0af2"
-  },
-  {
-   "kind": "ad_removed",
    "raw": "最大点播",
    "detail": "命中[点击]",
    "file": "stores/cms.json",
    "key": "zuidame"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "360点播",
+   "detail": "命中[点击]",
+   "file": "stores/cms.json",
+   "key": "s12"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "小肥羊的点播台",
+   "detail": "命中[点击]",
+   "file": "stores/cms.json",
+   "key": "sbe0af2"
   },
   {
    "kind": "ad_removed",
@@ -5295,15 +5316,8 @@
   },
   {
    "kind": "ad_removed",
-   "raw": "👖网盘",
+   "raw": "👖网盘 · 外部",
    "detail": "命中[网盘]",
-   "file": "stores/pan.json",
-   "key": "kulao_wangpan"
-  },
-  {
-   "kind": "empty_name",
-   "raw": "👖网盘",
-   "detail": "纯空白/纯符号，用 key 替代",
    "file": "stores/pan.json",
    "key": "kulao_wangpan"
   },
@@ -5348,6 +5362,13 @@
    "detail": "命中[网盘]",
    "file": "stores/pan.json",
    "key": "奥秘网盘"
+  },
+  {
+   "kind": "ad_removed",
+   "raw": "📦6v网盘 · 外部",
+   "detail": "命中[网盘]",
+   "file": "stores/pan.json",
+   "key": "py_6v"
   },
   {
    "kind": "ad_removed",
@@ -6889,5 +6910,5 @@
    "key": "drpy_js_超前点播"
   }
  ],
- "total": 1064
+ "total": 1067
 }

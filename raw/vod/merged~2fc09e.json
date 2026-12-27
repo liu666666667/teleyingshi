@@ -141,15 +141,6 @@
    "changeable": 0
   },
   {
-   "key": "AiPan1Me",
-   "name": "盘迷┃4K",
-   "type": 3,
-   "api": "csp_AiPan1MeGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0
-  },
-  {
    "key": "AiNewYiDong4K",
    "name": "逸动┃4K",
    "type": 3,
@@ -703,18 +694,6 @@
    }
   },
   {
-   "key": "FakeAi115Share",
-   "name": "115┃分享",
-   "type": 3,
-   "api": "csp_FakeAi115ShareGuard",
-   "searchable": 1,
-   "changeable": 0,
-   "timeout": 50,
-   "style": {
-    "type": "list"
-   }
-  },
-  {
    "key": "AList",
    "name": "Alist┃DIY",
    "type": 3,
@@ -1240,6 +1219,42 @@
      "哔哩"
     ]
    }
+  },
+  {
+   "name": "freejson",
+   "type": 0,
+   "url": "https://h5.freejson.xyz/player/?url="
+  },
+  {
+   "name": "夜幕",
+   "type": 0,
+   "url": "https://www.yemu.xyz/?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "iqiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "mgtv",
+     "芒果",
+     "letv",
+     "乐视",
+     "pptv",
+     "PPTV",
+     "sohu",
+     "bilibili",
+     "哔哩哔哩",
+     "哔哩"
+    ]
+   }
+  },
+  {
+   "name": "8090",
+   "url": "https://www.8090g.cn/?url="
   },
   {
    "name": "肥猫最可爱",
