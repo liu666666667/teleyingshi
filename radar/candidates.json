@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 18:00:57 +08:00",
+ "generated_at": "2026-12-28 18:47:34 +08:00",
  "note": "源雷达候选（自动扫描导航仓 README，仅候选；收编需人工确认后加入 fetch_merge.py UPSTREAMS）",
  "seeds": [
   "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main/README.md",
@@ -8,31 +8,15 @@
  ],
  "summary": {
   "scanned": 120,
-  "reachable": 39
+  "reachable": 38
  },
  "candidates": [
   {
-   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#电视浏览器",
+   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#空壳软件",
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 24,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#官方电视直播",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 25,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#GitHub镜像",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 28,
+   "latency_ms": 19,
    "ok": true
   },
   {
@@ -40,175 +24,7 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 29,
-   "ok": true
-  },
-  {
-   "url": "http://bp.tvbox.cam",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 1140,
-   "latency_ms": 68,
-   "ok": true
-  },
-  {
-   "url": "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 119,
-   "ok": true
-  },
-  {
-   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 18841,
-   "latency_ms": 129,
-   "ok": true
-  },
-  {
-   "url": "http://xhztv.top/4k.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 133,
-   "ok": true
-  },
-  {
-   "url": "https://dxawi.github.io/0/0.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 18598,
-   "latency_ms": 138,
-   "ok": true
-  },
-  {
-   "url": "https://box.iqinu.com/",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 222,
-   "ok": true
-  },
-  {
-   "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 313,
-   "ok": true
-  },
-  {
-   "url": "https://raw.liucn.cc/box/m.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 314,
-   "ok": true
-  },
-  {
-   "url": "https://gitlab.com/dokiss1/tvbox/-/raw/master/doki-Dx.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 1145,
-   "latency_ms": 319,
-   "ok": true
-  },
-  {
-   "url": "https://t.me/iptvorganization",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 11168,
-   "latency_ms": 563,
-   "ok": true
-  },
-  {
-   "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 610,
-   "ok": true
-  },
-  {
-   "url": "https://ghproxy.net/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 616,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#自带源软件",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 630,
-   "ok": true
-  },
-  {
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 693,
-   "ok": true
-  },
-  {
-   "url": "http://home.jundie.top:81/top98.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 16543,
-   "latency_ms": 881,
-   "ok": true
-  },
-  {
-   "url": "https://star-history.dera.page/svg?repos=Zhou-Li-Bin/Tvbox-QingNing&type=Date",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 1115,
-   "ok": true
-  },
-  {
-   "url": "https://ztha.top/TVBox/thdjk.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 15829,
-   "latency_ms": 1120,
-   "ok": true
-  },
-  {
-   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 1124,
-   "ok": true
-  },
-  {
-   "url": "https://star-history.dera.page/#Zhou-Li-Bin/Tvbox-QingNing&Date",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 15010,
-   "latency_ms": 1141,
-   "ok": true
-  },
-  {
-   "url": "http://550.3vcn.work/wdjyys.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 1195,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#空壳软件",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 1371,
+   "latency_ms": 19,
    "ok": true
   },
   {
@@ -216,15 +32,15 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 1415,
+   "latency_ms": 23,
    "ok": true
   },
   {
-   "url": "http://ztha.top/TVBox/thdjk.json",
-   "source": "QingNing",
+   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#官方电视直播",
+   "source": "ngo5",
    "status": 200,
-   "bytes": 15829,
-   "latency_ms": 1610,
+   "bytes": 20480,
+   "latency_ms": 23,
    "ok": true
   },
   {
@@ -232,7 +48,23 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 2102,
+   "latency_ms": 24,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#GitHub镜像",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 24,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#电视浏览器",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 30,
    "ok": true
   },
   {
@@ -240,39 +72,7 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 2173,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/YueChan/Live",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 2721,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/Guovin/iptv-api",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 2784,
-   "ok": true
-  },
-  {
-   "url": "https://github.com/fanmingming/live",
-   "source": "ngo5",
-   "status": 200,
-   "bytes": 20480,
-   "latency_ms": 2812,
-   "ok": true
-  },
-  {
-   "url": "https://www.yingm.cc/dm/dm.json",
-   "source": "QingNing",
-   "status": 200,
-   "bytes": 8737,
-   "latency_ms": 2819,
+   "latency_ms": 32,
    "ok": true
   },
   {
@@ -280,23 +80,71 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 2879,
+   "latency_ms": 37,
    "ok": true
   },
   {
-   "url": "https://github.com/vbskycn/iptv",
+   "url": "https://github.com/ngo5/IPTV?tab=readme-ov-file#自带源软件",
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 2917,
+   "latency_ms": 38,
    "ok": true
   },
   {
-   "url": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
+   "url": "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
    "source": "QingNing",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 2968,
+   "latency_ms": 62,
+   "ok": true
+  },
+  {
+   "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 77,
+   "ok": true
+  },
+  {
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 18841,
+   "latency_ms": 97,
+   "ok": true
+  },
+  {
+   "url": "http://bp.tvbox.cam",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 1140,
+   "latency_ms": 174,
+   "ok": true
+  },
+  {
+   "url": "https://raw.liucn.cc/box/m.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 179,
+   "ok": true
+  },
+  {
+   "url": "http://xhztv.top/4k.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 212,
+   "ok": true
+  },
+  {
+   "url": "https://gitlab.com/dokiss1/tvbox/-/raw/master/doki-Dx.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 1145,
+   "latency_ms": 263,
    "ok": true
   },
   {
@@ -304,7 +152,15 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 3065,
+   "latency_ms": 271,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/fanmingming/live",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 291,
    "ok": true
   },
   {
@@ -312,7 +168,111 @@
    "source": "ngo5",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 3218,
+   "latency_ms": 318,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/YueChan/Live",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 329,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/vbskycn/iptv",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 336,
+   "ok": true
+  },
+  {
+   "url": "https://t.me/iptvorganization",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 11166,
+   "latency_ms": 337,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/Guovin/iptv-api",
+   "source": "ngo5",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 343,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 392,
+   "ok": true
+  },
+  {
+   "url": "https://box.iqinu.com/",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 569,
+   "ok": true
+  },
+  {
+   "url": "https://star-history.dera.page/svg?repos=Zhou-Li-Bin/Tvbox-QingNing&type=Date",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 730,
+   "ok": true
+  },
+  {
+   "url": "https://star-history.dera.page/#Zhou-Li-Bin/Tvbox-QingNing&Date",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 15010,
+   "latency_ms": 736,
+   "ok": true
+  },
+  {
+   "url": "https://www.yingm.cc/dm/dm.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 8737,
+   "latency_ms": 837,
+   "ok": true
+  },
+  {
+   "url": "http://home.jundie.top:81/top98.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 16543,
+   "latency_ms": 1040,
+   "ok": true
+  },
+  {
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 1277,
+   "ok": true
+  },
+  {
+   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 1290,
+   "ok": true
+  },
+  {
+   "url": "https://ghproxy.net/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 1406,
    "ok": true
   },
   {
@@ -320,7 +280,39 @@
    "source": "QingNing",
    "status": 200,
    "bytes": 20480,
-   "latency_ms": 6338,
+   "latency_ms": 1687,
+   "ok": true
+  },
+  {
+   "url": "http://ztha.top/TVBox/thdjk.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 15829,
+   "latency_ms": 1841,
+   "ok": true
+  },
+  {
+   "url": "https://ztha.top/TVBox/thdjk.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 15829,
+   "latency_ms": 1847,
+   "ok": true
+  },
+  {
+   "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 2090,
+   "ok": true
+  },
+  {
+   "url": "http://550.3vcn.work/wdjyys.json",
+   "source": "QingNing",
+   "status": 200,
+   "bytes": 20480,
+   "latency_ms": 5586,
    "ok": true
   },
   {
@@ -328,7 +320,7 @@
    "source": "QingNing",
    "status": 200,
    "bytes": 0,
-   "latency_ms": 720,
+   "latency_ms": 780,
    "ok": false
   },
   {
@@ -336,7 +328,7 @@
    "source": "QingNing",
    "status": 200,
    "bytes": 57,
-   "latency_ms": 2172,
+   "latency_ms": 1425,
    "ok": false
   },
   {
@@ -497,7 +489,7 @@
    "url": "http://ww.weidonglong.com/ysc50311.json",
    "source": "QingNing",
    "status": 0,
-   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "error": "HTTPError: HTTP Error 404: Not Found",
    "ok": false
   },
   {
@@ -603,6 +595,13 @@
    "source": "QingNing",
    "status": 0,
    "error": "URLError: <urlopen error timed out>",
+   "ok": false
+  },
+  {
+   "url": "https://dxawi.github.io/0/0.json",
+   "source": "QingNing",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
    "ok": false
   },
   {
