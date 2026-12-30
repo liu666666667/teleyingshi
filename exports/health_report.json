@@ -1,44 +1,76 @@
 {
- "generated_at": "2026-12-29T02:40:57",
+ "generated_at": "2026-12-30T00:33:33",
  "is_baseline": false,
  "vod": {
-  "total": 5392,
+  "total": 5374,
   "summary": {
    "healthy": 172,
-   "degraded": 1548,
-   "unknown": 3241,
+   "degraded": 1547,
+   "unknown": 3224,
    "dead": 431
   },
   "new": [
    {
-    "key": "live011",
-    "name": "暴风镜像",
+    "key": "tyyszy1-com",
+    "name": "自动发现·tyyszy1.com",
     "health": "unknown"
    },
    {
-    "key": "live121",
-    "name": "DD资源",
+    "key": "seep-eu-org",
+    "name": "自动发现·seep.eu.org",
     "health": "unknown"
    },
    {
-    "key": "BaoyuZhiying",
-    "name": "[测试]鲍鱼直影圈",
+    "key": "live042",
+    "name": "7-非凡",
     "health": "unknown"
    },
    {
-    "key": "极影影院",
-    "name": "极限🆑影院",
+    "key": "影",
+    "name": "影",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "cms_6b89937e",
-    "name": "U酷资源"
+    "key": "ZhiWo",
+    "name": "🌙┆知我┆4K"
    },
    {
-    "key": "新浪资源35",
-    "name": "新浪资源"
+    "key": "KaiFan",
+    "name": "🍚┆开饭┆4K"
+   },
+   {
+    "key": "KanJu",
+    "name": "🎬┆流映┆4K"
+   },
+   {
+    "key": "mandian",
+    "name": "🐢┆慢点┆4K"
+   },
+   {
+    "key": "TangPing",
+    "name": "🛋️┆躺平┆4K"
+   },
+   {
+    "key": "LaiChuang",
+    "name": "🛏️┆赖床┆4K"
+   },
+   {
+    "key": "xiaozuo",
+    "name": "🍃┆等风┆4K"
+   },
+   {
+    "key": "cms_huyazynet",
+    "name": "虎牙 | 采集"
+   },
+   {
+    "key": "zj-BtGoogle",
+    "name": "zj-BtGoogle"
+   },
+   {
+    "key": "zj-剧小满",
+    "name": "zj-剧小满"
    }
   ],
   "down": [
@@ -227,28 +259,28 @@
   ],
   "counts": {
    "new": 4,
-   "gone": 2,
+   "gone": 10,
    "down": 73,
    "recovered": 21
   }
  },
  "live": {
-  "total": 1669,
+  "total": 1670,
   "summary": {
-   "degraded": 596,
-   "healthy": 588,
-   "unknown": 436,
-   "dead": 49
+   "degraded": 583,
+   "healthy": 600,
+   "unknown": 440,
+   "dead": 47
   },
   "counts": {
    "new": 1,
    "gone": 0,
    "down": 0,
-   "recovered": 5
+   "recovered": 0
   },
   "new": [
    {
-    "key": "https://gh-proxy.org/https://raw.githubusercontent.com/src-hub-2026/tvbox/main/live-cn.m3u8",
+    "key": "https://github.mayx.eu.org/https://raw.githubusercontent.com/src-hub-2026/tvbox/main/live-cn.m3u8",
     "name": "中文直播",
     "health": "healthy"
    }
