@@ -1,5 +1,5 @@
 {
- "spider": "https://github.mayx.eu.org/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/teleyingshi/main/deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
  "parses": [
   {
@@ -2111,15 +2111,6 @@
  ],
  "sites": [
   {
-   "key": "iptv-zho",
-   "name": "公开直播 · 中文",
-   "type": 1,
-   "format": "m3u",
-   "api": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-   "config": "https://github.com/iptv-org/iptv",
-   "group": "综合-直连点播"
-  },
-  {
    "key": "4K小盒子",
    "name": "4K小盒子",
    "type": 1,
@@ -2130,87 +2121,22 @@
    "group": "4K-直连点播"
   },
   {
-   "key": "xkyk_4k_pan",
-   "name": "影视 • 星光4K[直连]",
+   "key": "zj-小盒子单仓",
+   "name": "zj-小盒子单仓",
    "type": 1,
-   "api": "https://xkykmovie.com/api/maccms",
+   "api": "http://xhztv.top/xhz",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "changeable": 1,
-   "categories": [
-    "电影",
-    "电视剧",
-    "动漫",
-    "综艺",
-    "纪录片"
-   ],
-   "group": "4K-网盘"
+   "group": "综合-直连点播"
   },
   {
-   "key": "zj-FongMi 影视",
-   "name": "zj-FongMi 影视",
+   "key": "iptv-zho",
+   "name": "公开直播 · 中文",
    "type": 1,
-   "api": "https://tv.xn--yhqu5zs87a.top/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "ukuapi",
-   "name": "U酷资源",
-   "type": 1,
-   "api": "https://tv2.910501.xyz/clean/ukuapi/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "header": {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
-    "Connection": "close"
-   },
-   "ext": "https://api.ukuapi.com",
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "香奶儿资源站",
-   "name": "香奶 | 采集",
-   "type": 0,
-   "api": "https://www.gdlsp.com/api/xml.php",
-   "searchable": 1,
-   "quickSearch": 0,
-   "ext": "proxy",
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "*美少女",
-   "name": "*美少女",
-   "type": 0,
-   "api": "https://www.msnii.com/api/xml.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "美少女",
-   "name": "美少女",
-   "type": 0,
-   "api": "https://www.msnii.com/api/xml.php",
-   "ext": {},
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "小乐",
-   "name": "小乐｜星源",
-   "type": 1,
-   "api": "https://xy.183933.xyz/php/ls.php/vod",
-   "playUrl": "http://8.155.50.80/xiayexk.php?url=",
-   "changeable": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
+   "format": "m3u",
+   "api": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+   "config": "https://github.com/iptv-org/iptv",
    "group": "综合-直连点播"
   },
   {
@@ -2224,28 +2150,18 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "zj-拾光多仓",
-   "name": "zj-拾光多仓",
-   "type": 1,
-   "api": "http://xmbjm.fh4u.org/dc.txt",
-   "searchable": 1,
+   "key": "小湿妹",
+   "name": "湿妹 | 采集",
+   "type": 0,
+   "api": "http://www.afasu.com/api/xml.php",
+   "searchable": 0,
    "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "zj-伦理接口",
-   "name": "zj-伦理接口",
-   "type": 1,
-   "api": "http://47.96.82.41:5188/rose/18/xgg.json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
+   "ext": "proxy",
    "group": "综合-直连点播"
   },
   {
    "key": "tim_tpzy",
-   "name": "⚡ 淘片秒播 [491ms]",
+   "name": "⚡ 淘片秒播 [415ms]",
    "type": 1,
    "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
    "searchable": 1,
@@ -2280,6 +2196,60 @@
    "group": "综合-直连点播"
   },
   {
+   "key": "zj-FongMi 影视",
+   "name": "zj-FongMi 影视",
+   "type": 1,
+   "api": "https://tv.xn--yhqu5zs87a.top/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "*美少女",
+   "name": "*美少女",
+   "type": 0,
+   "api": "https://www.msnii.com/api/xml.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "美少女",
+   "name": "美少女",
+   "type": 0,
+   "api": "https://www.msnii.com/api/xml.php",
+   "ext": {},
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "zj-拾光多仓",
+   "name": "zj-拾光多仓",
+   "type": 1,
+   "api": "http://xmbjm.fh4u.org/dc.txt",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "ukuapi",
+   "name": "U酷资源",
+   "type": 1,
+   "api": "https://tv2.910501.xyz/clean/ukuapi/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
+    "Connection": "close"
+   },
+   "ext": "https://api.ukuapi.com",
+   "group": "综合-直连点播"
+  },
+  {
    "key": "zj-影仓",
    "name": "zj-影仓",
    "type": 1,
@@ -2290,10 +2260,10 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "zj-小盒子单仓",
-   "name": "zj-小盒子单仓",
+   "key": "zj-伦理接口",
+   "name": "zj-伦理接口",
    "type": 1,
-   "api": "http://xhztv.top/xhz",
+   "api": "http://47.96.82.41:5188/rose/18/xgg.json",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -2316,16 +2286,6 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "王二小",
-   "name": "王二小",
-   "type": 1,
-   "api": "https://9280.kstore.vip/aiwex.json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "综合-直连点播"
-  },
-  {
    "key": "zj-无名",
    "name": "zj-无名",
    "type": 1,
@@ -2336,19 +2296,13 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "hongniuzy",
-   "name": "红牛资源",
+   "key": "王二小",
+   "name": "王二小",
    "type": 1,
-   "api": "https://tv2.910501.xyz/clean/hongniuzy/?ac=list",
+   "api": "https://9280.kstore.vip/aiwex.json",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "changeable": 1,
-   "header": {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
-    "Connection": "close"
-   },
-   "ext": "",
    "group": "综合-直连点播"
   },
   {
@@ -2368,12 +2322,42 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "小湿妹",
-   "name": "湿妹 | 采集",
-   "type": 0,
-   "api": "http://www.afasu.com/api/xml.php",
-   "searchable": 0,
+   "key": "小乐",
+   "name": "小乐｜星源",
+   "type": 1,
+   "api": "https://xy.183933.xyz/php/ls.php/vod",
+   "playUrl": "http://8.155.50.80/xiayexk.php?url=",
+   "changeable": 1,
+   "searchable": 1,
    "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "xkyk_4k_pan",
+   "name": "影视 • 星光4K[直连]",
+   "type": 1,
+   "api": "https://xkykmovie.com/api/maccms",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "categories": [
+    "电影",
+    "电视剧",
+    "动漫",
+    "综艺",
+    "纪录片"
+   ],
+   "group": "4K-网盘"
+  },
+  {
+   "key": "香奶儿资源站",
+   "name": "香奶 | 采集",
+   "type": 0,
+   "api": "https://www.gdlsp.com/api/xml.php",
+   "searchable": 1,
+   "quickSearch": 0,
    "ext": "proxy",
    "group": "综合-直连点播"
   },
@@ -2394,22 +2378,10 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "CNTV低分辨",
-   "name": "CNTV低分辨",
+   "key": "hongniuzy",
+   "name": "红牛资源",
    "type": 1,
-   "api": "https://zhangqun1818.serv00.net/cctv.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "guangsuapi",
-   "name": "光速资源",
-   "type": 1,
-   "api": "https://tv2.910501.xyz/clean/guangsuapi/?ac=list",
+   "api": "https://tv2.910501.xyz/clean/hongniuzy/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -2418,23 +2390,7 @@
     "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
     "Connection": "close"
    },
-   "ext": "https://api.guangsuapi.com",
-   "group": "综合-直连点播"
-  },
-  {
-   "key": "jinyingzy",
-   "name": "金鹰点播",
-   "type": 1,
-   "api": "https://tv2.910501.xyz/clean/jinyingzy/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "header": {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
-    "Connection": "close"
-   },
-   "ext": "https://jinyingzy.com",
+   "ext": "",
    "group": "综合-直连点播"
   },
   {
@@ -2454,18 +2410,6 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "cctv-3",
-   "name": "CCTV",
-   "type": 1,
-   "api": "https://zhangqun19.serv00.net/cctv.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "group": "综合-直连点播"
-  },
-  {
    "key": "aqyzy",
    "name": "爱奇艺",
    "type": 1,
@@ -2482,13 +2426,35 @@
    "group": "综合-直连点播"
   },
   {
-   "key": "请勿贩卖📚在线_采集集合",
-   "name": "请勿贩卖📚在线·采集集合",
-   "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+   "key": "jinyingzy",
+   "name": "金鹰点播",
    "type": 1,
+   "api": "https://tv2.910501.xyz/clean/jinyingzy/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "changeable": 1,
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
+    "Connection": "close"
+   },
+   "ext": "https://jinyingzy.com",
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "guangsuapi",
+   "name": "光速资源",
+   "type": 1,
+   "api": "https://tv2.910501.xyz/clean/guangsuapi/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
+    "Connection": "close"
+   },
+   "ext": "https://api.guangsuapi.com",
    "group": "综合-直连点播"
   },
   {
@@ -2546,6 +2512,40 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "changeable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "请勿贩卖📚在线_采集集合",
+   "name": "请勿贩卖📚在线·采集集合",
+   "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "CNTV低分辨",
+   "name": "CNTV低分辨",
+   "type": 1,
+   "api": "https://zhangqun1818.serv00.net/cctv.php",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "changeable": 1,
+   "group": "综合-直连点播"
+  },
+  {
+   "key": "cctv-3",
+   "name": "CCTV",
+   "type": 1,
+   "api": "https://zhangqun19.serv00.net/cctv.php",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
    "changeable": 1,
    "group": "综合-直连点播"
   }

@@ -1,76 +1,56 @@
 {
- "generated_at": "2026-12-30T00:33:33",
+ "generated_at": "2026-12-31T00:46:14",
  "is_baseline": false,
  "vod": {
-  "total": 5374,
+  "total": 5378,
   "summary": {
-   "healthy": 172,
-   "degraded": 1547,
-   "unknown": 3224,
+   "healthy": 171,
+   "degraded": 1549,
+   "unknown": 3227,
    "dead": 431
   },
   "new": [
    {
-    "key": "tyyszy1-com",
-    "name": "自动发现·tyyszy1.com",
+    "key": "tim_mtzy",
+    "name": "⚡ 茅台秒播 [1568ms]",
+    "health": "degraded"
+   },
+   {
+    "key": "live030",
+    "name": "母鸡资源(主站)",
     "health": "unknown"
    },
    {
-    "key": "seep-eu-org",
-    "name": "自动发现·seep.eu.org",
+    "key": "cms_modu",
+    "name": "⚡魔都采集 · 外部",
     "health": "unknown"
    },
    {
-    "key": "live042",
-    "name": "7-非凡",
-    "health": "unknown"
-   },
-   {
-    "key": "影",
-    "name": "影",
+    "key": "卧龙资源-2",
+    "name": "影视 • 卧龙资源[直连]",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "ZhiWo",
-    "name": "🌙┆知我┆4K"
+    "key": "猫眼资源-3",
+    "name": "影视 • 猫眼[直连]"
    },
    {
-    "key": "KaiFan",
-    "name": "🍚┆开饭┆4K"
+    "key": "创享",
+    "name": "创享 | 采集"
    },
    {
-    "key": "KanJu",
-    "name": "🎬┆流映┆4K"
+    "key": "live033",
+    "name": "非凡资源"
    },
    {
-    "key": "mandian",
-    "name": "🐢┆慢点┆4K"
+    "key": "cms_api_maoyanapi_top",
+    "name": "🎬猫眼资源"
    },
    {
-    "key": "TangPing",
-    "name": "🛋️┆躺平┆4K"
-   },
-   {
-    "key": "LaiChuang",
-    "name": "🛏️┆赖床┆4K"
-   },
-   {
-    "key": "xiaozuo",
-    "name": "🍃┆等风┆4K"
-   },
-   {
-    "key": "cms_huyazynet",
-    "name": "虎牙 | 采集"
-   },
-   {
-    "key": "zj-BtGoogle",
-    "name": "zj-BtGoogle"
-   },
-   {
-    "key": "zj-剧小满",
-    "name": "zj-剧小满"
+    "key": "live035",
+    "name": "9-非凡"
    }
   ],
   "down": [
@@ -259,32 +239,59 @@
   ],
   "counts": {
    "new": 4,
-   "gone": 10,
+   "gone": 5,
    "down": 73,
    "recovered": 21
   }
  },
  "live": {
-  "total": 1670,
+  "total": 1675,
   "summary": {
    "degraded": 583,
-   "healthy": 600,
-   "unknown": 440,
-   "dead": 47
+   "healthy": 605,
+   "unknown": 438,
+   "dead": 49
   },
   "counts": {
-   "new": 1,
+   "new": 5,
    "gone": 0,
-   "down": 0,
+   "down": 1,
    "recovered": 0
   },
   "new": [
    {
-    "key": "https://github.mayx.eu.org/https://raw.githubusercontent.com/src-hub-2026/tvbox/main/live-cn.m3u8",
+    "key": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u",
+    "name": "直播·lhw828",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.m3u",
+    "name": "直播·CCSH",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/XU-Boqing/iptv-dedup/main/live_lite_dedup.m3u",
+    "name": "直播·1080精选",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/master/output/ipv4/result.m3u",
+    "name": "直播·ANOKO",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/src-hub-2026/tvbox/main/live-cn.m3u8",
     "name": "中文直播",
     "health": "healthy"
    }
   ],
-  "down": []
+  "down": [
+   {
+    "key": "https://m3u.ibert.me/txt/cymz6_lives.txt",
+    "name": "cymz6",
+    "from": "degraded",
+    "to": "dead"
+   }
+  ]
  }
 }
