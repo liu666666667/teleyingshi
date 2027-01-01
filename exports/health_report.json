@@ -1,56 +1,151 @@
 {
- "generated_at": "2026-12-31T00:46:14",
+ "generated_at": "2027-01-01T00:30:50",
  "is_baseline": false,
  "vod": {
-  "total": 5378,
+  "total": 5390,
   "summary": {
-   "healthy": 171,
-   "degraded": 1549,
-   "unknown": 3227,
+   "healthy": 170,
+   "degraded": 1541,
+   "unknown": 3248,
    "dead": 431
   },
   "new": [
    {
-    "key": "tim_mtzy",
-    "name": "⚡ 茅台秒播 [1568ms]",
-    "health": "degraded"
-   },
-   {
-    "key": "live030",
-    "name": "母鸡资源(主站)",
+    "key": "xh-jinying",
+    "name": "金鹰采集",
     "health": "unknown"
    },
    {
-    "key": "cms_modu",
-    "name": "⚡魔都采集 · 外部",
+    "key": "xh-hongniu",
+    "name": "红牛采集",
     "health": "unknown"
    },
    {
-    "key": "卧龙资源-2",
-    "name": "影视 • 卧龙资源[直连]",
+    "key": "xh-xigua",
+    "name": "西瓜资源",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-haohua",
+    "name": "豪华采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-tianya",
+    "name": "天涯影视",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-suoni",
+    "name": "索尼采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-jisu",
+    "name": "极速采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-niuniu",
+    "name": "牛牛采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-yaya",
+    "name": "丫丫采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-shandian",
+    "name": "闪电采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-guangsu",
+    "name": "光速采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-modu",
+    "name": "魔都采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-baofeng",
+    "name": "暴风采集",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-360",
+    "name": "360影视",
+    "health": "unknown"
+   },
+   {
+    "key": "xh-liangzi",
+    "name": "量子采集",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "猫眼资源-3",
-    "name": "影视 • 猫眼[直连]"
+    "key": "site_mwek85v84fy7d",
+    "name": "速播资源"
    },
    {
-    "key": "创享",
-    "name": "创享 | 采集"
+    "key": "live025",
+    "name": "天涯资源4·com"
    },
    {
-    "key": "live033",
-    "name": "非凡资源"
+    "key": "suonizy",
+    "name": "索尼资源"
    },
    {
-    "key": "cms_api_maoyanapi_top",
-    "name": "🎬猫眼资源"
+    "key": "live052",
+    "name": "360资源1"
    },
    {
-    "key": "live035",
-    "name": "9-非凡"
+    "key": "live050",
+    "name": "360资源2"
+   },
+   {
+    "key": "蚕驰短剧",
+    "name": "[影视]蚕驰短剧"
+   },
+   {
+    "key": "声阅[听]",
+    "name": "[小说]声阅[听]"
+   },
+   {
+    "key": "非@凡",
+    "name": "💖分享非凡"
+   },
+   {
+    "key": "live022",
+    "name": "天涯资源3·com"
+   },
+   {
+    "key": "live013",
+    "name": "暴风资源2"
+   },
+   {
+    "key": "Glimmer-ccMixter",
+    "name": "[音乐]ccMixter-G"
+   },
+   {
+    "key": "huashi",
+    "name": "[影视]华视影院"
+   },
+   {
+    "key": "aiting_music",
+    "name": "[音乐]爱听音乐"
+   },
+   {
+    "key": "meetgo",
+    "name": "[影视]邂逅"
+   },
+   {
+    "key": "site006",
+    "name": "大众资源"
    }
   ],
   "down": [
@@ -238,60 +333,33 @@
    }
   ],
   "counts": {
-   "new": 4,
-   "gone": 5,
+   "new": 28,
+   "gone": 16,
    "down": 73,
    "recovered": 21
   }
  },
  "live": {
-  "total": 1675,
+  "total": 1676,
   "summary": {
-   "degraded": 583,
-   "healthy": 605,
-   "unknown": 438,
+   "degraded": 585,
+   "healthy": 606,
+   "unknown": 436,
    "dead": 49
   },
   "counts": {
-   "new": 5,
+   "new": 1,
    "gone": 0,
-   "down": 1,
+   "down": 0,
    "recovered": 0
   },
   "new": [
    {
-    "key": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u",
-    "name": "直播·lhw828",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.m3u",
-    "name": "直播·CCSH",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/XU-Boqing/iptv-dedup/main/live_lite_dedup.m3u",
-    "name": "直播·1080精选",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/master/output/ipv4/result.m3u",
-    "name": "直播·ANOKO",
-    "health": "healthy"
-   },
-   {
-    "key": "https://gh-proxy.com/https://raw.githubusercontent.com/src-hub-2026/tvbox/main/live-cn.m3u8",
-    "name": "中文直播",
+    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/live_all_clean_20261231.m3u",
+    "name": "直播｜全频道（备用）",
     "health": "healthy"
    }
   ],
-  "down": [
-   {
-    "key": "https://m3u.ibert.me/txt/cymz6_lives.txt",
-    "name": "cymz6",
-    "from": "degraded",
-    "to": "dead"
-   }
-  ]
+  "down": []
  }
 }

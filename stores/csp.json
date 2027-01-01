@@ -1593,11 +1593,6 @@
    "url": "https://jx.yhzybf.com/player/jx.php?url="
   },
   {
-   "name": "ikun資源",
-   "type": 0,
-   "url": "https://www.ikdmjx.com/?url="
-  },
-  {
    "name": "A05",
    "type": 0,
    "url": "http://www.wpsseo.cn/line.php?n=7&url="
@@ -15660,7 +15655,7 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+   "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901",
    "group": "综合-蜘蛛源"
   },
   {
@@ -20486,6 +20481,21 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
+   "group": "综合-蜘蛛源"
+  },
+  {
+   "key": "YueTing",
+   "name": "🎧悦听┃音乐听书",
+   "type": 3,
+   "api": "csp_YueTing",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "style": {
+    "type": "oval",
+    "ratio": 1
+   },
+   "ext": {},
    "group": "综合-蜘蛛源"
   },
   {
@@ -44286,6 +44296,42 @@
    "group": "其他"
   },
   {
+   "key": "xh-jzyy",
+   "name": "剧踪影视",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/jzyy.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
+   "key": "xh-gm1",
+   "name": "剧迷影视",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/gm1.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
+   "key": "xh-gimytw",
+   "name": "剧迷影院",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/gimytw.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
    "key": "py_动漫巴士",
    "name": "动漫巴士M",
    "type": 4,
@@ -44584,6 +44630,18 @@
    "group": "其他"
   },
   {
+   "key": "xh-jszj",
+   "name": "极速追剧",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/jszj.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
    "key": "椰子",
    "name": "椰子",
    "type": 3,
@@ -44681,6 +44739,30 @@
    "group": "其他"
   },
   {
+   "key": "xh-pkys",
+   "name": "独播影视",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/pkys.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
+   "key": "xh-dbys",
+   "name": "独播影院",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/dbys.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
    "key": "直播文件播放",
    "name": "直播文件播放",
    "type": 4,
@@ -44748,6 +44830,18 @@
    "group": "其他"
   },
   {
+   "key": "xh-jpys",
+   "name": "金牌影视",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/jpys.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
+   "group": "其他"
+  },
+  {
    "key": "青麦",
    "name": "青麦",
    "type": 3,
@@ -44779,6 +44873,18 @@
    "name": "鬼片之家",
    "type": 3,
    "api": "https://fastlink.cokey.xyz/f/nL1Acm/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.py",
+   "group": "其他"
+  },
+  {
+   "key": "xh-mhys",
+   "name": "麻花影视",
+   "type": 3,
+   "api": "https://xh.159e.cn/lib/mhys.json",
+   "config": "https://xh.159e.cn/vip.json",
+   "format": "xbpq",
+   "playbackHeaders": {
+    "User-Agent": "okhttp/3.15"
+   },
    "group": "其他"
   },
   {

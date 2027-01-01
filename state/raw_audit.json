@@ -1,12 +1,12 @@
 {
  "live": {
   "deleted_upstream_kept": 0,
-  "published_urls": 8106,
+  "published_urls": 8120,
   "raw_dir": "raw/live",
   "side": "live",
   "sources": [
    {
-    "dropped": 1005,
+    "dropped": 1006,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
@@ -21,8 +21,8 @@
       "url": "http://tv.scjyhd.com:4022/udp/239.93.0.184:5140"
      }
     ],
-    "kept": 982,
-    "kept_ratio": 0.4942,
+    "kept": 981,
+    "kept_ratio": 0.4937,
     "source": "3377-iptv",
     "status": "ok",
     "urls": 1987
@@ -50,7 +50,7 @@
     "urls": 405
    },
    {
-    "dropped": 1131,
+    "dropped": 1157,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
@@ -65,11 +65,11 @@
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
      }
     ],
-    "kept": 1893,
-    "kept_ratio": 0.626,
+    "kept": 1919,
+    "kept_ratio": 0.6239,
     "source": "bruce0422-iptv",
     "status": "ok",
-    "urls": 3024
+    "urls": 3076
    },
    {
     "dropped": 36,
@@ -109,11 +109,11 @@
       "url": "http://cdn5.163189.xyz/163189/rthk33"
      }
     ],
-    "kept": 881,
-    "kept_ratio": 0.1829,
+    "kept": 877,
+    "kept_ratio": 0.1823,
     "source": "ccsh-iptv",
     "status": "ok",
-    "urls": 4816
+    "urls": 4812
    },
    {
     "dropped": 91,
@@ -145,12 +145,12 @@
       "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8"
      },
      {
-      "group": "☘️重庆频道",
-      "url": "http://live.wanyuannews.com/wytv/hd/live.m3u8?zsicd"
+      "group": "☘️广东频道",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub"
      },
      {
-      "group": "☘️江苏频道",
-      "url": "http://p2hs.vzan.com/720020/432453820030502236/live.m3u8"
+      "group": "☘️重庆频道",
+      "url": "http://live.wanyuannews.com/wytv/hd/live.m3u8?zsicd"
      }
     ],
     "kept": 456,
@@ -160,29 +160,29 @@
     "urls": 468
    },
    {
-    "dropped": 97,
+    "dropped": 87,
     "dropped_sample": [
+     {
+      "group": "📺央视频道",
+      "url": "http://69.30.245.50/live/cctv2.m3u8"
+     },
      {
       "group": "📺央视频道",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd"
      },
      {
       "group": "📺央视频道",
-      "url": "http://173.208.234.146/live/cctv2.m3u8"
-     },
-     {
-      "group": "📺央视频道",
       "url": "http://fn.gcl.de5.net:5908/gsh950428/624878271"
      }
     ],
-    "kept": 949,
-    "kept_ratio": 0.9073,
+    "kept": 959,
+    "kept_ratio": 0.9168,
     "source": "guovin-release",
     "status": "ok",
     "urls": 1046
    },
    {
-    "dropped": 42,
+    "dropped": 44,
     "dropped_sample": [
      {
       "group": "湖南台",
@@ -190,7 +190,7 @@
      },
      {
       "group": "湖南台",
-      "url": "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0m"
+      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0m"
      },
      {
       "group": "湖南台",
@@ -198,10 +198,10 @@
      }
     ],
     "kept": 17,
-    "kept_ratio": 0.2881,
+    "kept_ratio": 0.2787,
     "source": "hujingguang-cntv",
     "status": "ok",
-    "urls": 59
+    "urls": 61
    },
    {
     "dropped": 165,
@@ -248,7 +248,7 @@
     "urls": 96
    },
    {
-    "dropped": 463,
+    "dropped": 472,
     "dropped_sample": [
      {
       "group": "🦧温馨提示",
@@ -264,35 +264,35 @@
      }
     ],
     "kept": 333,
-    "kept_ratio": 0.4183,
+    "kept_ratio": 0.4137,
     "source": "itcoffe-itv",
     "status": "ok",
-    "urls": 796
+    "urls": 805
    },
    {
-    "dropped": 735,
+    "dropped": 826,
     "dropped_sample": [
      {
-      "group": "🍄┃广东频道",
-      "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=5d7708684007fcea395caff98369084c&txTime=19019c37743"
+      "group": "🕘️更新时间",
+      "url": "http://14.221.177.26:4022/rtp/239.253.43.71:5146"
      },
      {
       "group": "🍄┃广东频道",
-      "url": "http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8"
+      "url": "http://14.221.177.26:4022/rtp/239.253.43.71:5146"
      },
      {
       "group": "🍄┃广东频道",
-      "url": "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230"
+      "url": "http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhrb_hC2MU-qhzV21_xAGgsw"
      }
     ],
-    "kept": 597,
-    "kept_ratio": 0.4482,
+    "kept": 561,
+    "kept_ratio": 0.4045,
     "source": "juntv-main",
     "status": "ok",
-    "urls": 1332
+    "urls": 1387
    },
    {
-    "dropped": 5650,
+    "dropped": 5665,
     "dropped_sample": [
      {
       "group": "更新时间",
@@ -304,17 +304,17 @@
      },
      {
       "group": "更新时间",
-      "url": "https://cloud.video.taobao.com//play/u/57349687/p/1/e/6/t/1/240388683474.mp4"
+      "url": "https://cloud.video.taobao.com//play/u/57349687/p/1/e/6/t/1/239994460907.mp4"
      }
     ],
     "kept": 1544,
-    "kept_ratio": 0.2146,
+    "kept_ratio": 0.2142,
     "source": "kimwang-bbxx365lite",
     "status": "ok",
-    "urls": 7194
+    "urls": 7209
    },
    {
-    "dropped": 293,
+    "dropped": 290,
     "dropped_sample": [
      {
       "group": "🕘️更新时间",
@@ -329,14 +329,14 @@
       "url": "http://www.freetv.top/migu/624878396.m3u8?migutoken=3adcad950884d4ecc6c6967edee9c162189a1e09480eb5c29b369864aeedaed43c3f951d7eb6c32d86baac49792aacb3264b8f074e74"
      }
     ],
-    "kept": 2140,
-    "kept_ratio": 0.8796,
+    "kept": 2144,
+    "kept_ratio": 0.8809,
     "source": "kshao123-tv",
     "status": "ok",
-    "urls": 2433
+    "urls": 2434
    },
    {
-    "dropped": 27,
+    "dropped": 28,
     "dropped_sample": [
      {
       "group": "China",
@@ -348,14 +348,14 @@
      },
      {
       "group": "China",
-      "url": "http://113.64.146.48:1688/hls/4/index.m3u8"
+      "url": "http://27.41.251.17:1080/hls/503/index.m3u8"
      }
     ],
     "kept": 16,
-    "kept_ratio": 0.3721,
+    "kept_ratio": 0.3636,
     "source": "romaxa55-cn",
     "status": "ok",
-    "urls": 43
+    "urls": 44
    },
    {
     "dropped": 73,
@@ -380,11 +380,11 @@
     "urls": 330
    },
    {
-    "dropped": 99,
+    "dropped": 98,
     "dropped_sample": [
      {
       "group": "央视频道",
-      "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0"
      },
      {
       "group": "央视频道",
@@ -395,14 +395,14 @@
       "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
      }
     ],
-    "kept": 197,
-    "kept_ratio": 0.6655,
+    "kept": 204,
+    "kept_ratio": 0.6755,
     "source": "vbskycn-iptv4",
     "status": "ok",
-    "urls": 296
+    "urls": 302
    },
    {
-    "dropped": 1065,
+    "dropped": 1049,
     "dropped_sample": [
      {
       "group": "央视",
@@ -417,11 +417,11 @@
       "url": "http://222.169.85.8:9901/tsfile/live/0001_1.m3u8"
      }
     ],
-    "kept": 236,
-    "kept_ratio": 0.1814,
+    "kept": 237,
+    "kept_ratio": 0.1843,
     "source": "xisohi-china-iptv",
     "status": "ok",
-    "urls": 1301
+    "urls": 1286
    },
    {
     "dropped": 123,
@@ -446,7 +446,7 @@
     "urls": 123
    },
    {
-    "dropped": 986,
+    "dropped": 970,
     "dropped_sample": [
      {
       "group": "央视",
@@ -461,11 +461,11 @@
       "url": "http://222.169.85.8:9901/tsfile/live/0001_1.m3u8"
      }
     ],
-    "kept": 128,
-    "kept_ratio": 0.1149,
+    "kept": 129,
+    "kept_ratio": 0.1174,
     "source": "yoursmile66-tvbox",
     "status": "ok",
-    "urls": 1114
+    "urls": 1099
    },
    {
     "dropped": 96,
@@ -505,18 +505,18 @@
       "url": "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      }
     ],
-    "kept": 210,
-    "kept_ratio": 0.6688,
+    "kept": 215,
+    "kept_ratio": 0.674,
     "source": "zhi35-iptv",
     "status": "ok",
-    "urls": 314
+    "urls": 319
    }
   ],
   "summary": {
    "note": "dropped 去向 = 探活死链剔除/分组筛选（live-prune 独立职能），审计只定位来源",
-   "raw_urls_dropped": 16664,
-   "raw_urls_in_published": 10948,
-   "raw_urls_total": 27612
+   "raw_urls_dropped": 16763,
+   "raw_urls_in_published": 10961,
+   "raw_urls_total": 27724
   }
  },
  "vod": {
@@ -593,12 +593,11 @@
    "wex/newwex/live~748fb3.m3u"
   ],
   "deleted_upstream_protected": 21,
-  "deps_entries": 14985,
+  "deps_entries": 15003,
   "ledger_dir": "raw-vod",
-  "manifest_entries": 10009,
-  "match": 8125,
+  "manifest_entries": 10025,
+  "match": 8143,
   "mismatch": [
-   "auto/12-427s/box/tm/sites/js/cheerio.min.js",
    "auto/14-387s/api/xml.php",
    "auto/21-387s/api/xml.php",
    "auto/217-453s/js/斗鱼直播.js",
@@ -612,7 +611,6 @@
    "auto/261-10s/gh/wanfengde/tvbox@main/py_yiqicao.py",
    "auto/32-239s/victor1616888/tvbox/blob/main/tvbox.jar",
    "auto/47-161s/lib/drpy2.min.js",
-   "auto/56-142s/box/tms/lib/cheerio.min.js",
    "auto/83-103s/lib/drpy2.min.js",
    "feishu-sync/iptv~c48f94.m3u",
    "feishu-sync/api.php",
