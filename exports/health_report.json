@@ -1,151 +1,56 @@
 {
- "generated_at": "2027-01-01T00:30:50",
+ "generated_at": "2027-01-02T00:58:13",
  "is_baseline": false,
  "vod": {
-  "total": 5390,
+  "total": 5388,
   "summary": {
    "healthy": 170,
-   "degraded": 1541,
-   "unknown": 3248,
+   "degraded": 1540,
+   "unknown": 3247,
    "dead": 431
   },
   "new": [
    {
-    "key": "xh-jinying",
-    "name": "金鹰采集",
+    "key": "猫眼资源-3",
+    "name": "影视 • 猫眼[直连]",
+    "health": "healthy"
+   },
+   {
+    "key": "tyyszy4-com",
+    "name": "自动发现·tyyszy4.com",
     "health": "unknown"
    },
    {
-    "key": "xh-hongniu",
-    "name": "红牛采集",
+    "key": "cms_api_maoyanapi_top",
+    "name": "🎬猫眼资源",
     "health": "unknown"
    },
    {
-    "key": "xh-xigua",
-    "name": "西瓜资源",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-haohua",
-    "name": "豪华采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-tianya",
-    "name": "天涯影视",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-suoni",
-    "name": "索尼采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-jisu",
-    "name": "极速采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-niuniu",
-    "name": "牛牛采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-yaya",
-    "name": "丫丫采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-shandian",
-    "name": "闪电采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-guangsu",
-    "name": "光速采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-modu",
-    "name": "魔都采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-baofeng",
-    "name": "暴风采集",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-360",
-    "name": "360影视",
-    "health": "unknown"
-   },
-   {
-    "key": "xh-liangzi",
-    "name": "量子采集",
+    "key": "ouge_push_agent",
+    "name": "📢手机｜推送",
     "health": "unknown"
    }
   ],
   "gone": [
    {
-    "key": "site_mwek85v84fy7d",
-    "name": "速播资源"
+    "key": "指南",
+    "name": "指南 • 4K"
    },
    {
-    "key": "live025",
-    "name": "天涯资源4·com"
+    "key": "taiee96",
+    "name": "极速 · 零一"
    },
    {
-    "key": "suonizy",
-    "name": "索尼资源"
+    "key": "tv_back-023_量子资源",
+    "name": "🥑┃量子┃资源·ok线路1"
    },
    {
-    "key": "live052",
-    "name": "360资源1"
+    "key": "dazhong",
+    "name": "大众┃采集"
    },
    {
-    "key": "live050",
-    "name": "360资源2"
-   },
-   {
-    "key": "蚕驰短剧",
-    "name": "[影视]蚕驰短剧"
-   },
-   {
-    "key": "声阅[听]",
-    "name": "[小说]声阅[听]"
-   },
-   {
-    "key": "非@凡",
-    "name": "💖分享非凡"
-   },
-   {
-    "key": "live022",
-    "name": "天涯资源3·com"
-   },
-   {
-    "key": "live013",
-    "name": "暴风资源2"
-   },
-   {
-    "key": "Glimmer-ccMixter",
-    "name": "[音乐]ccMixter-G"
-   },
-   {
-    "key": "huashi",
-    "name": "[影视]华视影院"
-   },
-   {
-    "key": "aiting_music",
-    "name": "[音乐]爱听音乐"
-   },
-   {
-    "key": "meetgo",
-    "name": "[影视]邂逅"
-   },
-   {
-    "key": "site006",
-    "name": "大众资源"
+    "key": "ruyi_zy",
+    "name": "如意资源 [SD]"
    }
   ],
   "down": [
@@ -333,30 +238,100 @@
    }
   ],
   "counts": {
-   "new": 28,
-   "gone": 16,
+   "new": 4,
+   "gone": 5,
    "down": 73,
    "recovered": 21
   }
  },
  "live": {
-  "total": 1676,
+  "total": 1695,
   "summary": {
-   "degraded": 585,
-   "healthy": 606,
-   "unknown": 436,
+   "degraded": 583,
+   "healthy": 624,
+   "unknown": 439,
    "dead": 49
   },
   "counts": {
-   "new": 1,
+   "new": 19,
    "gone": 0,
    "down": 0,
    "recovered": 0
   },
   "new": [
    {
-    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/live_all_clean_20261231.m3u",
-    "name": "直播｜全频道（备用）",
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.m3u",
+    "name": "直播·CCSH",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+    "name": "直播·myIPTV",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/XU-Boqing/iptv-dedup/main/live_lite_dedup.m3u",
+    "name": "直播·1080精选",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
+    "name": "直播·港澳台国际",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/master/output/ipv4/result.m3u",
+    "name": "直播·ANOKO",
+    "health": "healthy"
+   },
+   {
+    "key": "https://cfg.m2027.icu/gh/mytv2026/ysc-config/main/pkg/xiangwei_gangao_public_20270101.m3u",
+    "name": "直播｜港澳台公共源（873台）",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/best_sorted.m3u",
+    "name": "大吉直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/10000ge10000/iptv-api/refs/heads/master/output/user_result.m3u",
+    "name": "Summer-TV同款直播(iptv-api每日更新)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/live.m3u",
+    "name": "我的直播(自建·周更)",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
+    "name": "央视卫视",
+    "health": "degraded"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/src-hub-2026/tvbox/main/live-cn.m3u8",
+    "name": "中文直播",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+    "name": "IPTV默认",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+    "name": "IPTV_IPv6",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "name": "myIPTV_IPv4",
+    "health": "healthy"
+   },
+   {
+    "key": "https://gh.acmsz.top/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+    "name": "myIPTV_IPv6",
     "health": "healthy"
    }
   ],

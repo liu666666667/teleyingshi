@@ -1296,6 +1296,16 @@
    }
   },
   {
+   "name": "花钱的",
+   "type": 1,
+   "url": "http://121.40.174.45:666/Smdy/Baomihua?token=x8XJW25n&url="
+  },
+  {
+   "name": "超特解析-01",
+   "type": 1,
+   "url": "http://gsd-jx.810211.dpdns.org/home/api?type=ys&uid=2733323&key=lbalobOE9F6B7I0DfE&url="
+  },
+  {
    "name": "超特解析",
    "type": 1,
    "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
@@ -1591,6 +1601,11 @@
    "name": "櫻花資源",
    "type": 0,
    "url": "https://jx.yhzybf.com/player/jx.php?url="
+  },
+  {
+   "name": "ikun資源",
+   "type": 0,
+   "url": "https://www.ikdmjx.com/?url="
   },
   {
    "name": "A05",
@@ -2133,8 +2148,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2027-01-01-b1",
- "updated_at": "2027-01-01T07:59:42+08:00",
+ "version": "2027-01-02-b1",
+ "updated_at": "2027-01-02T08:27:06+08:00",
  "sites": [
   {
    "key": "Cat_聚合短剧",
@@ -2273,7 +2288,7 @@
     "分类": "抖音短剧$20#快手短剧$21#视频号短剧$22#热播短剧$23",
     "分类链接": "http://www.duanjutv.cc/vodtype/{cateId}-{catePg}.html;;m"
    },
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh.acmsz.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -2604,7 +2619,7 @@
     "分类url": "http://vip.zhuiying.cyou/index.php/vod/show/id/{cateId}/page/{catePg}/are/{are}/by/{by}/class/{class}/lang/{lang}/year/{year}.html",
     "分类": "電影$2#剧集$1#綜藝$3#動漫$4#短剧$20#體育$21"
    },
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh.acmsz.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -3553,7 +3568,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://ghp.ci/https://raw.githubusercontent.com/vbskycn/tvbox/main/jar/王小二.jar",
+   "jar": "./deps/localized/f165cf8dd2-王小二.jar",
    "group": "短剧"
   },
   {
@@ -3590,7 +3605,7 @@
    "api": "csp_Wexduanjuvip",
    "searchable": 1,
    "changeable": 1,
-   "jar": "https://ghp.ci/https://raw.githubusercontent.com/vbskycn/tvbox/main/jar/王小二.jar",
+   "jar": "./deps/localized/f165cf8dd2-王小二.jar",
    "group": "短剧"
   },
   {
@@ -4481,7 +4496,7 @@
    "name": "😾夜猫短剧",
    "type": 3,
    "api": "csp_YMduanju",
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh.acmsz.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -4503,7 +4518,7 @@
     "搜索url": "https://www.duanjuxia.cn/index.php/vod/search.html?wd={wd}",
     "分类url": "https://www.duanjuxia.cn/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/year/{year}/page/{catePg}.html"
    },
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+   "jar": "https://gh.acmsz.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
    "group": "短剧"
   },
   {
@@ -5634,15 +5649,6 @@
    "group": "短剧"
   },
   {
-   "key": "py_171",
-   "name": "[短]55短剧 · 12-07",
-   "type": 3,
-   "api": "https://cfg.m2027.icu/py/py_171.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "group": "短剧"
-  },
-  {
    "key": "py_172",
    "name": "[短]五五短剧",
    "type": 3,
@@ -5733,15 +5739,6 @@
    "group": "短剧"
   },
   {
-   "key": "py_182",
-   "name": "[短]毒舌短剧 · 12-07",
-   "type": 3,
-   "api": "https://cfg.m2027.icu/py/py_182.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "group": "短剧"
-  },
-  {
    "key": "py_183",
    "name": "[短]河马剧场 · 12-07",
    "type": 3,
@@ -5760,12 +5757,13 @@
    "group": "短剧"
   },
   {
-   "key": "py_185",
+   "key": "py_182",
    "name": "[短]牛牛短剧",
    "type": 3,
    "api": "https://cfg.m2027.icu/py/py_185.py",
    "searchable": 1,
    "quickSearch": 1,
+   "filterable": 1,
    "group": "短剧"
   },
   {
@@ -5875,7 +5873,7 @@
    "key": "drpy_13",
    "name": "▣上头短剧",
    "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
+   "api": "https://gh.acmsz.top/https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/vod/FTY/drpy2.min.js",
    "ext": "./deps/auto/112-69s/vod/FTY/%E4%B8%8A%E5%A4%B4%E7%9F%AD%E5%89%A7.js",
    "searchable": 1,
    "quickSearch": 1,
